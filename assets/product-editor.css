@@ -1,0 +1,21 @@
+#marsa_product_panel{padding:16px 22px 26px;box-sizing:border-box;line-height:1.7}
+#marsa_product_panel [hidden]{display:none!important}
+#marsa_product_panel h3{font-size:15px;border-top:1px solid #ddd;padding-top:18px;margin:24px 0 8px}
+#marsa_product_panel>h3:first-of-type{padding:0;border:0;margin-top:5px}
+#marsa_product_panel :is(input,textarea,label,select){float:none;margin:0;display:block;width:auto;max-width:100%}
+#marsa_product_panel label{font-weight:600;margin-top:12px}
+#marsa_product_panel textarea{width:100%;margin-block:6px}
+#marsa_product_panel .mp-actions,#marsa_product_panel .mp-picker,#marsa_product_panel .mp-option{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-block:10px}
+#marsa_product_panel #mp-grid{overflow:auto;max-height:370px;padding-bottom:4px}
+#marsa_product_panel table{width:100%;border-spacing:4px}
+#marsa_product_panel td{text-align:center;padding:0}
+#marsa_product_panel table input{width:100%;min-width:88px}
+#marsa_product_panel tr:nth-child(2) input,#marsa_product_panel tr td:first-child input{font-weight:bold;background:#edf3f8}
+#marsa_product_panel #mp-alert{color:#b32d2e}
+#marsa_product_panel .mp-picker img{height:44px;width:44px;border-radius:6px;object-fit:cover}
+#marsa_product_panel .mp-picker span{overflow-wrap:anywhere}
+#marsa_product_panel .mp-option{border-bottom:1px solid #eee;min-height:46px}
+#marsa_product_panel .mp-option b{min-width:80px}
+#marsa_product_panel .mp-option .mp-color{width:95px}
+#marsa_product_panel .mp-option input[type=color]{width:42px;height:32px}
+#marsa_product_panel .mp-attribute:not([data-mode=image]) .mp-option .mp-picker,#marsa_product_panel .mp-attribute:not([data-mode=color]) .mp-option>input,#marsa_product_panel .mp-attribute:not([data-mode=image],[data-mode=color]) .mp-option{display:none}

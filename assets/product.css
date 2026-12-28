@@ -1,0 +1,21 @@
+.marsa-details{margin-block:1.2rem;max-width:100%;border-block-start:1px solid var(--rq-line,#b1b8bb)}
+.marsa-details>details{border-block-end:1px solid var(--rq-line,#b1b8bb)}
+.marsa-details summary{display:flex;align-items:center;gap:10px;cursor:pointer;font-size:.94rem;font-weight:600;min-height:50px;padding-block:8px;list-style:none}
+.marsa-details summary::-webkit-details-marker{display:none}
+.marsa-details summary:after{content:"+";margin-inline-start:auto;font-size:1.2rem}
+.marsa-details details[open]>summary:after{content:"−"}
+.marsa-details svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linejoin:round}
+.marsa-details .marsa-detail-body{padding-block:6px 18px;font-size:.9rem}
+.marsa-details .marsa-detail-body p{font-size:inherit;margin:0 0 10px}
+.marsa-details .marsa-unit:not([hidden]){display:inline-flex;gap:3px;padding:3px;border-radius:24px;border:1px solid var(--rq-line,#b1b8bb)}
+.marsa-details .marsa-unit button{color:inherit;background:transparent;min-width:54px;min-height:38px;border:0;border-radius:24px;font-size:.86rem;padding:4px 12px;cursor:pointer}
+.marsa-details .marsa-unit button[aria-pressed=true]{background:var(--rq-ink,#132f30);color:var(--rq-on,#fff)}
+.marsa-details .marsa-table-frame{max-width:100%;overflow:auto;max-height:390px;margin-top:8px}
+.marsa-details .marsa-table-frame table{border-collapse:separate;border-spacing:0;width:100%;border:1px solid var(--rq-line,#b1b8bb);border-radius:12px;overflow:hidden;margin:0;white-space:nowrap;font-size:.9rem}
+.marsa-details caption{text-align:end;padding-bottom:4px}
+.marsa-details .marsa-table-frame :is(td,th){text-align:center;border:0;padding:.72rem .85rem}
+.marsa-details .marsa-table-frame thead{background:var(--rq-ink,#132f30);color:var(--rq-on,#fff)}
+.marsa-details tbody tr:nth-child(even){background:#8295951a}
+.marsa-details tbody tr:hover{background:#bd9e6030}
+.marsa-details video{display:block;width:100%;max-height:65vh;border-radius:14px;background:#101517}
+.marsa-details :focus-visible{outline:2px solid currentColor;outline-offset:2px}

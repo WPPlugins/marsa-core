@@ -1,0 +1,6 @@
+@page{margin:18mm}
+#wpadminbar,#adminmenumain,#wpfooter,#screen-meta,#screen-meta-links,#wpbody-content>:not(.rqel-entry),.rqel-entry>:not(h1,dl),.rqel-entry a,.rqel-entry form{display:none!important}
+html,body,#wpcontent,#wpbody,#wpbody-content,.rqel-entry{margin:0!important;padding:0!important;background:white!important;color:#171918!important;float:none!important;width:auto!important}
+.rqel-entry dt{font-size:11pt;font-weight:700;border-top:1px solid #aaa;padding-top:8pt;break-after:avoid}
+.rqel-entry dd{font-size:10pt;white-space:pre-wrap;margin:5pt 0 12pt;overflow-wrap:anywhere}
+.rqel-entry svg{max-height:80pt}

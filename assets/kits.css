@@ -1,0 +1,36 @@
+#mk-panel{font:inherit;color:#1a3c37;box-sizing:border-box}
+#mk-panel .mk-setup[hidden]{display:none}
+#mk-panel .mk-intro{background:#eef7f3;border-inline-start:4px solid #207254;padding:16px 20px;margin:16px;border-radius:6px;line-height:1.7}
+#mk-panel label{float:none;margin:0;padding:0;width:auto;min-width:0;display:block}
+#mk-panel .mk-intro label{font-size:15px;font-weight:600;margin-bottom:8px}
+#mk-panel .mk-intro input{float:none;margin:0 0.4em}
+#mk-panel .mk-setup{padding:0 16px 16px}
+#mk-panel .mk-help{line-height:1.75;margin-bottom:10px}
+#mk-panel .mk-row{display:grid;grid-template-columns:minmax(0,1fr) 74px 34px;gap:10px;align-items:end;padding:14px 0;border-bottom:1px solid #e1e7e6}
+#mk-panel .mk-row label>span:first-child{display:block;font-weight:600;margin-bottom:4px}
+#mk-panel .mk-row .select2,#mk-panel .mk-row input{float:none;width:100%!important;min-width:0;max-width:100%;margin:0}
+#mk-panel .mk-row .mk-remove{font-size:17px;line-height:1.4;height:32px}
+#mk-panel .mk-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:15px}
+#mk-panel output{direction:ltr;font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:660px){#mk-panel .mk-row{grid-template-columns:minmax(0,1fr) 44px}#mk-panel .mk-row label:first-child{grid-column:1/-1}}
+:is(.woocommerce .summary,.elementor-widget-marsa-bundle) .mk-box{margin:1.2rem 0;border:1px solid #8885;border-radius:var(--md-radius,18px);overflow:hidden;font-size:14px;line-height:1.65;text-align:start}
+.mk-box .mk-heading{display:flex;gap:6px 12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:color-mix(in srgb,currentColor 5%,transparent);padding:14px 18px}
+.mk-box .mk-heading span{font-size:12px;font-weight:500}
+:is(.woocommerce .summary,.elementor-widget-marsa-bundle) .mk-box ul{list-style:none;margin:0;padding:0 16px}
+.mk-box ul li{display:grid;grid-template-columns:54px minmax(0,1fr) auto;align-items:center;gap:12px;margin:0;padding:12px 0}
+.mk-box li+li{border-top:1px solid #8883}
+.mk-box ul li img{height:54px;width:54px;object-fit:cover;border-radius:10px;margin:0}
+.mk-box li a,.mk-box li span{color:inherit;overflow-wrap:anywhere;font-weight:500;font-size:14px;text-decoration:none}
+.mk-box li a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:4px}
+.mk-box li bdi{font-size:13px;direction:ltr;font-weight:600;border:1px solid #8885;border-radius:50px;padding:2px 9px}
+
+.mk-box .mk-heading>*{overflow-wrap:anywhere}
+.mk-box.mk-text li{grid-template-columns:minmax(0,1fr) auto}
+.mk-box.mk-compact ul li{padding:8px 0}
+.elementor-widget-marsa-bundle .mk-box.mk-grid ul{display:grid;grid-template-columns:repeat(var(--mk-cols,2),minmax(0,1fr));gap:12px;padding:14px}
+.mk-box.mk-grid ul li{display:flex;flex-direction:column;justify-content:start;gap:9px;text-align:center;border:1px solid #8884;border-radius:12px;padding:9px;min-width:0}
+.mk-box.mk-grid ul li img{width:100%;aspect-ratio:4/3;height:auto}
+.mk-box.mk-grid li :is(a,span){max-width:100%}
+.mk-box.mk-grid li bdi{margin-block-start:auto}
+.elementor-widget-marsa-bundle .mk-box{margin:0}
+.mk-box a:focus-visible{outline:2px solid currentColor;outline-offset:2px}

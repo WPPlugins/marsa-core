@@ -1,0 +1,7606 @@
+# Copyright (C) 2026 Hossam Hamed
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-27T11:28:08+00:00\n"
+"Project-Id-Version: Marsa Core – Forms, Entries & Elementor Widgets 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/marsa-core\n"
+"X-Domain: marsa-core\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: marsa-core.php:4
+msgid "Marsa Core – Forms, Entries & Elementor Widgets"
+msgstr ""
+
+#. Description of the plugin
+#: marsa-core.php:5
+msgid "Visual forms, private submission inbox and Elementor form widgets for service websites and shops."
+msgstr ""
+
+#. Author of the plugin
+#: marsa-core.php:7
+msgid "Hossam Hamed"
+msgstr ""
+
+#: inc/agency.php:20
+msgid "Client workspace"
+msgstr ""
+
+#: inc/agency.php:53
+#: inc/agency.php:131
+#: inc/menu.php:22
+msgid "Agency and clients"
+msgstr ""
+
+#: inc/agency.php:74
+msgid "Open workspace"
+msgstr ""
+
+#: inc/agency.php:86
+msgid "Visit website"
+msgstr ""
+
+#: inc/agency.php:87
+msgid "Contact support"
+msgstr ""
+
+#: inc/agency.php:88
+msgid "Media library"
+msgstr ""
+
+#: inc/agency.php:89
+#: inc/catalog-widget.php:15
+#: inc/suite.php:243
+msgid "Products"
+msgstr ""
+
+#: inc/agency.php:98
+msgid "View only"
+msgstr ""
+
+#: inc/agency.php:100
+msgid "Protected sections"
+msgstr ""
+
+#: inc/agency.php:105
+msgid "View"
+msgstr ""
+
+#: inc/agency.php:109
+msgid "Edit in Elementor"
+msgstr ""
+
+#: inc/agency.php:109
+msgid "Edit"
+msgstr ""
+
+#: inc/agency.php:121
+#: inc/inbox.php:159
+#: inc/studio.php:174
+msgid "Save changes"
+msgstr ""
+
+#: inc/agency.php:132
+#: inc/data.php:107
+#: inc/guard.php:110
+#: inc/order-fields.php:75
+#: inc/studio.php:113
+msgid "Settings saved."
+msgstr ""
+
+#: inc/agency.php:133
+msgid "This workspace grants no new permissions. Administrators keep their usual access. Only selected users are affected."
+msgstr ""
+
+#: inc/agency.php:135
+msgid "Client identity"
+msgstr ""
+
+#: inc/agency.php:136
+msgid "Agency name"
+msgstr ""
+
+#: inc/agency.php:136
+msgid "Support link (HTTPS)"
+msgstr ""
+
+#: inc/agency.php:138
+msgid "Welcome message"
+msgstr ""
+
+#: inc/agency.php:139
+msgid "Choose logo"
+msgstr ""
+
+#: inc/agency.php:139
+#: inc/builder.php:39
+#: inc/pages/editor.php:66
+#: inc/product-studio.php:61
+#: inc/section-editor.php:25
+#: inc/shopping.php:64
+msgid "Remove"
+msgstr ""
+
+#: inc/agency.php:140
+msgid "Use agency name for the Elementor widget group and widget titles"
+msgstr ""
+
+#: inc/agency.php:140
+msgid "Hide menu shortcuts for comments, tools and templates. This only changes navigation."
+msgstr ""
+
+#: inc/agency.php:142
+msgid "Client accounts"
+msgstr ""
+
+#: inc/agency.php:144
+msgid "Choose staff accounts after adding a contributor, author, editor or shop manager in Users."
+msgstr ""
+
+#: inc/agency.php:147
+msgid "Client shortcuts"
+msgstr ""
+
+#: inc/agency.php:148
+msgid "Find a document"
+msgstr ""
+
+#: inc/agency.php:148
+msgid "Filter by name or ID"
+msgstr ""
+
+#: inc/agency.php:151
+msgid "Editing restrictions"
+msgstr ""
+
+#: inc/agency.php:151
+msgid "Choose a published page, post or saved template. These restrictions apply to every client selected here."
+msgstr ""
+
+#: inc/agency.php:152
+#: inc/agency.php:169
+msgid "Document"
+msgstr ""
+
+#: inc/agency.php:154
+#: inc/suite.php:371
+msgid "Inspect"
+msgstr ""
+
+#: inc/agency.php:159
+msgid "Lock editing and deletion of this document"
+msgstr ""
+
+#: inc/agency.php:162
+msgid "Or protect selected top-level Elementor sections. Their content and position are retained on save."
+msgstr ""
+
+#: inc/agency.php:168
+msgid "Protected documents"
+msgstr ""
+
+#: inc/agency.php:169
+msgid "sections"
+msgstr ""
+
+#: inc/agency.php:170
+msgid "No restrictions yet."
+msgstr ""
+
+#: inc/agency.php:192
+msgid "Incomplete form"
+msgstr ""
+
+#: inc/agency.php:259
+msgid "Protected Elementor sections are retained on save. See your workspace for details."
+msgstr ""
+
+#: inc/agency.php:273
+msgid "Protected section"
+msgstr ""
+
+#: inc/atelier-widget.php:24
+msgid "WooCommerce section"
+msgstr ""
+
+#: inc/atelier-widget.php:24
+#: inc/library.php:58
+msgid "Product title"
+msgstr ""
+
+#: inc/atelier-widget.php:24
+#: inc/catalog-widget.php:80
+#: inc/shopping.php:75
+msgid "Price"
+msgstr ""
+
+#: inc/atelier-widget.php:24
+#: inc/catalog-widget.php:79
+#: inc/design-kit.php:71
+msgid "Rating"
+msgstr ""
+
+#: inc/atelier-widget.php:24
+msgid "Short description"
+msgstr ""
+
+#: inc/atelier-widget.php:24
+msgid "Metadata"
+msgstr ""
+
+#: inc/atelier-widget.php:28
+msgid "Use once in a Marsa Desk intro template. The current page or shop is inserted here."
+msgstr ""
+
+#: inc/atelier-widget.php:31
+#: inc/atelier-widget.php:71
+#: inc/kit-widget.php:27
+#: inc/kit-widget.php:70
+#: inc/pages/editor.php:96
+#: inc/studio.php:183
+msgid "Heading"
+msgstr ""
+
+#: inc/atelier-widget.php:35
+#: inc/atelier-widget.php:43
+#: inc/catalog-widget.php:77
+#: inc/design-kit.php:57
+#: inc/elements.php:39
+#: inc/frame.php:29
+#: inc/library-widget.php:25
+#: inc/pages/editor.php:205
+msgid "Image"
+msgstr ""
+
+#: inc/atelier-widget.php:36
+msgid "Caption"
+msgstr ""
+
+#: inc/atelier-widget.php:39
+#: inc/design-kit.php:32
+#: inc/design-kit.php:55
+#: inc/design-kit.php:98
+#: inc/elements.php:33
+#: inc/elements.php:43
+#: inc/interactive.php:23
+#: inc/library-widget.php:25
+#: inc/library-widget.php:38
+#: inc/library-widget.php:58
+#: inc/library-widget.php:81
+msgid "Title"
+msgstr ""
+
+#: inc/atelier-widget.php:40
+msgid "Category / label"
+msgstr ""
+
+#: inc/atelier-widget.php:41
+#: inc/atelier-widget.php:71
+#: inc/design-kit.php:61
+#: inc/design-kit.php:99
+#: inc/elements.php:34
+#: inc/elements.php:46
+#: inc/library-widget.php:25
+#: inc/pages/editor.php:209
+#: inc/sections.php:11
+#: inc/sections.php:12
+#: inc/sections.php:17
+#: inc/sections.php:18
+#: inc/studio.php:184
+msgid "Description"
+msgstr ""
+
+#: inc/atelier-widget.php:42
+#: inc/interactive.php:59
+msgid "Unit price"
+msgstr ""
+
+#: inc/atelier-widget.php:44
+#: inc/elements.php:32
+#: inc/sections.php:14
+#: inc/sections.php:17
+msgid "Button label"
+msgstr ""
+
+#: inc/atelier-widget.php:45
+#: inc/design-kit.php:39
+#: inc/design-kit.php:64
+#: inc/elements.php:36
+#: inc/library-widget.php:25
+#: inc/sections.php:11
+#: inc/sections.php:14
+#: inc/sections.php:17
+msgid "Link"
+msgstr ""
+
+#: inc/atelier-widget.php:47
+msgid "Discover"
+msgstr ""
+
+#: inc/atelier-widget.php:47
+msgid "Plan"
+msgstr ""
+
+#: inc/atelier-widget.php:47
+msgid "Launch"
+msgstr ""
+
+#: inc/atelier-widget.php:48
+#: inc/design-kit.php:85
+#: inc/elements.php:54
+#: inc/frame.php:48
+#: inc/interactive.php:61
+#: inc/library-widget.php:25
+#: inc/library-widget.php:63
+msgid "Items"
+msgstr ""
+
+#: inc/atelier-widget.php:49
+#: inc/interactive.php:56
+msgid "Currency"
+msgstr ""
+
+#: inc/atelier-widget.php:53
+msgid "Request form"
+msgstr ""
+
+#: inc/atelier-widget.php:57
+#: inc/interactive.php:38
+msgid "Limit"
+msgstr ""
+
+#: inc/atelier-widget.php:58
+msgid "Words per minute"
+msgstr ""
+
+#: inc/atelier-widget.php:61
+msgid "Source"
+msgstr ""
+
+#: inc/atelier-widget.php:63
+msgid "Allowed key"
+msgstr ""
+
+#: inc/atelier-widget.php:64
+msgid "Empty state (blank hides)"
+msgstr ""
+
+#: inc/atelier-widget.php:67
+#: inc/frame.php:58
+#: inc/piece.php:127
+#: inc/piece.php:136
+#: inc/section-widget.php:71
+msgid "Appearance"
+msgstr ""
+
+#: inc/atelier-widget.php:68
+#: inc/creative.php:38
+msgid "Preset"
+msgstr ""
+
+#: inc/atelier-widget.php:68
+msgid "Simple"
+msgstr ""
+
+#: inc/atelier-widget.php:68
+msgid "Paper"
+msgstr ""
+
+#: inc/atelier-widget.php:68
+#: inc/piece.php:127
+msgid "Solid"
+msgstr ""
+
+#: inc/atelier-widget.php:68
+#: inc/builder.php:61
+#: inc/design-kit.php:37
+#: inc/piece.php:127
+msgid "Outline"
+msgstr ""
+
+#: inc/atelier-widget.php:70
+#: inc/creative.php:47
+#: inc/frame.php:62
+#: inc/interactive.php:72
+#: inc/piece.php:94
+#: inc/piece.php:116
+#: inc/piece.php:141
+msgid "Text"
+msgstr ""
+
+#: inc/atelier-widget.php:70
+msgid "Surface"
+msgstr ""
+
+#: inc/atelier-widget.php:70
+msgid "Highlight"
+msgstr ""
+
+#: inc/atelier-widget.php:70
+#: inc/creative.php:44
+#: inc/interactive.php:107
+#: inc/kit-widget.php:80
+#: inc/piece.php:90
+msgid "Hover"
+msgstr ""
+
+#: inc/atelier-widget.php:71
+msgid "Item title"
+msgstr ""
+
+#: inc/atelier-widget.php:71
+#: inc/frame.php:26
+#: inc/interactive.php:42
+#: inc/interactive.php:109
+#: inc/order-fields.php:89
+msgid "Label"
+msgstr ""
+
+#: inc/atelier-widget.php:71
+msgid "Links"
+msgstr ""
+
+#: inc/atelier-widget.php:76
+msgid "Align"
+msgstr ""
+
+#: inc/atelier-widget.php:76
+#: inc/catalog-widget.php:100
+#: inc/library-widget.php:79
+msgid "Start"
+msgstr ""
+
+#: inc/atelier-widget.php:76
+#: inc/catalog-widget.php:100
+#: inc/library-widget.php:79
+#: inc/piece.php:138
+msgid "Center"
+msgstr ""
+
+#: inc/atelier-widget.php:76
+#: inc/catalog-widget.php:100
+#: inc/library-widget.php:79
+msgid "End"
+msgstr ""
+
+#: inc/atelier-widget.php:77
+#: inc/frame.php:64
+#: inc/interactive.php:74
+msgid "Gap"
+msgstr ""
+
+#: inc/atelier-widget.php:77
+#: inc/frame.php:64
+#: inc/interactive.php:74
+#: inc/kit-widget.php:61
+#: inc/suite.php:392
+msgid "Radius"
+msgstr ""
+
+#: inc/atelier-widget.php:77
+msgid "Image height"
+msgstr ""
+
+#: inc/atelier-widget.php:77
+#: inc/catalog-widget.php:154
+#: inc/kit-widget.php:65
+#: inc/nested.php:24
+#: inc/piece.php:161
+msgid "Padding"
+msgstr ""
+
+#: inc/atelier-widget.php:78
+msgid "Grid columns"
+msgstr ""
+
+#: inc/atelier-widget.php:113
+#: inc/data.php:59
+#: inc/frame.php:52
+#: inc/frame.php:119
+#: inc/lib-dynamic.php:24
+#: inc/suite.php:6
+msgid "Search"
+msgstr ""
+
+#: inc/atelier-widget.php:113
+msgid "Search…"
+msgstr ""
+
+#: inc/atelier-widget.php:127
+#: inc/elements.php:33
+#: inc/elements.php:83
+#: inc/interactive.php:98
+msgid "Details"
+msgstr ""
+
+#: inc/atelier-widget.php:130
+msgid "Done"
+msgstr ""
+
+#: inc/atelier.php:7
+msgid "Native page area"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Hero stories"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Sticky cards"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Horizontal gallery"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Scroll chapters"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Spotlight cards"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Perspective gallery"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Interactive showcase"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Split screen"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Service finder"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Cost estimator"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Branch directory"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Team profiles"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Success stories"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Certificates"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Company history"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Progress steps"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Quote request"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "File index"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Service comparison"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Outline heading"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Image type"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Animated gradient"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Image wipe"
+msgstr ""
+
+#: inc/atelier.php:8
+msgid "Vertical headlines"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Current page title"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Current excerpt"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Featured cover"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Reading time"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Last update"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Current terms"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Sibling pages"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Child pages"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Editorial list"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Archive heading"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Search heading"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "More by this author"
+msgstr ""
+
+#: inc/atelier.php:9
+#: inc/frame.php:28
+msgid "Site identity"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Menu cards"
+msgstr ""
+
+#: inc/atelier.php:9
+msgid "Public custom field"
+msgstr ""
+
+#: inc/atelier.php:12
+msgid "Product summary part"
+msgstr ""
+
+#: inc/atelier.php:12
+msgid "SKU with copy"
+msgstr ""
+
+#: inc/atelier.php:12
+msgid "Calculated savings"
+msgstr ""
+
+#: inc/atelier.php:12
+msgid "Cart recommendations"
+msgstr ""
+
+#: inc/atelier.php:12
+msgid "Upgrades"
+msgstr ""
+
+#: inc/atelier.php:12
+msgid "Product dimensions"
+msgstr ""
+
+#: inc/atelier.php:12
+msgid "Shipping weight"
+msgstr ""
+
+#: inc/atelier.php:12
+#: inc/catalog-widget.php:174
+#: inc/catalog-widget.php:307
+#: inc/fields.php:12
+#: inc/pages/editor.php:207
+msgid "Product categories"
+msgstr ""
+
+#: inc/atelier.php:12
+msgid "Variation reference"
+msgstr ""
+
+#: inc/atelier.php:12
+msgid "Cart totals link"
+msgstr ""
+
+#: inc/atelier.php:12
+msgid "Review shortcut"
+msgstr ""
+
+#: inc/atelier.php:12
+msgid "Sale end date"
+msgstr ""
+
+#: inc/atelier.php:63
+msgid "min"
+msgstr ""
+
+#: inc/atelier.php:83
+#: inc/sections.php:10
+msgid "Reviews"
+msgstr ""
+
+#: inc/builder.php:4
+msgid "Field studio"
+msgstr ""
+
+#: inc/builder.php:5
+msgid "Delivery and appearance"
+msgstr ""
+
+#: inc/builder.php:9
+#: inc/fields.php:8
+msgid "Full name"
+msgstr ""
+
+#: inc/builder.php:10
+#: inc/display.php:72
+#: inc/fields.php:8
+#: inc/library-widget.php:25
+#: inc/order-fields.php:13
+#: inc/order-fields.php:20
+msgid "Email"
+msgstr ""
+
+#: inc/builder.php:11
+msgid "Message"
+msgstr ""
+
+#: inc/builder.php:12
+#: inc/fields.php:12
+msgid "Page or product context"
+msgstr ""
+
+#: inc/builder.php:13
+#: inc/fields.php:8
+#: inc/lib-content.php:64
+#: inc/library-widget.php:25
+#: inc/library-widget.php:38
+#: inc/order-fields.php:12
+msgid "Phone"
+msgstr ""
+
+#: inc/builder.php:14
+msgid "Preferred date and time"
+msgstr ""
+
+#: inc/builder.php:15
+msgid "Requested service"
+msgstr ""
+
+#: inc/builder.php:16
+msgid "I agree to receive the newsletter."
+msgstr ""
+
+#: inc/builder.php:19
+#: inc/logic.php:137
+msgid "Budget"
+msgstr ""
+
+#: inc/builder.php:19
+msgid "Project brief"
+msgstr ""
+
+#: inc/builder.php:20
+#: inc/catalog-purchase.php:102
+#: inc/fields.php:12
+#: inc/interactive.php:188
+msgid "Quantity"
+msgstr ""
+
+#: inc/builder.php:23
+#: inc/interactive.php:86
+msgid "Position"
+msgstr ""
+
+#: inc/builder.php:23
+msgid "Résumé"
+msgstr ""
+
+#: inc/builder.php:24
+#: inc/fields.php:11
+msgid "Star rating"
+msgstr ""
+
+#: inc/builder.php:27
+msgid "Project details"
+msgstr ""
+
+#: inc/builder.php:28
+msgid "How likely are you to recommend us?"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Match rules"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "All rules"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Any rule"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Comparison"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Equals"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Does not equal"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Second field"
+msgstr ""
+
+#: inc/builder.php:39
+#: inc/design-kit.php:68
+msgid "Second value"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Second comparison"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Add field"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Field label"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Help text"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Placeholder or default"
+msgstr ""
+
+#: inc/builder.php:39
+#: inc/display.php:63
+msgid "Required"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Half width"
+msgstr ""
+
+#: inc/builder.php:39
+#: inc/pages/editor.php:66
+#: inc/section-editor.php:25
+msgid "Move up"
+msgstr ""
+
+#: inc/builder.php:39
+#: inc/pages/editor.php:66
+#: inc/section-editor.php:25
+msgid "Move down"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Duplicate"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Options, one per line"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Rows or column headings, one per line"
+msgstr ""
+
+#: inc/builder.php:39
+#: inc/lib-commerce.php:13
+msgid "Minimum"
+msgstr ""
+
+#: inc/builder.php:39
+#: inc/lib-commerce.php:14
+msgid "Maximum"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Show when"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Always visible"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Matches value"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Quantity field"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "One unit"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Label | image URL"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Group | option"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Item | unit price"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Add choices first"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Choose a field"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Replace current fields with this template?"
+msgstr ""
+
+#: inc/builder.php:39
+#: inc/design-kit.php:51
+#: inc/design-kit.php:73
+#: inc/elements.php:56
+#: inc/library-widget.php:25
+#: inc/library-widget.php:63
+msgid "First option"
+msgstr ""
+
+#: inc/builder.php:39
+#: inc/design-kit.php:52
+#: inc/design-kit.php:73
+#: inc/elements.php:56
+#: inc/library-widget.php:25
+#: inc/library-widget.php:63
+msgid "Second option"
+msgstr ""
+
+#: inc/builder.php:39
+#: inc/piece.php:116
+#: inc/sections.php:9
+msgid "Question"
+msgstr ""
+
+#: inc/builder.php:39
+#: inc/section-editor.php:25
+msgid "Item"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Select an earlier choice field"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Use 1 for checked consent"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Keep at least one input field."
+msgstr ""
+
+#: inc/builder.php:39
+msgid "First number"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Second number"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Operation"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Add"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Subtract"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Multiply"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Divide"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Use # for a digit, A for a letter"
+msgstr ""
+
+#: inc/builder.php:39
+msgid "Enter a choice value, yes/no, or 1 for consent"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Conditional logic"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Add condition"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Add alternative group"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Any group can match. Each group supports up to eight conditions."
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Apply when"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "All conditions"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Any condition"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Condition source"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Remove condition"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Remove group"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "OR"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/display.php:123
+msgid "Group"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Value"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Contains"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Starts with"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Ends with"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Greater than"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "At least"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Less than"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "At most"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/interactive.php:27
+#: inc/interactive.php:156
+#: inc/pages/sections.php:85
+#: inc/sections.php:190
+msgid "After"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "On or after"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/interactive.php:25
+#: inc/interactive.php:156
+#: inc/pages/sections.php:85
+#: inc/sections.php:190
+msgid "Before"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "On or before"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Is empty"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Has a value"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Missing field"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Missing option"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "No conditions"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Checked"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/fields.php:104
+#: inc/order-fields.php:151
+msgid "Yes"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/fields.php:104
+msgid "No"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/suite.php:384
+msgid "Conditions"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Review the marked conditions before saving. Use an earlier field and a valid value."
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/builder.php:176
+msgid "The fields and delivery rules could not be saved. Review the conditions and try again."
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/builder.php:76
+msgid "First matching group wins. Remove all conditions to disable this route."
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/builder.php:90
+msgid "Confirmation for this route"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Add a supported field first."
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/display.php:25
+msgid "Choose an option"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/builder.php:45
+msgid "Project planner"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:136
+msgid "Project type"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:133
+#: inc/logic.php:136
+#: inc/studio.php:129
+#: inc/suite.php:273
+msgid "Online store"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:136
+#: inc/suite.php:267
+msgid "Service website"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:138
+msgid "Urgent delivery"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:144
+msgid "Launch date"
+msgstr ""
+
+#: inc/builder.php:40
+msgid "Project scope"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:139
+#: inc/pages/editor.php:208
+msgid "Number of products"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:145
+msgid "Project requirements"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:146
+msgid "How can we contact you?"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:140
+msgid "Priority project details"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:152
+msgid "Order volume"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/builder.php:45
+msgid "Wholesale enquiry"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:150
+msgid "Customer type"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:150
+#: inc/logic.php:151
+#: inc/logic.php:153
+msgid "Business"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:150
+msgid "Individual"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:151
+msgid "Trade name"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:153
+msgid "Extra details"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/builder.php:45
+msgid "Training request"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:159
+msgid "Participants"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:157
+msgid "Training format"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:157
+#: inc/logic.php:158
+msgid "On site"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:157
+msgid "Remote"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:158
+msgid "Training location"
+msgstr ""
+
+#: inc/builder.php:40
+#: inc/logic.php:160
+msgid "Group requirements"
+msgstr ""
+
+#: inc/builder.php:44
+msgid "Field library"
+msgstr ""
+
+#: inc/builder.php:44
+msgid "Find a field"
+msgstr ""
+
+#: inc/builder.php:45
+msgid "Start with a template"
+msgstr ""
+
+#: inc/builder.php:45
+#: inc/fields.php:8
+#: inc/start.php:7
+msgid "Contact"
+msgstr ""
+
+#: inc/builder.php:45
+#: inc/start.php:8
+msgid "Request a quote"
+msgstr ""
+
+#: inc/builder.php:45
+msgid "Product enquiry"
+msgstr ""
+
+#: inc/builder.php:45
+#: inc/fields.php:11
+msgid "Survey"
+msgstr ""
+
+#: inc/builder.php:45
+#: inc/start.php:9
+msgid "Booking request"
+msgstr ""
+
+#: inc/builder.php:45
+#: inc/creative.php:18
+msgid "Appointment request"
+msgstr ""
+
+#: inc/builder.php:45
+msgid "Job application"
+msgstr ""
+
+#: inc/builder.php:45
+msgid "Customer feedback"
+msgstr ""
+
+#: inc/builder.php:45
+msgid "Newsletter"
+msgstr ""
+
+#: inc/builder.php:45
+msgid "Consultation request"
+msgstr ""
+
+#: inc/builder.php:45
+msgid "Multi-step enquiry"
+msgstr ""
+
+#: inc/builder.php:57
+msgid "Submit button"
+msgstr ""
+
+#: inc/builder.php:57
+msgid "Confirmation message"
+msgstr ""
+
+#: inc/builder.php:57
+msgid "Notification email (optional)"
+msgstr ""
+
+#: inc/builder.php:57
+msgid "Quote currency label"
+msgstr ""
+
+#: inc/builder.php:60
+#: inc/widget.php:36
+msgid "Field style"
+msgstr ""
+
+#: inc/builder.php:61
+msgid "Soft fill"
+msgstr ""
+
+#: inc/builder.php:61
+#: inc/design-kit.php:37
+#: inc/frame.php:37
+#: inc/piece.php:127
+msgid "Underline"
+msgstr ""
+
+#: inc/builder.php:65
+msgid "Allow manual drafts in this tab"
+msgstr ""
+
+#: inc/builder.php:66
+msgid "Step indicator"
+msgstr ""
+
+#: inc/builder.php:67
+msgid "Progress bar"
+msgstr ""
+
+#: inc/builder.php:67
+msgid "Segments"
+msgstr ""
+
+#: inc/builder.php:67
+msgid "Text only"
+msgstr ""
+
+#: inc/builder.php:75
+msgid "Conditional delivery"
+msgstr ""
+
+#: inc/builder.php:87
+msgid "Rule"
+msgstr ""
+
+#: inc/builder.php:91
+msgid "Alternative notification email"
+msgstr ""
+
+#: inc/builder.php:92
+msgid "Up to three recipients, separated by commas."
+msgstr ""
+
+#: inc/builder.php:94
+msgid "Thank-you page"
+msgstr ""
+
+#: inc/builder.php:110
+msgid "Preview saved form"
+msgstr ""
+
+#: inc/builder.php:133
+#: inc/fields.php:148
+#: inc/form-tools.php:32
+msgid "Send request"
+msgstr ""
+
+#: inc/builder.php:133
+#: inc/fields.php:148
+#: inc/form-tools.php:33
+msgid "Your request has been received."
+msgstr ""
+
+#: inc/catalog-purchase.php:12
+msgid "Choose visually"
+msgstr ""
+
+#: inc/catalog-purchase.php:14
+#: inc/library.php:62
+msgid "Add to cart"
+msgstr ""
+
+#: inc/catalog-purchase.php:20
+msgid "Tablet button"
+msgstr ""
+
+#: inc/catalog-purchase.php:21
+msgid "Match desktop"
+msgstr ""
+
+#: inc/catalog-purchase.php:24
+msgid "Mobile button"
+msgstr ""
+
+#: inc/catalog-purchase.php:25
+msgid "Match tablet"
+msgstr ""
+
+#: inc/catalog-purchase.php:28
+msgid "Simple product button text"
+msgstr ""
+
+#: inc/catalog-purchase.php:29
+msgid "Use WooCommerce text"
+msgstr ""
+
+#: inc/catalog-purchase.php:33
+msgid "Show added quantity after AJAX"
+msgstr ""
+
+#: inc/catalog-purchase.php:36
+msgid "Minimum button height"
+msgstr ""
+
+#: inc/catalog-purchase.php:39
+msgid "Pressed background"
+msgstr ""
+
+#: inc/catalog-purchase.php:40
+msgid "Added background"
+msgstr ""
+
+#: inc/catalog-purchase.php:41
+msgid "Added text and icon"
+msgstr ""
+
+#: inc/catalog-purchase.php:46
+msgid "Quantity and merchandising"
+msgstr ""
+
+#: inc/catalog-purchase.php:49
+msgid "Quantity selector"
+msgstr ""
+
+#: inc/catalog-purchase.php:50
+#: inc/data.php:72
+#: inc/data.php:78
+#: inc/inbox.php:149
+#: inc/operations.php:11
+#: inc/service.php:22
+#: inc/suite.php:327
+msgid "Off"
+msgstr ""
+
+#: inc/catalog-purchase.php:50
+msgid "Rounded stepper"
+msgstr ""
+
+#: inc/catalog-purchase.php:50
+msgid "Minimal underline"
+msgstr ""
+
+#: inc/catalog-purchase.php:50
+msgid "Separate keys"
+msgstr ""
+
+#: inc/catalog-purchase.php:51
+msgid "Only for simple products with whole-unit quantities. Variations keep their own options."
+msgstr ""
+
+#: inc/catalog-purchase.php:54
+msgid "Hide quantity selector"
+msgstr ""
+
+#: inc/catalog-purchase.php:57
+msgid "Quantity controls"
+msgstr ""
+
+#: inc/catalog-purchase.php:58
+msgid "Quantity surface"
+msgstr ""
+
+#: inc/catalog-purchase.php:60
+msgid "Show percent instead of Sale"
+msgstr ""
+
+#: inc/catalog-purchase.php:61
+msgid "Uses the current sale price of simple products. Excludes coupons and cart discounts."
+msgstr ""
+
+#: inc/catalog-purchase.php:63
+msgid "Discount text"
+msgstr ""
+
+#: inc/catalog-purchase.php:64
+msgid "Discount background"
+msgstr ""
+
+#: inc/catalog-purchase.php:66
+msgid "Show availability"
+msgstr ""
+
+#: inc/catalog-purchase.php:68
+msgid "Availability text"
+msgstr ""
+
+#: inc/catalog-purchase.php:103
+msgid "Decrease quantity"
+msgstr ""
+
+#: inc/catalog-purchase.php:105
+msgid "Increase quantity"
+msgstr ""
+
+#: inc/catalog-purchase.php:122
+msgid "Added to cart"
+msgstr ""
+
+#: inc/catalog-purchase.php:138
+#: inc/lib-commerce.php:35
+#: inc/lib-commerce.php:43
+#: inc/shopping.php:161
+msgid "Out of stock"
+msgstr ""
+
+#: inc/catalog-purchase.php:138
+msgid "Available on backorder"
+msgstr ""
+
+#: inc/catalog-purchase.php:138
+#: inc/lib-commerce.php:35
+#: inc/pages/links.php:211
+#: inc/shopping.php:161
+msgid "In stock"
+msgstr ""
+
+#: inc/catalog-widget.php:15
+#: inc/studio.php:59
+msgid "Marsa products"
+msgstr ""
+
+#: inc/catalog-widget.php:22
+#: inc/catalog-widget.php:47
+msgid "Use store settings"
+msgstr ""
+
+#: inc/catalog-widget.php:23
+msgid "Classic card"
+msgstr ""
+
+#: inc/catalog-widget.php:24
+msgid "Fine border"
+msgstr ""
+
+#: inc/catalog-widget.php:25
+msgid "Gallery arch"
+msgstr ""
+
+#: inc/catalog-widget.php:26
+msgid "Raised paper"
+msgstr ""
+
+#: inc/catalog-widget.php:27
+msgid "Tinted panel"
+msgstr ""
+
+#: inc/catalog-widget.php:28
+msgid "Dark caption"
+msgstr ""
+
+#: inc/catalog-widget.php:29
+msgid "Fashion portrait"
+msgstr ""
+
+#: inc/catalog-widget.php:30
+msgid "Editorial rule"
+msgstr ""
+
+#: inc/catalog-widget.php:31
+msgid "Circular image"
+msgstr ""
+
+#: inc/catalog-widget.php:32
+msgid "Offset shadow"
+msgstr ""
+
+#: inc/catalog-widget.php:33
+msgid "Ticket divider"
+msgstr ""
+
+#: inc/catalog-widget.php:34
+msgid "Accent stripe"
+msgstr ""
+
+#: inc/catalog-widget.php:35
+msgid "Inset gallery"
+msgstr ""
+
+#: inc/catalog-widget.php:36
+msgid "Capsule"
+msgstr ""
+
+#: inc/catalog-widget.php:37
+msgid "Journal"
+msgstr ""
+
+#: inc/catalog-widget.php:38
+msgid "Cut corners"
+msgstr ""
+
+#: inc/catalog-widget.php:39
+msgid "Halo"
+msgstr ""
+
+#: inc/catalog-widget.php:40
+msgid "Receipt"
+msgstr ""
+
+#: inc/catalog-widget.php:41
+msgid "Atelier"
+msgstr ""
+
+#: inc/catalog-widget.php:42
+msgid "Plinth"
+msgstr ""
+
+#: inc/catalog-widget.php:48
+msgid "Filled button"
+msgstr ""
+
+#: inc/catalog-widget.php:49
+msgid "Outline button"
+msgstr ""
+
+#: inc/catalog-widget.php:50
+msgid "Text and arrow"
+msgstr ""
+
+#: inc/catalog-widget.php:51
+msgid "Shopping bag icon"
+msgstr ""
+
+#: inc/catalog-widget.php:52
+msgid "Full width bar"
+msgstr ""
+
+#: inc/catalog-widget.php:53
+msgid "Bag and text"
+msgstr ""
+
+#: inc/catalog-widget.php:54
+msgid "Tinted capsule"
+msgstr ""
+
+#: inc/catalog-widget.php:55
+msgid "Square plus"
+msgstr ""
+
+#: inc/catalog-widget.php:56
+msgid "Split icon bar"
+msgstr ""
+
+#: inc/catalog-widget.php:57
+msgid "Ticket"
+msgstr ""
+
+#: inc/catalog-widget.php:58
+msgid "Raised circle"
+msgstr ""
+
+#: inc/catalog-widget.php:59
+msgid "Editorial underline"
+msgstr ""
+
+#: inc/catalog-widget.php:69
+#: inc/kit-widget.php:56
+msgid "Card design"
+msgstr ""
+
+#: inc/catalog-widget.php:72
+msgid "Card style"
+msgstr ""
+
+#: inc/catalog-widget.php:78
+msgid "Product name"
+msgstr ""
+
+#: inc/catalog-widget.php:83
+msgid "Arrange card parts"
+msgstr ""
+
+#: inc/catalog-widget.php:86
+msgid "Order"
+msgstr ""
+
+#: inc/catalog-widget.php:87
+msgid "Hide"
+msgstr ""
+
+#: inc/catalog-widget.php:89
+msgid "Hide sale label"
+msgstr ""
+
+#: inc/catalog-widget.php:90
+msgid "Hide purchase button"
+msgstr ""
+
+#: inc/catalog-widget.php:91
+msgid "Button position"
+msgstr ""
+
+#: inc/catalog-widget.php:91
+msgid "After details"
+msgstr ""
+
+#: inc/catalog-widget.php:91
+msgid "Above details"
+msgstr ""
+
+#: inc/catalog-widget.php:94
+msgid "Hover effect"
+msgstr ""
+
+#: inc/catalog-widget.php:95
+#: inc/motion.php:7
+msgid "None"
+msgstr ""
+
+#: inc/catalog-widget.php:95
+msgid "Lift"
+msgstr ""
+
+#: inc/catalog-widget.php:96
+msgid "Shadow"
+msgstr ""
+
+#: inc/catalog-widget.php:96
+msgid "Enlarge image"
+msgstr ""
+
+#: inc/catalog-widget.php:99
+msgid "Text alignment"
+msgstr ""
+
+#: inc/catalog-widget.php:103
+msgid "Card background"
+msgstr ""
+
+#: inc/catalog-widget.php:104
+#: inc/library-widget.php:85
+msgid "Title color"
+msgstr ""
+
+#: inc/catalog-widget.php:105
+msgid "Title typography"
+msgstr ""
+
+#: inc/catalog-widget.php:107
+msgid "Price color"
+msgstr ""
+
+#: inc/catalog-widget.php:108
+msgid "Price typography"
+msgstr ""
+
+#: inc/catalog-widget.php:113
+msgid "Add to cart button"
+msgstr ""
+
+#: inc/catalog-widget.php:115
+msgid "Button style"
+msgstr ""
+
+#: inc/catalog-widget.php:120
+msgid "Purchase icon"
+msgstr ""
+
+#: inc/catalog-widget.php:121
+#: inc/product-studio.php:101
+msgid "Automatic"
+msgstr ""
+
+#: inc/catalog-widget.php:121
+msgid "Shopping bag"
+msgstr ""
+
+#: inc/catalog-widget.php:121
+#: inc/frame.php:123
+#: inc/lib-commerce.php:20
+#: inc/piece.php:38
+#: inc/suite.php:6
+msgid "Cart"
+msgstr ""
+
+#: inc/catalog-widget.php:121
+msgid "Plus"
+msgstr ""
+
+#: inc/catalog-widget.php:124
+#: inc/piece.php:81
+msgid "Icon size"
+msgstr ""
+
+#: inc/catalog-widget.php:127
+msgid "Text and icon"
+msgstr ""
+
+#: inc/catalog-widget.php:128
+msgid "Button background"
+msgstr ""
+
+#: inc/catalog-widget.php:129
+msgid "Hover text and icon"
+msgstr ""
+
+#: inc/catalog-widget.php:130
+#: inc/frame.php:62
+msgid "Hover background"
+msgstr ""
+
+#: inc/catalog-widget.php:136
+msgid "Carousel controls"
+msgstr ""
+
+#: inc/catalog-widget.php:138
+msgid "Move by"
+msgstr ""
+
+#: inc/catalog-widget.php:139
+msgid "One item"
+msgstr ""
+
+#: inc/catalog-widget.php:139
+msgid "Visible items"
+msgstr ""
+
+#: inc/catalog-widget.php:141
+msgid "Wrap at the ends"
+msgstr ""
+
+#: inc/catalog-widget.php:142
+msgid "Autoplay"
+msgstr ""
+
+#: inc/catalog-widget.php:143
+msgid "Seconds between slides"
+msgstr ""
+
+#: inc/catalog-widget.php:144
+msgid "Navigation color"
+msgstr ""
+
+#: inc/catalog-widget.php:158
+#: inc/creative.php:40
+#: inc/design-kit.php:92
+#: inc/library-widget.php:73
+msgid "Corner radius"
+msgstr ""
+
+#: inc/catalog-widget.php:167
+#: inc/fields.php:13
+#: inc/pages/editor.php:65
+#: inc/pages/editor.php:204
+#: inc/section-editor.php:32
+#: inc/section-widget.php:47
+msgid "Section heading"
+msgstr ""
+
+#: inc/catalog-widget.php:169
+#: inc/fields.php:13
+#: inc/interactive.php:70
+#: inc/kit-widget.php:31
+#: inc/section-editor.php:31
+#: inc/section-widget.php:49
+msgid "Layout"
+msgstr ""
+
+#: inc/catalog-widget.php:170
+msgid "Grid"
+msgstr ""
+
+#: inc/catalog-widget.php:170
+msgid "Carousel"
+msgstr ""
+
+#: inc/catalog-widget.php:179
+msgid "Product selection"
+msgstr ""
+
+#: inc/catalog-widget.php:181
+msgid "Select products by name"
+msgstr ""
+
+#: inc/catalog-widget.php:182
+msgid "Product IDs"
+msgstr ""
+
+#: inc/catalog-widget.php:183
+msgid "Latest products"
+msgstr ""
+
+#: inc/catalog-widget.php:183
+msgid "On sale"
+msgstr ""
+
+#: inc/catalog-widget.php:184
+#: inc/pages/links.php:81
+msgid "Featured products"
+msgstr ""
+
+#: inc/catalog-widget.php:184
+msgid "Best sellers"
+msgstr ""
+
+#: inc/catalog-widget.php:199
+msgid "Selected products"
+msgstr ""
+
+#: inc/catalog-widget.php:200
+msgid "Search the 500 latest products. Choose Product IDs for older items."
+msgstr ""
+
+#: inc/catalog-widget.php:203
+msgid "Product IDs, in display order"
+msgstr ""
+
+#: inc/catalog-widget.php:203
+msgid "Separate with commas. Only visible catalog products appear."
+msgstr ""
+
+#: inc/catalog-widget.php:206
+msgid "Products per reveal"
+msgstr ""
+
+#: inc/catalog-widget.php:206
+msgid "Auto on starter pages"
+msgstr ""
+
+#: inc/catalog-widget.php:206
+msgid "Show all"
+msgstr ""
+
+#: inc/catalog-widget.php:207
+msgid "More button"
+msgstr ""
+
+#: inc/catalog-widget.php:209
+msgid "Maximum items"
+msgstr ""
+
+#: inc/catalog-widget.php:211
+#: inc/design-kit.php:96
+#: inc/kit-widget.php:40
+#: inc/library-widget.php:77
+msgid "Columns"
+msgstr ""
+
+#: inc/catalog-widget.php:216
+msgid "Style"
+msgstr ""
+
+#: inc/catalog-widget.php:218
+msgid "Heading color"
+msgstr ""
+
+#: inc/catalog-widget.php:222
+#: inc/design-kit.php:92
+#: inc/elements.php:68
+#: inc/library-widget.php:73
+msgid "Spacing"
+msgstr ""
+
+#: inc/catalog-widget.php:227
+msgid "Image radius"
+msgstr ""
+
+#: inc/catalog-widget.php:260
+msgid "No items match the selected filters."
+msgstr ""
+
+#: inc/catalog-widget.php:292
+msgid "Play slides"
+msgstr ""
+
+#: inc/catalog-widget.php:292
+msgid "Pause slides"
+msgstr ""
+
+#: inc/catalog-widget.php:294
+msgid "Previous items"
+msgstr ""
+
+#: inc/catalog-widget.php:295
+msgid "Next items"
+msgstr ""
+
+#: inc/catalog-widget.php:307
+#: inc/studio.php:60
+msgid "Marsa product categories"
+msgstr ""
+
+#: inc/checkout.php:20
+msgid "Direct checkout"
+msgstr ""
+
+#: inc/checkout.php:21
+msgid "Go to checkout after adding a product with a classic WooCommerce button."
+msgstr ""
+
+#: inc/compatibility.php:30
+#: inc/compatibility.php:51
+msgid "Marsa Section"
+msgstr ""
+
+#: inc/compatibility.php:50
+#: inc/widget.php:34
+#: inc/widget.php:46
+msgid "Choose a form"
+msgstr ""
+
+#: inc/compatibility.php:51
+#: inc/section-editor.php:25
+#: inc/section-widget.php:46
+msgid "Choose a section"
+msgstr ""
+
+#: inc/connect.php:29
+msgid "Connections"
+msgstr ""
+
+#: inc/connect.php:35
+msgid "Optional. Save fields first. Enable Outgoing webhooks under Elements & modules. Only future entries are processed."
+msgstr ""
+
+#: inc/connect.php:36
+msgid "No Sodium. Configure tokens via wp-config.php only."
+msgstr ""
+
+#: inc/connect.php:40
+msgid "Enable delivery to this service"
+msgstr ""
+
+#: inc/connect.php:42
+msgid "1. Paste a private spreadsheet link and save. 2. Copy the generated script into a new private Apps Script project. Run prepareMarsa, authorize, deploy as Web App (execute as you, access Anyone). 3. Paste the /exec URL here, enable and save. Keep the script secret."
+msgstr ""
+
+#: inc/connect.php:45
+msgid "Rotate key and redeploy"
+msgstr ""
+
+#: inc/connect.php:50
+msgid "Forget saved token"
+msgstr ""
+
+#: inc/connect.php:58
+msgid "Choose fields to send. Do not include sensitive information."
+msgstr ""
+
+#: inc/connect.php:61
+msgid "Team notification only. Requires recipient opt-in. Charges may apply."
+msgstr ""
+
+#: inc/connect.php:63
+msgid "Email only"
+msgstr ""
+
+#: inc/connect.php:64
+msgid "Required opt-in"
+msgstr ""
+
+#: inc/connect.php:66
+msgid "Check connection on save, without inserting a row"
+msgstr ""
+
+#: inc/connect.php:100
+msgid "Incomplete settings. Delivery off."
+msgstr ""
+
+#: inc/connect.php:104
+msgid "Test passed"
+msgstr ""
+
+#: inc/connect.php:104
+msgid "Check deployment and key"
+msgstr ""
+
+#: inc/connect.php:105
+msgid "Ready, not tested"
+msgstr ""
+
+#: inc/connect.php:194
+#: inc/inbox.php:149
+msgid "Email notification"
+msgstr ""
+
+#: inc/connect.php:198
+msgid "For configured recipients. The private entry link is appended."
+msgstr ""
+
+#: inc/connect.php:199
+msgid "Subject"
+msgstr ""
+
+#: inc/connect.php:199
+msgid "Plain text"
+msgstr ""
+
+#: inc/connect.php:210
+msgid "Print or save as PDF"
+msgstr ""
+
+#: inc/creative.php:8
+msgid "Site logo and wordmark"
+msgstr ""
+
+#: inc/creative.php:8
+msgid "Responsive navigation"
+msgstr ""
+
+#: inc/creative.php:9
+msgid "Action and arrow"
+msgstr ""
+
+#: inc/creative.php:9
+msgid "Link column"
+msgstr ""
+
+#: inc/creative.php:10
+msgid "Search and cart"
+msgstr ""
+
+#: inc/creative.php:10
+msgid "Page breadcrumb"
+msgstr ""
+
+#: inc/creative.php:15
+msgid "Interactive hotspots"
+msgstr ""
+
+#: inc/creative.php:15
+msgid "Map with markers"
+msgstr ""
+
+#: inc/creative.php:15
+msgid "Nearest branch"
+msgstr ""
+
+#: inc/creative.php:16
+msgid "Template tabs"
+msgstr ""
+
+#: inc/creative.php:16
+#: inc/library.php:21
+msgid "Content switcher"
+msgstr ""
+
+#: inc/creative.php:16
+msgid "Template menu"
+msgstr ""
+
+#: inc/creative.php:17
+msgid "Conditional popup"
+msgstr ""
+
+#: inc/creative.php:17
+msgid "Video stories"
+msgstr ""
+
+#: inc/creative.php:17
+msgid "PDF reader"
+msgstr ""
+
+#: inc/creative.php:18
+msgid "Tiered estimate"
+msgstr ""
+
+#: inc/creative.php:19
+#: inc/pages/sections.php:8
+#: inc/sections.php:18
+msgid "Before and after"
+msgstr ""
+
+#: inc/creative.php:19
+msgid "Filtered post grid"
+msgstr ""
+
+#: inc/creative.php:37
+msgid "Marsa · Finishing"
+msgstr ""
+
+#: inc/creative.php:38
+msgid "Sheet"
+msgstr ""
+
+#: inc/creative.php:38
+msgid "Framed"
+msgstr ""
+
+#: inc/creative.php:38
+msgid "Elevated"
+msgstr ""
+
+#: inc/creative.php:38
+msgid "Frosted"
+msgstr ""
+
+#: inc/creative.php:39
+msgid "Inner padding"
+msgstr ""
+
+#: inc/creative.php:41
+msgid "Titles"
+msgstr ""
+
+#: inc/creative.php:41
+msgid "Body"
+msgstr ""
+
+#: inc/creative.php:41
+msgid "Actions"
+msgstr ""
+
+#: inc/creative.php:44
+#: inc/interactive.php:107
+#: inc/piece.php:90
+msgid "Normal"
+msgstr ""
+
+#: inc/creative.php:44
+#: inc/hub.php:34
+#: inc/interactive.php:107
+#: inc/piece.php:90
+#: inc/suite.php:287
+msgid "Active"
+msgstr ""
+
+#: inc/creative.php:48
+msgid "Button surface"
+msgstr ""
+
+#: inc/creative.php:55
+msgid "Image overlay"
+msgstr ""
+
+#: inc/data.php:5
+msgid "New lead"
+msgstr ""
+
+#: inc/data.php:5
+msgid "Contacted"
+msgstr ""
+
+#: inc/data.php:5
+msgid "Qualified"
+msgstr ""
+
+#: inc/data.php:5
+msgid "Won"
+msgstr ""
+
+#: inc/data.php:5
+msgid "Lost"
+msgstr ""
+
+#: inc/data.php:11
+#: inc/data.php:51
+#: inc/hub.php:25
+#: inc/menu.php:16
+msgid "Leads"
+msgstr ""
+
+#: inc/data.php:11
+#: inc/data.php:106
+#: inc/hub.php:26
+#: inc/menu.php:20
+msgid "Data and privacy"
+msgstr ""
+
+#: inc/data.php:14
+msgid "Settings"
+msgstr ""
+
+#: inc/data.php:18
+msgid "Unassigned"
+msgstr ""
+
+#: inc/data.php:33
+#: inc/start.php:26
+#: inc/studio.php:84
+#: inc/studio.php:159
+msgid "Invalid settings"
+msgstr ""
+
+#: inc/data.php:60
+msgid "All stages"
+msgstr ""
+
+#: inc/data.php:60
+#: inc/data.php:79
+msgid "Stage"
+msgstr ""
+
+#: inc/data.php:61
+msgid "All owners"
+msgstr ""
+
+#: inc/data.php:61
+#: inc/data.php:79
+#: inc/receipt.php:167
+msgid "Owner"
+msgstr ""
+
+#: inc/data.php:62
+#: inc/inbox.php:75
+#: inc/lib-commerce.php:15
+#: inc/reports.php:80
+#: inc/studio.php:150
+msgid "Filter"
+msgstr ""
+
+#: inc/data.php:63
+msgid "Reset"
+msgstr ""
+
+#: inc/data.php:66
+msgid "No leads found."
+msgstr ""
+
+#: inc/data.php:72
+msgid "Delivered"
+msgstr ""
+
+#: inc/data.php:72
+msgid "Failed"
+msgstr ""
+
+#: inc/data.php:72
+msgid "Queued"
+msgstr ""
+
+#: inc/data.php:72
+msgid "Skipped"
+msgstr ""
+
+#: inc/data.php:72
+msgid "Sending"
+msgstr ""
+
+#: inc/data.php:80
+msgid "Save"
+msgstr ""
+
+#: inc/data.php:90
+msgid "Confirm automatic deletion."
+msgstr ""
+
+#: inc/data.php:109
+msgid "Privacy tools use exact matches in email fields and account email for drafts. Inspect entries without an email manually. External copies are separate."
+msgstr ""
+
+#: inc/data.php:110
+msgid "Suggested privacy policy text"
+msgstr ""
+
+#: inc/data.php:110
+msgid "Export personal data"
+msgstr ""
+
+#: inc/data.php:110
+msgid "Erase personal data"
+msgstr ""
+
+#: inc/data.php:114
+msgid "Entry retention"
+msgstr ""
+
+#: inc/data.php:115
+msgid "Days to keep entries. Zero disables automatic deletion."
+msgstr ""
+
+#: inc/data.php:116
+msgid "Permanently delete older entries, including files and notes, up to 100 per daily run."
+msgstr ""
+
+#: inc/data.php:131
+#: inc/data.php:181
+#: marsa-core.php:98
+msgid "Marsa Forms"
+msgstr ""
+
+#: inc/design-kit.php:32
+#: inc/design-view.php:77
+#: inc/elements.php:32
+#: inc/elements.php:82
+#: inc/interactive.php:191
+#: inc/lib-content.php:12
+msgid "View details"
+msgstr ""
+
+#: inc/design-kit.php:34
+msgid "Highlighted words"
+msgstr ""
+
+#: inc/design-kit.php:35
+msgid "Small label"
+msgstr ""
+
+#: inc/design-kit.php:36
+#: inc/design-kit.php:48
+msgid "Heading level"
+msgstr ""
+
+#: inc/design-kit.php:37
+msgid "Highlight style"
+msgstr ""
+
+#: inc/design-kit.php:37
+msgid "Color block"
+msgstr ""
+
+#: inc/design-kit.php:40
+msgid "Movement in pixels"
+msgstr ""
+
+#: inc/design-kit.php:42
+msgid "End date in site time"
+msgstr ""
+
+#: inc/design-kit.php:43
+msgid "Expired message"
+msgstr ""
+
+#: inc/design-kit.php:43
+msgid "Ended"
+msgstr ""
+
+#: inc/design-kit.php:45
+#: inc/pages/editor.php:96
+#: inc/sections.php:11
+#: inc/sections.php:17
+#: inc/sections.php:19
+msgid "Cover image"
+msgstr ""
+
+#: inc/design-kit.php:46
+#: inc/library-widget.php:25
+msgid "Video from media library"
+msgstr ""
+
+#: inc/design-kit.php:51
+msgid "Monthly"
+msgstr ""
+
+#: inc/design-kit.php:52
+msgid "Yearly"
+msgstr ""
+
+#: inc/design-kit.php:59
+#: inc/sections.php:19
+msgid "Project category"
+msgstr ""
+
+#: inc/design-kit.php:67
+msgid "First value"
+msgstr ""
+
+#: inc/design-kit.php:71
+#: inc/library-widget.php:25
+msgid "Percentage"
+msgstr ""
+
+#: inc/design-kit.php:82
+msgid "Weekday"
+msgstr ""
+
+#: inc/design-kit.php:83
+msgid "Opening hours"
+msgstr ""
+
+#: inc/design-kit.php:88
+#: inc/elements.php:63
+#: inc/library-widget.php:67
+#: inc/library-widget.php:69
+msgid "Design"
+msgstr ""
+
+#: inc/design-kit.php:89
+#: inc/elements.php:64
+#: inc/library-widget.php:70
+#: inc/section-widget.php:72
+msgid "Text color"
+msgstr ""
+
+#: inc/design-kit.php:89
+#: inc/elements.php:64
+#: inc/library-widget.php:70
+#: inc/section-widget.php:72
+msgid "Accent color"
+msgstr ""
+
+#: inc/design-kit.php:89
+#: inc/elements.php:64
+#: inc/library-widget.php:70
+msgid "Background color"
+msgstr ""
+
+#: inc/design-view.php:29
+msgid "Days"
+msgstr ""
+
+#: inc/design-view.php:29
+msgid "Hours"
+msgstr ""
+
+#: inc/design-view.php:29
+#: inc/operations.php:30
+msgid "Minutes"
+msgstr ""
+
+#: inc/design-view.php:29
+msgid "Seconds"
+msgstr ""
+
+#: inc/design-view.php:32
+msgid "Choose a date to start the timer."
+msgstr ""
+
+#: inc/design-view.php:38
+#: inc/elements.php:84
+#: inc/interactive.php:182
+#: inc/lib-content.php:46
+#: inc/lib-media.php:35
+#: inc/shopping.php:63
+msgid "Close"
+msgstr ""
+
+#: inc/design-view.php:39
+msgid "Choose a video from your media library."
+msgstr ""
+
+#: inc/design-view.php:49
+#: inc/inbox.php:67
+#: inc/lib-commerce.php:12
+#: inc/lib-dynamic.php:67
+#: inc/library-widget.php:46
+#: inc/placements.php:24
+#: inc/placements.php:26
+#: inc/placements.php:27
+#: inc/placements.php:28
+#: inc/studio.php:151
+msgid "All"
+msgstr ""
+
+#: inc/design-view.php:92
+#: inc/display.php:271
+#: inc/inbox.php:108
+#: inc/library-widget.php:123
+#: inc/studio.php:137
+msgid "Previous"
+msgstr ""
+
+#: inc/design-view.php:92
+#: inc/display.php:274
+#: inc/inbox.php:111
+#: inc/library-widget.php:123
+#: inc/studio.php:132
+msgid "Next"
+msgstr ""
+
+#: inc/design-view.php:94
+msgid "Closed"
+msgstr ""
+
+#: inc/design-view.php:96
+msgid "Feature"
+msgstr ""
+
+#: inc/display.php:72
+msgid "Confirm email"
+msgstr ""
+
+#: inc/display.php:72
+#: inc/placements.php:35
+msgid "From"
+msgstr ""
+
+#: inc/display.php:72
+msgid "To"
+msgstr ""
+
+#: inc/display.php:126
+msgid "Option"
+msgstr ""
+
+#: inc/display.php:151
+msgid "Remove row"
+msgstr ""
+
+#: inc/display.php:151
+#: inc/product-studio.php:78
+msgid "Add row"
+msgstr ""
+
+#: inc/display.php:153
+msgid "Type your signature or draw below"
+msgstr ""
+
+#: inc/display.php:153
+msgid "Draw signature"
+msgstr ""
+
+#: inc/display.php:153
+msgid "Clear drawing"
+msgstr ""
+
+#: inc/display.php:155
+msgid "Up to 3 files per field, 2 MB total per submission."
+msgstr ""
+
+#: inc/display.php:230
+msgid "Please check the highlighted fields."
+msgstr ""
+
+#: inc/display.php:230
+msgid "Could not confirm delivery. Retry this submission."
+msgstr ""
+
+#. translators: 1: opening hour, 2: closing hour, 3: slot length in minutes, 4: site timezone.
+#: inc/display.php:237
+#, php-format
+msgid "Next 90 days · %1$02d:00 to %2$02d:00 · every %3$d min · %4$s"
+msgstr ""
+
+#: inc/display.php:245
+msgid "No booking days available"
+msgstr ""
+
+#: inc/display.php:246
+msgid "Break at "
+msgstr ""
+
+#: inc/display.php:247
+msgid "Minimum notice (hours) "
+msgstr ""
+
+#: inc/display.php:248
+msgid "Closed "
+msgstr ""
+
+#: inc/display.php:258
+msgid "Step"
+msgstr ""
+
+#: inc/display.php:281
+msgid "Draft saved in this tab."
+msgstr ""
+
+#: inc/display.php:281
+msgid "Draft unavailable in this browser."
+msgstr ""
+
+#: inc/display.php:281
+#: inc/drafts.php:52
+msgid "Draft deleted."
+msgstr ""
+
+#: inc/display.php:281
+#: inc/drafts.php:60
+msgid "Draft restored. Review your answers before submitting."
+msgstr ""
+
+#: inc/display.php:282
+msgid "Save basic answers in this tab for up to 24 hours. Avoid shared devices. Files, signatures and consent are excluded."
+msgstr ""
+
+#: inc/display.php:283
+msgid "Save draft"
+msgstr ""
+
+#: inc/display.php:283
+msgid "Resume draft"
+msgstr ""
+
+#: inc/display.php:283
+msgid "Delete draft"
+msgstr ""
+
+#: inc/drafts.php:16
+msgid "Draft unavailable or expired."
+msgstr ""
+
+#: inc/drafts.php:17
+msgid "On your account for 24 hours"
+msgstr ""
+
+#: inc/drafts.php:18
+msgid "Save for other devices"
+msgstr ""
+
+#: inc/drafts.php:18
+msgid "Restore from account"
+msgstr ""
+
+#: inc/drafts.php:18
+msgid "Delete from account"
+msgstr ""
+
+#: inc/drafts.php:79
+msgid "Draft saved to your account."
+msgstr ""
+
+#: inc/elements.php:35
+#: inc/frame.php:46
+#: inc/sections.php:11
+#: inc/sections.php:13
+#: inc/sections.php:19
+msgid "Link text"
+msgstr ""
+
+#: inc/elements.php:40
+#: inc/interactive.php:26
+msgid "Image description"
+msgstr ""
+
+#: inc/elements.php:44
+#: inc/fields.php:9
+#: inc/library-widget.php:38
+#: inc/order-fields.php:20
+msgid "Date"
+msgstr ""
+
+#: inc/elements.php:49
+msgid "From left (%)"
+msgstr ""
+
+#: inc/elements.php:49
+msgid "From top (%)"
+msgstr ""
+
+#: inc/elements.php:59
+msgid "Duration in seconds"
+msgstr ""
+
+#: inc/elements.php:95
+msgid "Pause"
+msgstr ""
+
+#: inc/elements.php:95
+msgid "Play"
+msgstr ""
+
+#: inc/fields.php:8
+msgid "Email with confirmation"
+msgstr ""
+
+#: inc/fields.php:8
+#: inc/library-widget.php:25
+#: inc/order-fields.php:12
+msgid "Address"
+msgstr ""
+
+#: inc/fields.php:8
+#: inc/fields.php:144
+#: inc/order-fields.php:12
+msgid "Country"
+msgstr ""
+
+#: inc/fields.php:8
+msgid "Website"
+msgstr ""
+
+#: inc/fields.php:8
+#: inc/order-fields.php:12
+msgid "Company"
+msgstr ""
+
+#: inc/fields.php:8
+msgid "Job title"
+msgstr ""
+
+#: inc/fields.php:9
+msgid "Basic"
+msgstr ""
+
+#: inc/fields.php:9
+#: inc/order-fields.php:20
+msgid "Short text"
+msgstr ""
+
+#: inc/fields.php:9
+#: inc/order-fields.php:20
+msgid "Long text"
+msgstr ""
+
+#: inc/fields.php:9
+#: inc/library-widget.php:25
+#: inc/order-fields.php:20
+msgid "Number"
+msgstr ""
+
+#: inc/fields.php:9
+msgid "Whole number"
+msgstr ""
+
+#: inc/fields.php:9
+msgid "Amount"
+msgstr ""
+
+#: inc/fields.php:9
+msgid "Time"
+msgstr ""
+
+#: inc/fields.php:9
+msgid "Date and time"
+msgstr ""
+
+#: inc/fields.php:9
+msgid "Month"
+msgstr ""
+
+#: inc/fields.php:9
+msgid "Week"
+msgstr ""
+
+#: inc/fields.php:9
+msgid "Date interval"
+msgstr ""
+
+#: inc/fields.php:9
+msgid "Time interval"
+msgstr ""
+
+#: inc/fields.php:9
+msgid "Formatted text"
+msgstr ""
+
+#: inc/fields.php:9
+#: inc/kit-widget.php:78
+msgid "Color"
+msgstr ""
+
+#: inc/fields.php:9
+msgid "Hidden value"
+msgstr ""
+
+#: inc/fields.php:10
+msgid "Choices"
+msgstr ""
+
+#: inc/fields.php:10
+#: inc/order-fields.php:20
+#: inc/product-studio.php:101
+msgid "Dropdown"
+msgstr ""
+
+#: inc/fields.php:10
+msgid "Multiple select"
+msgstr ""
+
+#: inc/fields.php:10
+msgid "Radio buttons"
+msgstr ""
+
+#: inc/fields.php:10
+msgid "Checkboxes"
+msgstr ""
+
+#: inc/fields.php:10
+msgid "Image choice"
+msgstr ""
+
+#: inc/fields.php:10
+msgid "Yes or no"
+msgstr ""
+
+#: inc/fields.php:10
+msgid "Cascading choices"
+msgstr ""
+
+#: inc/fields.php:10
+msgid "Published pages"
+msgstr ""
+
+#: inc/fields.php:10
+msgid "Catalog products"
+msgstr ""
+
+#: inc/fields.php:10
+msgid "Post categories"
+msgstr ""
+
+#: inc/fields.php:11
+msgid "Net promoter score"
+msgstr ""
+
+#: inc/fields.php:11
+msgid "Range slider"
+msgstr ""
+
+#: inc/fields.php:11
+msgid "Survey matrix"
+msgstr ""
+
+#: inc/fields.php:11
+msgid "Multiple choice matrix"
+msgstr ""
+
+#: inc/fields.php:11
+msgid "Rank choices"
+msgstr ""
+
+#: inc/fields.php:11
+msgid "Repeatable table"
+msgstr ""
+
+#: inc/fields.php:11
+msgid "Consent"
+msgstr ""
+
+#: inc/fields.php:11
+msgid "Terms acceptance"
+msgstr ""
+
+#: inc/fields.php:12
+msgid "Advanced"
+msgstr ""
+
+#: inc/fields.php:12
+msgid "Document upload"
+msgstr ""
+
+#: inc/fields.php:12
+msgid "Image upload"
+msgstr ""
+
+#: inc/fields.php:12
+msgid "Signature"
+msgstr ""
+
+#: inc/fields.php:12
+msgid "Priced choice"
+msgstr ""
+
+#: inc/fields.php:12
+msgid "Quote total"
+msgstr ""
+
+#: inc/fields.php:12
+msgid "Calculated number"
+msgstr ""
+
+#: inc/fields.php:13
+msgid "Instructions"
+msgstr ""
+
+#: inc/fields.php:13
+msgid "Divider"
+msgstr ""
+
+#: inc/fields.php:13
+msgid "Page break"
+msgstr ""
+
+#: inc/fields.php:144
+#: inc/order-fields.php:12
+msgid "First name"
+msgstr ""
+
+#: inc/fields.php:144
+#: inc/order-fields.php:12
+msgid "Last name"
+msgstr ""
+
+#: inc/fields.php:144
+msgid "Street"
+msgstr ""
+
+#: inc/fields.php:144
+#: inc/order-fields.php:12
+msgid "City"
+msgstr ""
+
+#: inc/fields.php:144
+msgid "Region"
+msgstr ""
+
+#: inc/fields.php:144
+msgid "Postal code"
+msgstr ""
+
+#: inc/flow.php:22
+msgid "Account drafts and webhooks"
+msgstr ""
+
+#: inc/flow.php:28
+msgid "Save the form first to refresh this list. Select only fields safe to retain or share. Each feature requires its module under Elements & modules."
+msgstr ""
+
+#: inc/flow.php:29
+#: inc/hub.php:6
+msgid "Account drafts"
+msgstr ""
+
+#: inc/flow.php:29
+#: inc/hub.php:6
+msgid "Outgoing webhooks"
+msgstr ""
+
+#: inc/flow.php:31
+msgid "Logged-in visitors can save these answers for 24 hours over HTTPS. Leave empty to disable."
+msgstr ""
+
+#: inc/flow.php:31
+msgid "Use a trusted HTTPS endpoint. Only checked answers are sent. Clear the URL to stop delivery."
+msgstr ""
+
+#: inc/flow.php:35
+msgid "Signing key"
+msgstr ""
+
+#: inc/flow.php:36
+msgid "Rotate signing key"
+msgstr ""
+
+#: inc/form-tools.php:8
+msgid "Form not found."
+msgstr ""
+
+#: inc/form-tools.php:19
+msgid "Choose a valid Marsa form definition."
+msgstr ""
+
+#: inc/form-tools.php:23
+#: inc/form-tools.php:28
+msgid "The file contains invalid fields."
+msgstr ""
+
+#: inc/form-tools.php:42
+#: inc/inbox.php:62
+#: inc/inbox.php:97
+#: inc/inbox.php:242
+#: inc/reports.php:75
+#: inc/submit.php:248
+#: inc/support.php:39
+#: inc/widget.php:33
+#: marsa-core.php:98
+msgid "Form"
+msgstr ""
+
+#: inc/form-tools.php:48
+msgid "Form tools"
+msgstr ""
+
+#: inc/form-tools.php:52
+msgid "Save your draft to copy or export it."
+msgstr ""
+
+#: inc/form-tools.php:56
+msgid "Export form JSON"
+msgstr ""
+
+#: inc/form-tools.php:57
+msgid "Duplicate saved form"
+msgstr ""
+
+#: inc/form-tools.php:93
+#: inc/lib-content.php:53
+msgid "Copy"
+msgstr ""
+
+#: inc/form-tools.php:110
+#: inc/form-tools.php:114
+#: inc/form-tools.php:118
+#: inc/menu.php:12
+msgid "Import form"
+msgstr ""
+
+#: inc/form-tools.php:114
+msgid "Import a form definition as a new draft. Set notification recipients before publishing."
+msgstr ""
+
+#: inc/form-tools.php:117
+msgid "Form JSON file"
+msgstr ""
+
+#: inc/form-tools.php:128
+msgid "Choose a JSON file up to 1 MB."
+msgstr ""
+
+#: inc/frame.php:28
+#: inc/sections.php:15
+#: inc/studio.php:188
+msgid "Logo"
+msgstr ""
+
+#: inc/frame.php:28
+msgid "Custom media"
+msgstr ""
+
+#: inc/frame.php:28
+msgid "Name only"
+msgstr ""
+
+#: inc/frame.php:30
+msgid "Also show name"
+msgstr ""
+
+#: inc/frame.php:33
+msgid "Primary location"
+msgstr ""
+
+#: inc/frame.php:35
+#: inc/frame.php:78
+#: inc/library-widget.php:25
+msgid "Menu"
+msgstr ""
+
+#: inc/frame.php:36
+msgid "Visible links on desktop"
+msgstr ""
+
+#: inc/frame.php:37
+msgid "Tab"
+msgstr ""
+
+#: inc/frame.php:37
+msgid "Dot"
+msgstr ""
+
+#: inc/frame.php:37
+msgid "Current link"
+msgstr ""
+
+#: inc/frame.php:40
+#: inc/interactive.php:50
+#: inc/piece.php:131
+msgid "Destination"
+msgstr ""
+
+#: inc/frame.php:41
+msgid "Custom icon"
+msgstr ""
+
+#: inc/frame.php:42
+msgid "Default arrow"
+msgstr ""
+
+#: inc/frame.php:47
+msgid "Link or leave blank for text"
+msgstr ""
+
+#: inc/frame.php:49
+msgid "Horizontal"
+msgstr ""
+
+#: inc/frame.php:52
+msgid "WooCommerce cart"
+msgstr ""
+
+#: inc/frame.php:52
+msgid "WooCommerce account"
+msgstr ""
+
+#: inc/frame.php:55
+msgid "Section menu label (optional)"
+msgstr ""
+
+#: inc/frame.php:56
+msgid "Home link"
+msgstr ""
+
+#: inc/frame.php:56
+#: inc/library-widget.php:25
+#: inc/library-widget.php:32
+msgid "Home"
+msgstr ""
+
+#: inc/frame.php:62
+#: inc/interactive.php:110
+#: inc/kit-widget.php:84
+#: inc/piece.php:141
+#: inc/suite.php:319
+msgid "Background"
+msgstr ""
+
+#: inc/frame.php:62
+msgid "Hover text"
+msgstr ""
+
+#: inc/frame.php:62
+msgid "Active text"
+msgstr ""
+
+#: inc/frame.php:65
+#: inc/piece.php:158
+msgid "Logo width"
+msgstr ""
+
+#: inc/frame.php:77
+#: inc/lib-content.php:61
+#: inc/library-widget.php:46
+msgid "Choose a menu"
+msgstr ""
+
+#: inc/frame.php:106
+msgid "Explore"
+msgstr ""
+
+#: inc/frame.php:122
+#: inc/suite.php:6
+msgid "Account"
+msgstr ""
+
+#: inc/frame.php:127
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/guard.php:61
+msgid "Complete the security check, then send the form again."
+msgstr ""
+
+#: inc/guard.php:77
+msgid "The security check is not set up correctly on this site. Please contact the site owner."
+msgstr ""
+
+#: inc/guard.php:79
+msgid "The security check expired or failed. Try again."
+msgstr ""
+
+#: inc/guard.php:83
+#: inc/guard.php:109
+#: inc/menu.php:21
+msgid "Spam protection"
+msgstr ""
+
+#: inc/guard.php:111
+msgid "Cloudflare rejected the secret key. Copy both keys again from the same widget."
+msgstr ""
+
+#: inc/guard.php:112
+msgid "The check stays off until both keys are saved."
+msgstr ""
+
+#: inc/guard.php:114
+msgid "Always on"
+msgstr ""
+
+#: inc/guard.php:115
+msgid "Every form has a hidden trap field, a request key that renews itself on cached pages, and a limit of 30 attempts a minute for each visitor and form."
+msgstr ""
+
+#: inc/guard.php:119
+msgid "Optional. Most visitors see nothing. Some are asked to tick a box. When it is on, pages with a form load a script from Cloudflare, and Cloudflare receives the visitor's IP address and browser details. Mention this in your privacy policy."
+msgstr ""
+
+#: inc/guard.php:120
+msgid "To get free keys, open Turnstile in your Cloudflare account, add a widget for this domain and copy both keys here. The plugin readme links to the terms and privacy policy."
+msgstr ""
+
+#: inc/guard.php:124
+msgid "Check every Marsa form with Turnstile"
+msgstr ""
+
+#: inc/guard.php:125
+msgid "Site key"
+msgstr ""
+
+#: inc/guard.php:126
+msgid "Secret key"
+msgstr ""
+
+#: inc/guard.php:127
+msgid "Delete the saved secret key"
+msgstr ""
+
+#: inc/guest-alerts.php:34
+msgid "Confirm within 24 hours to receive one stock alert. The watch expires after 30 days."
+msgstr ""
+
+#: inc/guest-alerts.php:34
+#: inc/studio.php:140
+msgid "Cancel"
+msgstr ""
+
+#: inc/guest-alerts.php:35
+msgid "Confirm your stock alert"
+msgstr ""
+
+#: inc/guest-alerts.php:54
+msgid "Check your inbox for a confirmation if eligible."
+msgstr ""
+
+#: inc/guest-alerts.php:58
+msgid "Email for a stock alert"
+msgstr ""
+
+#: inc/guest-alerts.php:58
+msgid "Send a confirmation and one stock alert within 30 days."
+msgstr ""
+
+#: inc/guest-alerts.php:58
+msgid "Notify me"
+msgstr ""
+
+#: inc/guest-alerts.php:80
+msgid "Your preference was saved."
+msgstr ""
+
+#: inc/guest-alerts.php:80
+msgid "This link has expired or was already used."
+msgstr ""
+
+#: inc/guest-alerts.php:82
+msgid "Confirm one stock alert"
+msgstr ""
+
+#: inc/guest-alerts.php:82
+msgid "Cancel this alert"
+msgstr ""
+
+#: inc/guest-alerts.php:106
+#: inc/merchant.php:100
+msgid "Back in stock"
+msgstr ""
+
+#: inc/guest-alerts.php:116
+msgid "Guest stock alerts"
+msgstr ""
+
+#: inc/hub.php:5
+msgid "Elementor motion"
+msgstr ""
+
+#: inc/hub.php:5
+msgid "Extended widgets"
+msgstr ""
+
+#: inc/hub.php:5
+#: inc/menu.php:17
+#: inc/reports.php:6
+#: inc/reports.php:72
+#: inc/studio.php:118
+msgid "Form reports"
+msgstr ""
+
+#: inc/hub.php:6
+msgid "Lead management"
+msgstr ""
+
+#: inc/hub.php:6
+msgid "Page sections and project links"
+msgstr ""
+
+#: inc/hub.php:22
+msgid "Site language"
+msgstr ""
+
+#: inc/hub.php:22
+msgid "Plugins"
+msgstr ""
+
+#: inc/hub.php:22
+#: inc/piece.php:33
+msgid "Site logo"
+msgstr ""
+
+#: inc/hub.php:23
+msgid "Typography"
+msgstr ""
+
+#: inc/hub.php:23
+#: inc/suite.php:253
+msgid "Dark mode"
+msgstr ""
+
+#: inc/hub.php:23
+msgid "Design system"
+msgstr ""
+
+#: inc/hub.php:24
+#: inc/suite.php:235
+msgid "Starter sites"
+msgstr ""
+
+#: inc/hub.php:24
+msgid "Template library"
+msgstr ""
+
+#: inc/hub.php:29
+msgid "Getting started"
+msgstr ""
+
+#: inc/hub.php:30
+msgid "Start with a profile, then open the settings you need. Skip any step."
+msgstr ""
+
+#: inc/hub.php:32
+msgid "Activate Marsa Starter Sites for import and template tools."
+msgstr ""
+
+#: inc/hub.php:34
+msgid "System checks"
+msgstr ""
+
+#: inc/hub.php:34
+msgid "Not detected"
+msgstr ""
+
+#: inc/hub.php:35
+msgid "Elementor and WooCommerce are optional. Account drafts require HTTPS and a signed-in visitor. External cron may be active even if WP-Cron is disabled."
+msgstr ""
+
+#: inc/hub.php:36
+msgid "Documentation and changes"
+msgstr ""
+
+#: inc/hub.php:37
+msgid "Search by keyword or filter by group. Hiding a widget keeps existing placements. Disabling a module stops its functions. Review pages before switching modules off."
+msgstr ""
+
+#: inc/hub.php:38
+msgid "Version 1.0.0 includes design widgets, store tools, form reports, leads, privacy tools and optional signed webhooks."
+msgstr ""
+
+#: inc/inbox.php:10
+#: inc/inbox.php:61
+#: inc/menu.php:15
+#: inc/studio.php:118
+msgid "Submissions"
+msgstr ""
+
+#: inc/inbox.php:15
+#: inc/pages/history.php:43
+#: inc/pages/load.php:165
+msgid "Access denied."
+msgstr ""
+
+#: inc/inbox.php:20
+#: inc/inbox.php:101
+#: inc/reports.php:87
+msgid "Unread"
+msgstr ""
+
+#: inc/inbox.php:20
+msgid "Read"
+msgstr ""
+
+#: inc/inbox.php:20
+msgid "Archived"
+msgstr ""
+
+#: inc/inbox.php:20
+msgid "Spam"
+msgstr ""
+
+#: inc/inbox.php:62
+#: inc/reports.php:75
+msgid "All forms"
+msgstr ""
+
+#: inc/inbox.php:67
+#: inc/inbox.php:97
+#: inc/inbox.php:154
+#: inc/inbox.php:242
+#: inc/library-widget.php:25
+#: inc/reports.php:111
+msgid "Status"
+msgstr ""
+
+#: inc/inbox.php:72
+msgid "From date"
+msgstr ""
+
+#: inc/inbox.php:72
+#: inc/reports.php:79
+msgid "Through date"
+msgstr ""
+
+#: inc/inbox.php:75
+#: inc/inbox.php:157
+#: inc/reports.php:87
+msgid "Starred"
+msgstr ""
+
+#: inc/inbox.php:75
+msgid "Search entries"
+msgstr ""
+
+#: inc/inbox.php:81
+msgid "Export filtered Excel"
+msgstr ""
+
+#: inc/inbox.php:81
+msgid "Export filtered CSV"
+msgstr ""
+
+#: inc/inbox.php:81
+msgid "Export filtered JSON"
+msgstr ""
+
+#: inc/inbox.php:91
+msgid "Set selected entries to"
+msgstr ""
+
+#: inc/inbox.php:95
+msgid "Apply"
+msgstr ""
+
+#: inc/inbox.php:96
+msgid "Select all on this page"
+msgstr ""
+
+#: inc/inbox.php:97
+#: inc/inbox.php:101
+#: inc/inbox.php:242
+msgid "Submission"
+msgstr ""
+
+#: inc/inbox.php:97
+#: inc/inbox.php:242
+msgid "Submitted"
+msgstr ""
+
+#: inc/inbox.php:104
+#: inc/reports.php:104
+msgid "No matching submissions."
+msgstr ""
+
+#: inc/inbox.php:128
+msgid "All submissions"
+msgstr ""
+
+#: inc/inbox.php:130
+#: inc/inbox.php:242
+msgid "Source page"
+msgstr ""
+
+#: inc/inbox.php:137
+#: inc/store.php:253
+msgid "Drawn signature"
+msgstr ""
+
+#: inc/inbox.php:146
+msgid "Download"
+msgstr ""
+
+#: inc/inbox.php:149
+msgid "Pending"
+msgstr ""
+
+#: inc/inbox.php:149
+msgid "Accepted by mail transport"
+msgstr ""
+
+#: inc/inbox.php:149
+msgid "Delivery failed"
+msgstr ""
+
+#: inc/inbox.php:158
+msgid "Internal note"
+msgstr ""
+
+#: inc/inbox.php:161
+#: inc/inbox.php:163
+msgid "Delete submission"
+msgstr ""
+
+#: inc/inbox.php:163
+msgid "Permanently delete this entry and its attachments."
+msgstr ""
+
+#: inc/inbox.php:244
+msgid "Too many columns. Select one form or use CSV."
+msgstr ""
+
+#: inc/inbox.php:299
+msgid "Could not update submissions."
+msgstr ""
+
+#: inc/interactive.php:25
+msgid "Background image"
+msgstr ""
+
+#: inc/interactive.php:29
+msgid "Local PDF"
+msgstr ""
+
+#: inc/interactive.php:32
+msgid "Choose a request form with date and time fields"
+msgstr ""
+
+#: inc/interactive.php:33
+msgid "Notice"
+msgstr ""
+
+#: inc/interactive.php:33
+msgid "Your request needs confirmation from the team."
+msgstr ""
+
+#: inc/interactive.php:36
+msgid "All categories"
+msgstr ""
+
+#: inc/interactive.php:37
+#: inc/library-widget.php:25
+msgid "Category"
+msgstr ""
+
+#: inc/interactive.php:43
+msgid "Explanation"
+msgstr ""
+
+#: inc/interactive.php:45
+msgid "Link label"
+msgstr ""
+
+#: inc/interactive.php:48
+msgid "Saved template"
+msgstr ""
+
+#: inc/interactive.php:52
+msgid "Hosted video"
+msgstr ""
+
+#: inc/interactive.php:53
+msgid "Cover"
+msgstr ""
+
+#: inc/interactive.php:57
+msgid "Base fee"
+msgstr ""
+
+#: inc/interactive.php:59
+msgid "Discount from"
+msgstr ""
+
+#: inc/interactive.php:59
+msgid "Discount %"
+msgstr ""
+
+#: inc/interactive.php:59
+msgid "Latitude"
+msgstr ""
+
+#: inc/interactive.php:59
+msgid "Longitude"
+msgstr ""
+
+#: inc/interactive.php:59
+msgid "Left %"
+msgstr ""
+
+#: inc/interactive.php:59
+msgid "Top %"
+msgstr ""
+
+#: inc/interactive.php:61
+msgid "First"
+msgstr ""
+
+#: inc/interactive.php:61
+msgid "Second"
+msgstr ""
+
+#: inc/interactive.php:63
+msgid "Show on"
+msgstr ""
+
+#: inc/interactive.php:63
+#: inc/interactive.php:82
+msgid "Click"
+msgstr ""
+
+#: inc/interactive.php:63
+msgid "After delay"
+msgstr ""
+
+#: inc/interactive.php:63
+msgid "Scroll percentage"
+msgstr ""
+
+#: inc/interactive.php:63
+msgid "Pointer leaves at top"
+msgstr ""
+
+#: inc/interactive.php:64
+msgid "Delay, seconds"
+msgstr ""
+
+#: inc/interactive.php:65
+msgid "Auto open once per session"
+msgstr ""
+
+#: inc/interactive.php:71
+msgid "Finish"
+msgstr ""
+
+#: inc/interactive.php:71
+#: inc/piece.php:112
+#: inc/suite.php:327
+msgid "Soft"
+msgstr ""
+
+#: inc/interactive.php:71
+msgid "Border"
+msgstr ""
+
+#: inc/interactive.php:71
+msgid "Dark"
+msgstr ""
+
+#: inc/interactive.php:72
+#: inc/suite.php:319
+msgid "Accent"
+msgstr ""
+
+#: inc/interactive.php:72
+#: inc/library-widget.php:67
+msgid "Panel"
+msgstr ""
+
+#: inc/interactive.php:80
+msgid "Opening and placement"
+msgstr ""
+
+#: inc/interactive.php:82
+msgid "Open with"
+msgstr ""
+
+#: inc/interactive.php:82
+msgid "Hover or click"
+msgstr ""
+
+#: inc/interactive.php:83
+msgid "Menu layout"
+msgstr ""
+
+#: inc/interactive.php:83
+msgid "Inline"
+msgstr ""
+
+#: inc/interactive.php:83
+msgid "Drop down"
+msgstr ""
+
+#: inc/interactive.php:83
+msgid "Side navigation"
+msgstr ""
+
+#: inc/interactive.php:84
+msgid "Hide repeated panel title"
+msgstr ""
+
+#: inc/interactive.php:86
+msgid "Centered"
+msgstr ""
+
+#: inc/interactive.php:86
+msgid "Side sheet"
+msgstr ""
+
+#: inc/interactive.php:86
+msgid "Bottom sheet"
+msgstr ""
+
+#: inc/interactive.php:87
+#: inc/placements.php:26
+#: inc/suite.php:357
+msgid "Audience"
+msgstr ""
+
+#: inc/interactive.php:87
+#: inc/suite.php:358
+msgid "Everyone"
+msgstr ""
+
+#: inc/interactive.php:87
+#: inc/placements.php:26
+#: inc/sections.php:13
+msgid "Members"
+msgstr ""
+
+#: inc/interactive.php:87
+msgid "Visitors"
+msgstr ""
+
+#: inc/interactive.php:88
+msgid "Show only on page IDs"
+msgstr ""
+
+#: inc/interactive.php:88
+msgid "Comma separated. Empty for all."
+msgstr ""
+
+#: inc/interactive.php:89
+msgid "Automatic opening"
+msgstr ""
+
+#: inc/interactive.php:89
+msgid "All screens"
+msgstr ""
+
+#: inc/interactive.php:89
+msgid "Over 767 px"
+msgstr ""
+
+#: inc/interactive.php:89
+msgid "Up to 767 px"
+msgstr ""
+
+#: inc/interactive.php:90
+msgid "Page scroll %"
+msgstr ""
+
+#: inc/interactive.php:91
+msgid "Dismiss on backdrop click"
+msgstr ""
+
+#: inc/interactive.php:92
+msgid "Wait days before opening automatically again"
+msgstr ""
+
+#: inc/interactive.php:93
+msgid "Use only public templates. Separate page caches by login state."
+msgstr ""
+
+#: inc/interactive.php:96
+msgid "Navigation and panels"
+msgstr ""
+
+#: inc/interactive.php:98
+msgid "Button"
+msgstr ""
+
+#: inc/interactive.php:98
+msgid "Panel title"
+msgstr ""
+
+#: inc/interactive.php:101
+msgid "Panel padding"
+msgstr ""
+
+#: inc/interactive.php:102
+msgid "Panel width"
+msgstr ""
+
+#: inc/interactive.php:105
+msgid "Backdrop"
+msgstr ""
+
+#: inc/interactive.php:147
+msgid "Open PDF"
+msgstr ""
+
+#: inc/interactive.php:148
+msgid "Choose a PDF in the media library."
+msgstr ""
+
+#: inc/interactive.php:157
+msgid "Before / After"
+msgstr ""
+
+#: inc/interactive.php:164
+msgid "Sort by distance using my location"
+msgstr ""
+
+#: inc/kit-widget.php:12
+#: inc/kit-widget.php:20
+#: inc/kit-widget.php:28
+#: inc/kits.php:173
+#: inc/kits.php:209
+#: inc/kits.php:281
+#: inc/studio.php:58
+msgid "Bundle contents"
+msgstr ""
+
+#: inc/kit-widget.php:23
+msgid "Bundle product ID"
+msgstr ""
+
+#: inc/kit-widget.php:24
+msgid "Leave empty for the current product. Enter a published bundle ID to feature it on any page."
+msgstr ""
+
+#: inc/kit-widget.php:33
+msgid "Image rows"
+msgstr ""
+
+#: inc/kit-widget.php:34
+msgid "Product tiles"
+msgstr ""
+
+#: inc/kit-widget.php:35
+msgid "Compact list"
+msgstr ""
+
+#: inc/kit-widget.php:45
+msgid "Component photos"
+msgstr ""
+
+#: inc/kit-widget.php:46
+msgid "Link to visible products"
+msgstr ""
+
+#: inc/kit-widget.php:47
+#: inc/kit-widget.php:71
+msgid "Total unit count"
+msgstr ""
+
+#: inc/kit-widget.php:72
+#: inc/kits.php:51
+msgid "Component"
+msgstr ""
+
+#: inc/kit-widget.php:73
+#: inc/kits.php:55
+msgid "Units"
+msgstr ""
+
+#: inc/kit-widget.php:97
+msgid "Select a published bundle to preview its components."
+msgstr ""
+
+#: inc/kits.php:52
+msgid "Find a product"
+msgstr ""
+
+#: inc/kits.php:56
+msgid "Remove component"
+msgstr ""
+
+#: inc/kits.php:62
+msgid "Marsa · Bundle"
+msgstr ""
+
+#: inc/kits.php:78
+msgid "Sell as one bundle"
+msgstr ""
+
+#: inc/kits.php:79
+msgid "Set the bundle price, tax and shipping on this product. Leave its stock management off to use component availability alone. Enable it for an extra limit."
+msgstr ""
+
+#: inc/kits.php:82
+msgid "Choose 2–12 distinct, published simple products with stock tracking. No backorders, downloads, single-unit restrictions or nested bundles. Saving with the box unchecked removes the configuration."
+msgstr ""
+
+#: inc/kits.php:86
+msgid "+ Add component"
+msgstr ""
+
+#: inc/kits.php:102
+msgid "The bundle was not saved. Check component eligibility and units. Existing components were preserved. A new bundle stays in draft."
+msgstr ""
+
+#. translators: %s: Number of units in the bundle.
+#: inc/kits.php:184
+#, php-format
+msgid "Units per bundle · %d"
+msgstr ""
+
+#: inc/kits.php:232
+msgid "There are not enough components for this bundle quantity. Reduce it or remove the bundle."
+msgstr ""
+
+#: inc/kits.php:239
+msgid "Bundles and individual items share stock. Reduce the quantities in your cart."
+msgstr ""
+
+#: inc/kits.php:274
+#: inc/kits.php:284
+msgid "The bundle has changed. Please review your cart."
+msgstr ""
+
+#. translators: %s: Parent product name.
+#: inc/kits.php:289
+#, php-format
+msgid "Included in %s"
+msgstr ""
+
+#: inc/kits.php:321
+msgid "Refund whole bundle quantities on the bundle row. Leave component quantities empty or enter their exact matching quantities."
+msgstr ""
+
+#: inc/lib-commerce.php:25
+msgid "No recently viewed products."
+msgstr ""
+
+#: inc/lib-commerce.php:26
+msgid "Enable recently viewed products under Elements & modules."
+msgstr ""
+
+#: inc/lib-commerce.php:31
+msgid "Choose a published product."
+msgstr ""
+
+#: inc/lib-commerce.php:41
+msgid "Sale"
+msgstr ""
+
+#: inc/lib-commerce.php:42
+msgid "Featured"
+msgstr ""
+
+#: inc/lib-content.php:27
+#: inc/library-widget.php:38
+msgid "In progress"
+msgstr ""
+
+#: inc/lib-content.php:27
+#: inc/library-widget.php:38
+msgid "Completed"
+msgstr ""
+
+#: inc/lib-content.php:27
+#: inc/library-widget.php:38
+msgid "Upcoming"
+msgstr ""
+
+#: inc/lib-content.php:53
+msgid "Copied"
+msgstr ""
+
+#: inc/lib-dynamic.php:19
+#: inc/library-widget.php:25
+msgid "Audio file"
+msgstr ""
+
+#: inc/lib-dynamic.php:21
+msgid "Log out"
+msgstr ""
+
+#: inc/lib-dynamic.php:30
+#: inc/library-widget.php:38
+msgid "Comments"
+msgstr ""
+
+#: inc/lib-dynamic.php:66
+msgid "No matching posts."
+msgstr ""
+
+#: inc/lib-dynamic.php:76
+#: inc/merchant.php:163
+msgid "Load more"
+msgstr ""
+
+#: inc/lib-media.php:8
+msgid "Zoom"
+msgstr ""
+
+#: inc/library-widget.php:25
+#: inc/piece.php:126
+#: inc/piece.php:141
+msgid "Icon"
+msgstr ""
+
+#: inc/library-widget.php:25
+#: inc/library-widget.php:81
+#: inc/studio.php:151
+msgid "Content"
+msgstr ""
+
+#: inc/library-widget.php:25
+msgid "Second content"
+msgstr ""
+
+#: inc/library-widget.php:25
+msgid "Shape"
+msgstr ""
+
+#: inc/library-widget.php:25
+#: inc/piece.php:36
+msgid "Suffix"
+msgstr ""
+
+#: inc/library-widget.php:25
+msgid "Coupon code"
+msgstr ""
+
+#: inc/library-widget.php:25
+#: inc/placements.php:27
+msgid "Device"
+msgstr ""
+
+#: inc/library-widget.php:25
+msgid "Section ID"
+msgstr ""
+
+#: inc/library-widget.php:25
+msgid "Post type"
+msgstr ""
+
+#: inc/library-widget.php:25
+msgid "Order by"
+msgstr ""
+
+#: inc/library-widget.php:25
+msgid "Product ID or current product"
+msgstr ""
+
+#: inc/library-widget.php:38
+#: inc/motion.php:57
+#: inc/pages/editor.php:227
+#: inc/placements.php:27
+#: inc/suite.php:354
+msgid "Desktop"
+msgstr ""
+
+#: inc/library-widget.php:38
+msgid "Wave"
+msgstr ""
+
+#: inc/library-widget.php:38
+msgid "Angle"
+msgstr ""
+
+#: inc/library-widget.php:38
+msgid "Curve"
+msgstr ""
+
+#: inc/library-widget.php:38
+msgid "Last modified"
+msgstr ""
+
+#: inc/library-widget.php:67
+msgid "Minimal"
+msgstr ""
+
+#: inc/library-widget.php:67
+msgid "High contrast"
+msgstr ""
+
+#: inc/library-widget.php:67
+#: inc/motion.php:32
+#: inc/sections.php:10
+msgid "Editorial"
+msgstr ""
+
+#: inc/library-widget.php:67
+msgid "Raised cards"
+msgstr ""
+
+#: inc/library-widget.php:67
+msgid "Dividers"
+msgstr ""
+
+#: inc/library-widget.php:79
+#: inc/piece.php:138
+msgid "Alignment"
+msgstr ""
+
+#: inc/library-widget.php:83
+msgid "Inside spacing"
+msgstr ""
+
+#: inc/library-widget.php:84
+msgid "Title spacing"
+msgstr ""
+
+#: inc/library-widget.php:88
+msgid "Card surface"
+msgstr ""
+
+#: inc/library-widget.php:89
+msgid "Card padding"
+msgstr ""
+
+#: inc/library-widget.php:92
+msgid "Card heading"
+msgstr ""
+
+#: inc/library.php:6
+msgid "Rich text with highlights"
+msgstr ""
+
+#: inc/library.php:7
+msgid "Text reveal"
+msgstr ""
+
+#: inc/library.php:8
+msgid "Icon features"
+msgstr ""
+
+#: inc/library.php:9
+msgid "Image banner"
+msgstr ""
+
+#: inc/library.php:10
+msgid "Button group"
+msgstr ""
+
+#: inc/library.php:11
+msgid "Checklist"
+msgstr ""
+
+#: inc/library.php:12
+msgid "Contact information"
+msgstr ""
+
+#: inc/library.php:13
+msgid "Social profiles"
+msgstr ""
+
+#: inc/library.php:14
+msgid "Breadcrumbs"
+msgstr ""
+
+#: inc/library.php:15
+msgid "Shape divider"
+msgstr ""
+
+#: inc/library.php:16
+msgid "Dismissible notice"
+msgstr ""
+
+#: inc/library.php:17
+msgid "Trust badges"
+msgstr ""
+
+#: inc/library.php:18
+msgid "Circular progress"
+msgstr ""
+
+#: inc/library.php:19
+msgid "Animated counter"
+msgstr ""
+
+#: inc/library.php:20
+msgid "Copy coupon"
+msgstr ""
+
+#: inc/library.php:22
+msgid "Project roadmap"
+msgstr ""
+
+#: inc/library.php:23
+msgid "Hero slider"
+msgstr ""
+
+#: inc/library.php:24
+msgid "Lightbox gallery"
+msgstr ""
+
+#: inc/library.php:25
+msgid "Video playlist"
+msgstr ""
+
+#: inc/library.php:26
+msgid "Masonry photos"
+msgstr ""
+
+#: inc/library.php:27
+msgid "Image accordion"
+msgstr ""
+
+#: inc/library.php:28
+msgid "Device mockup"
+msgstr ""
+
+#: inc/library.php:29
+msgid "Horizontal stories"
+msgstr ""
+
+#: inc/library.php:30
+msgid "Bento grid"
+msgstr ""
+
+#: inc/library.php:31
+msgid "Image magnifier"
+msgstr ""
+
+#: inc/library.php:32
+msgid "Mega menu"
+msgstr ""
+
+#: inc/library.php:33
+msgid "Section navigation"
+msgstr ""
+
+#: inc/library.php:34
+msgid "Sticky action bar"
+msgstr ""
+
+#: inc/library.php:35
+msgid "Floating contact"
+msgstr ""
+
+#: inc/library.php:36
+msgid "Back to top"
+msgstr ""
+
+#: inc/library.php:37
+msgid "Reading progress"
+msgstr ""
+
+#: inc/library.php:38
+msgid "Previous and next post"
+msgstr ""
+
+#: inc/library.php:39
+msgid "Filterable posts with load more"
+msgstr ""
+
+#: inc/library.php:40
+msgid "Post carousel"
+msgstr ""
+
+#: inc/library.php:41
+msgid "Magazine grid"
+msgstr ""
+
+#: inc/library.php:42
+msgid "Related posts"
+msgstr ""
+
+#: inc/library.php:43
+msgid "Author profile"
+msgstr ""
+
+#: inc/library.php:44
+msgid "Category directory"
+msgstr ""
+
+#: inc/library.php:45
+msgid "Custom query grid"
+msgstr ""
+
+#: inc/library.php:46
+msgid "Site search"
+msgstr ""
+
+#: inc/library.php:47
+msgid "Account login"
+msgstr ""
+
+#: inc/library.php:48
+msgid "Monthly archives"
+msgstr ""
+
+#: inc/library.php:49
+msgid "Tag cloud"
+msgstr ""
+
+#: inc/library.php:50
+msgid "Post metadata"
+msgstr ""
+
+#: inc/library.php:51
+msgid "Share this page"
+msgstr ""
+
+#: inc/library.php:52
+msgid "Download library"
+msgstr ""
+
+#: inc/library.php:53
+msgid "Latest comments"
+msgstr ""
+
+#: inc/library.php:54
+msgid "Audio player"
+msgstr ""
+
+#: inc/library.php:55
+msgid "Product search"
+msgstr ""
+
+#: inc/library.php:56
+msgid "Catalog filters"
+msgstr ""
+
+#: inc/library.php:57
+#: inc/piece.php:35
+msgid "Product price"
+msgstr ""
+
+#: inc/library.php:59
+msgid "Stock availability"
+msgstr ""
+
+#: inc/library.php:60
+msgid "Product thumbnails"
+msgstr ""
+
+#: inc/library.php:61
+msgid "Product description"
+msgstr ""
+
+#: inc/library.php:63
+msgid "Sale and featured badges"
+msgstr ""
+
+#: inc/library.php:64
+msgid "Product rating"
+msgstr ""
+
+#: inc/library.php:65
+msgid "Related products"
+msgstr ""
+
+#: inc/library.php:66
+msgid "Recently viewed products"
+msgstr ""
+
+#: inc/library.php:67
+msgid "Mini cart"
+msgstr ""
+
+#: inc/library.php:68
+msgid "Product attributes"
+msgstr ""
+
+#: inc/live-catalog.php:10
+msgid "Updating products…"
+msgstr ""
+
+#: inc/live-catalog.php:11
+msgid "Products updated."
+msgstr ""
+
+#: inc/live-catalog.php:12
+msgid "The catalog could not be refreshed."
+msgstr ""
+
+#: inc/live-catalog.php:13
+#: inc/shopping.php:71
+msgid "Try again"
+msgstr ""
+
+#: inc/live-catalog.php:14
+msgid "Open the page"
+msgstr ""
+
+#: inc/menu.php:10
+#: marsa-core.php:98
+msgid "Forms"
+msgstr ""
+
+#: inc/menu.php:11
+#: inc/menu.php:87
+#: inc/start.php:14
+#: inc/start.php:73
+msgid "Quick start"
+msgstr ""
+
+#: inc/merchant.php:11
+msgid "Offer simple cross-sells in the product form"
+msgstr ""
+
+#: inc/merchant.php:12
+msgid "Guest alerts · simple products, verified email, Sodium"
+msgstr ""
+
+#: inc/merchant.php:13
+msgid "Stock alerts for members"
+msgstr ""
+
+#: inc/merchant.php:14
+msgid "Mark WooCommerce backorders as preorders"
+msgstr ""
+
+#: inc/merchant.php:15
+msgid "Optional personalization line"
+msgstr ""
+
+#: inc/merchant.php:18
+msgid "Badge"
+msgstr ""
+
+#: inc/merchant.php:18
+msgid "WhatsApp with country code"
+msgstr ""
+
+#: inc/merchant.php:19
+msgid "Minimum quantity for discount"
+msgstr ""
+
+#: inc/merchant.php:19
+msgid "Discount % per line (max 80)"
+msgstr ""
+
+#: inc/merchant.php:20
+msgid "Expected release date"
+msgstr ""
+
+#: inc/merchant.php:23
+msgid "Marsa · Offers"
+msgstr ""
+
+#: inc/merchant.php:34
+msgid "Tiers use the current price per cart line, before coupons. Disable other pricing rules for these items. Preorders require backorders enabled in Inventory and use standard payment."
+msgstr ""
+
+#: inc/merchant.php:64
+msgid "Order via WhatsApp"
+msgstr ""
+
+#. translators: 1: minimum quantity, 2: discount percentage.
+#: inc/merchant.php:67
+#, php-format
+msgid "%1$d+ units per line · %2$d%% off"
+msgstr ""
+
+#: inc/merchant.php:71
+msgid "Preorder · payment at checkout · expected "
+msgstr ""
+
+#: inc/merchant.php:76
+msgid "Cancel stock notification"
+msgstr ""
+
+#: inc/merchant.php:76
+msgid "Email my account once on restock"
+msgstr ""
+
+#: inc/merchant.php:110
+msgid "Personalize your item"
+msgstr ""
+
+#: inc/merchant.php:114
+msgid "Add one · "
+msgstr ""
+
+#: inc/merchant.php:127
+#: inc/merchant.php:131
+msgid "Personalization"
+msgstr ""
+
+#: inc/merchant.php:162
+msgid "Marsa · Catalog and checkout"
+msgstr ""
+
+#: inc/merchant.php:163
+msgid "Marsa pagination"
+msgstr ""
+
+#: inc/merchant.php:163
+msgid "Page links"
+msgstr ""
+
+#: inc/merchant.php:163
+msgid "Auto, then button"
+msgstr ""
+
+#: inc/merchant.php:164
+msgid "Classic checkout offer · simple product ID"
+msgstr ""
+
+#: inc/merchant.php:165
+msgid "Hide optional billing company"
+msgstr ""
+
+#: inc/merchant.php:165
+msgid "Require billing phone"
+msgstr ""
+
+#: inc/merchant.php:166
+msgid "Classic checkout"
+msgstr ""
+
+#: inc/merchant.php:167
+msgid "Message after successful payment"
+msgstr ""
+
+#: inc/merchant.php:179
+msgid "Add to order"
+msgstr ""
+
+#: inc/merchant.php:192
+msgid "Load more products"
+msgstr ""
+
+#: inc/merchant.php:192
+msgid "Open the next page"
+msgstr ""
+
+#: inc/merchant.php:204
+msgid "To be confirmed"
+msgstr ""
+
+#: inc/merchant.php:208
+#: inc/merchant.php:213
+msgid "Preorder · expected availability"
+msgstr ""
+
+#: inc/motion.php:8
+msgid "Fade in"
+msgstr ""
+
+#: inc/motion.php:9
+msgid "Slide in"
+msgstr ""
+
+#: inc/motion.php:10
+msgid "Scale in"
+msgstr ""
+
+#: inc/motion.php:11
+msgid "Reveal from reading edge"
+msgstr ""
+
+#: inc/motion.php:12
+msgid "Perspective tilt"
+msgstr ""
+
+#: inc/motion.php:13
+msgid "Focus in"
+msgstr ""
+
+#: inc/motion.php:14
+msgid "Circular reveal"
+msgstr ""
+
+#: inc/motion.php:15
+msgid "Rotate in"
+msgstr ""
+
+#: inc/motion.php:16
+msgid "Curved reveal"
+msgstr ""
+
+#: inc/motion.php:17
+msgid "Word reveal"
+msgstr ""
+
+#: inc/motion.php:17
+msgid "Parallax"
+msgstr ""
+
+#: inc/motion.php:17
+msgid "Magnetic"
+msgstr ""
+
+#: inc/motion.php:17
+msgid "Float"
+msgstr ""
+
+#: inc/motion.php:17
+msgid "Follow pointer"
+msgstr ""
+
+#: inc/motion.php:17
+msgid "Scroll progress"
+msgstr ""
+
+#: inc/motion.php:17
+msgid "Pin to top"
+msgstr ""
+
+#: inc/motion.php:17
+msgid "Pointer halo"
+msgstr ""
+
+#: inc/motion.php:17
+msgid "Smooth page anchors"
+msgstr ""
+
+#: inc/motion.php:17
+msgid "Page entrance"
+msgstr ""
+
+#: inc/motion.php:18
+msgid "Book opening"
+msgstr ""
+
+#: inc/motion.php:19
+msgid "Center reveal"
+msgstr ""
+
+#: inc/motion.php:20
+msgid "Alternating cards"
+msgstr ""
+
+#: inc/motion.php:21
+msgid "Photo approach"
+msgstr ""
+
+#: inc/motion.php:22
+msgid "Soft landing"
+msgstr ""
+
+#: inc/motion.php:23
+msgid "Stagger direct children"
+msgstr ""
+
+#: inc/motion.php:28
+msgid "Marsa Motion"
+msgstr ""
+
+#: inc/motion.php:29
+msgid "Entrance"
+msgstr ""
+
+#: inc/motion.php:31
+msgid "Timing preset"
+msgstr ""
+
+#: inc/motion.php:32
+msgid "Manual"
+msgstr ""
+
+#: inc/motion.php:32
+msgid "Quick"
+msgstr ""
+
+#: inc/motion.php:32
+msgid "Slow reveal"
+msgstr ""
+
+#: inc/motion.php:33
+msgid "Manual timing unlocks duration, distance and stagger interval."
+msgstr ""
+
+#: inc/motion.php:38
+msgid "Duration (ms)"
+msgstr ""
+
+#: inc/motion.php:39
+msgid "Delay (ms)"
+msgstr ""
+
+#: inc/motion.php:40
+msgid "Distance (px)"
+msgstr ""
+
+#: inc/motion.php:41
+msgid "Stagger interval (ms)"
+msgstr ""
+
+#: inc/motion.php:48
+msgid "Direction"
+msgstr ""
+
+#: inc/motion.php:48
+msgid "Up"
+msgstr ""
+
+#: inc/motion.php:48
+msgid "Down"
+msgstr ""
+
+#: inc/motion.php:48
+msgid "From reading start"
+msgstr ""
+
+#: inc/motion.php:48
+msgid "From reading end"
+msgstr ""
+
+#: inc/motion.php:49
+msgid "Easing"
+msgstr ""
+
+#: inc/motion.php:49
+msgid "Ease out"
+msgstr ""
+
+#: inc/motion.php:49
+msgid "Ease in and out"
+msgstr ""
+
+#: inc/motion.php:49
+msgid "Linear"
+msgstr ""
+
+#: inc/motion.php:50
+msgid "Play when"
+msgstr ""
+
+#: inc/motion.php:50
+msgid "Entering the viewport"
+msgstr ""
+
+#: inc/motion.php:50
+msgid "Page ready"
+msgstr ""
+
+#: inc/motion.php:51
+msgid "Viewport threshold"
+msgstr ""
+
+#: inc/motion.php:56
+msgid "Replay on re-entry"
+msgstr ""
+
+#: inc/motion.php:57
+msgid "Devices"
+msgstr ""
+
+#: inc/motion.php:57
+msgid "Tablet"
+msgstr ""
+
+#: inc/motion.php:57
+#: inc/pages/editor.php:228
+msgid "Mobile"
+msgstr ""
+
+#: inc/nested.php:7
+#: inc/studio.php:54
+msgid "Reusable template"
+msgstr ""
+
+#: inc/nested.php:13
+msgid "Choose a public template"
+msgstr ""
+
+#: inc/nested.php:17
+#: inc/placements.php:23
+msgid "Template"
+msgstr ""
+
+#: inc/nested.php:18
+#: inc/order-fields.php:23
+#: inc/pages/editor.php:27
+#: inc/suite.php:348
+msgid "Default"
+msgstr ""
+
+#: inc/nested.php:18
+#: inc/placements.php:27
+msgid "Phone and tablet"
+msgstr ""
+
+#: inc/nested.php:18
+#: inc/suite.php:358
+msgid "Logged in"
+msgstr ""
+
+#: inc/nested.php:20
+msgid "Member takes priority over mobile. Use public designs only. Vary caches by device and session."
+msgstr ""
+
+#: inc/nested.php:22
+#: inc/piece.php:112
+msgid "Frame"
+msgstr ""
+
+#: inc/nested.php:40
+msgid "Select a published template without a circular dependency."
+msgstr ""
+
+#: inc/operations.php:16
+msgid "Marsa · Workflow"
+msgstr ""
+
+#: inc/operations.php:21
+msgid "One question per screen for forms without manual steps"
+msgstr ""
+
+#: inc/operations.php:21
+msgid "Build PDF acknowledgment in browser on success without redirect"
+msgstr ""
+
+#: inc/operations.php:21
+msgid "Branded notification email"
+msgstr ""
+
+#: inc/operations.php:23
+msgid "Email accent"
+msgstr ""
+
+#: inc/operations.php:24
+#: inc/operations.php:67
+msgid "View submission"
+msgstr ""
+
+#: inc/operations.php:25
+msgid "One appointment per slot per form"
+msgstr ""
+
+#: inc/operations.php:25
+msgid "Select one saved date and time field. Up to 90 days, subject to availability. Site time zone"
+msgstr ""
+
+#: inc/operations.php:28
+msgid "Start hour"
+msgstr ""
+
+#: inc/operations.php:28
+msgid "End hour"
+msgstr ""
+
+#: inc/operations.php:33
+msgid "Read-only team access to text answers via Tools"
+msgstr ""
+
+#: inc/operations.php:33
+msgid "Selected site editors can read the last 100 non-spam entries including personal answers. No file access."
+msgstr ""
+
+#: inc/operations.php:62
+msgid "Select an available time within the listed hours."
+msgstr ""
+
+#: inc/operations.php:79
+msgid "Assigned forms"
+msgstr ""
+
+#: inc/operations.php:119
+msgid "Release time slot and retain entry"
+msgstr ""
+
+#: inc/operations.php:126
+msgid "Retry · "
+msgstr ""
+
+#: inc/operations.php:132
+msgid "Confirm. Check previous delivery first."
+msgstr ""
+
+#: inc/order-blocks.php:8
+msgid "Classic"
+msgstr ""
+
+#: inc/order-blocks.php:8
+msgid "Checkout block"
+msgstr ""
+
+#: inc/order-blocks.php:8
+msgid "Both checkouts"
+msgstr ""
+
+#: inc/order-blocks.php:56
+msgid "Review this field"
+msgstr ""
+
+#: inc/order-blocks.php:73
+msgid "Checkout page"
+msgstr ""
+
+#: inc/order-blocks.php:74
+msgid "Checkout block detected"
+msgstr ""
+
+#: inc/order-blocks.php:74
+msgid "No checkout block detected in the assigned page content"
+msgstr ""
+
+#: inc/order-blocks.php:75
+msgid "Fields configured for blocks"
+msgstr ""
+
+#: inc/order-blocks.php:76
+msgid "Additional fields API unavailable. Update WooCommerce before enabling blocks."
+msgstr ""
+
+#: inc/order-blocks.php:77
+msgid "Block fields use the Order Information area. Long text becomes a single line. Width and standard field overrides apply only to classic checkout. Order fields are not billing profile fields."
+msgstr ""
+
+#: inc/order-blocks.php:78
+msgid "Dates in blocks use YYYY-MM-DD text on this version."
+msgstr ""
+
+#: inc/order-blocks.php:79
+msgid "Edit checkout page"
+msgstr ""
+
+#: inc/order-fields.php:11
+msgid "Billing"
+msgstr ""
+
+#: inc/order-fields.php:11
+msgid "Shipping"
+msgstr ""
+
+#: inc/order-fields.php:12
+msgid "Address 2"
+msgstr ""
+
+#: inc/order-fields.php:12
+msgid "State"
+msgstr ""
+
+#: inc/order-fields.php:12
+msgid "Postcode"
+msgstr ""
+
+#: inc/order-fields.php:16
+msgid "Order notes"
+msgstr ""
+
+#: inc/order-fields.php:20
+msgid "Telephone"
+msgstr ""
+
+#: inc/order-fields.php:20
+msgid "Checkbox"
+msgstr ""
+
+#: inc/order-fields.php:23
+msgid "Full"
+msgstr ""
+
+#: inc/order-fields.php:23
+msgid "First half"
+msgstr ""
+
+#: inc/order-fields.php:23
+msgid "Second half"
+msgstr ""
+
+#: inc/order-fields.php:27
+msgid "Additional field"
+msgstr ""
+
+#: inc/order-fields.php:46
+msgid "Update WooCommerce first."
+msgstr ""
+
+#: inc/order-fields.php:48
+msgid "Enter a label for each active additional field."
+msgstr ""
+
+#: inc/order-fields.php:52
+#: inc/order-fields.php:128
+msgid "Select"
+msgstr ""
+
+#: inc/order-fields.php:57
+msgid "Each active dropdown needs two distinct choices."
+msgstr ""
+
+#: inc/order-fields.php:74
+#: inc/order-fields.php:106
+msgid "Marsa · Checkout fields"
+msgstr ""
+
+#: inc/order-fields.php:77
+msgid "Activate selected overrides. Lower priority numbers appear first in their group. Country and gateway requirements still apply. Do not collect payment credentials."
+msgstr ""
+
+#: inc/order-fields.php:80
+msgid "Restore a missing WooCommerce Express Checkout block on the storefront. Requires an active compatible gateway."
+msgstr ""
+
+#: inc/order-fields.php:82
+msgid "Additional order information"
+msgstr ""
+
+#: inc/order-fields.php:82
+msgid "Standard fields"
+msgstr ""
+
+#: inc/order-fields.php:87
+msgid "Enable"
+msgstr ""
+
+#: inc/order-fields.php:87
+msgid "Require a value"
+msgstr ""
+
+#: inc/order-fields.php:89
+msgid "Hint"
+msgstr ""
+
+#: inc/order-fields.php:89
+msgid "Priority"
+msgstr ""
+
+#: inc/order-fields.php:91
+msgid "Width"
+msgstr ""
+
+#: inc/order-fields.php:93
+msgid "Display in"
+msgstr ""
+
+#: inc/order-fields.php:94
+msgid "Show in block order confirmation"
+msgstr ""
+
+#: inc/order-fields.php:95
+msgid "Field type"
+msgstr ""
+
+#: inc/order-fields.php:96
+msgid "Dropdown choices, one per line"
+msgstr ""
+
+#: inc/order-fields.php:106
+msgid "Checkout fields"
+msgstr ""
+
+#: inc/order-fields.php:112
+msgid "Incomplete request."
+msgstr ""
+
+#: inc/order-fields.php:144
+msgid "Invalid value"
+msgstr ""
+
+#: inc/order-fields.php:148
+#: inc/order-fields.php:153
+msgid "Check this field"
+msgstr ""
+
+#: inc/pages/editor.php:9
+msgid "Marsa sections"
+msgstr ""
+
+#: inc/pages/editor.php:24
+msgid "Choose the Collection storefront, Service studio or Project case study page template. The title, excerpt and featured image form the hero. Page content appears above the ordered sections."
+msgstr ""
+
+#: inc/pages/editor.php:26
+msgid "Hero button destination"
+msgstr ""
+
+#: inc/pages/editor.php:29
+#: inc/pages/load.php:148
+#: inc/pages/load.php:149
+msgid "Choose a page"
+msgstr ""
+
+#: inc/pages/editor.php:65
+msgid "Add section"
+msgstr ""
+
+#: inc/pages/editor.php:65
+msgid "Categories (no selection shows all)"
+msgstr ""
+
+#: inc/pages/editor.php:66
+#: inc/pages/load.php:137
+#: inc/piece.php:109
+#: inc/piece.php:202
+#: inc/product-studio.php:60
+msgid "Choose image"
+msgstr ""
+
+#: inc/pages/editor.php:66
+msgid "Choose after image"
+msgstr ""
+
+#: inc/pages/editor.php:66
+msgid "Find a product or page"
+msgstr ""
+
+#: inc/pages/editor.php:66
+msgid "Select a point, then click its position on the image or enter X and Y percentages."
+msgstr ""
+
+#: inc/pages/editor.php:93
+msgid "Client editing permissions"
+msgstr ""
+
+#: inc/pages/editor.php:94
+msgid "Limit page editors to the selected Marsa fields"
+msgstr ""
+
+#: inc/pages/editor.php:95
+msgid "Editable hero fields"
+msgstr ""
+
+#: inc/pages/editor.php:96
+msgid "Button destination"
+msgstr ""
+
+#: inc/pages/editor.php:102
+msgid "Hero heading override"
+msgstr ""
+
+#: inc/pages/editor.php:105
+msgid "Hero image override"
+msgstr ""
+
+#: inc/pages/editor.php:108
+msgid "Before and after images for the Project case study template"
+msgstr ""
+
+#: inc/pages/editor.php:109
+#: inc/sections.php:18
+msgid "Before image"
+msgstr ""
+
+#: inc/pages/editor.php:110
+#: inc/pages/editor.php:206
+#: inc/sections.php:18
+msgid "After image"
+msgstr ""
+
+#: inc/pages/editor.php:112
+msgid "Service page navigation"
+msgstr ""
+
+#: inc/pages/editor.php:112
+msgid "Show the service index"
+msgstr ""
+
+#: inc/pages/editor.php:112
+msgid "Headings to include, one per line. Leave blank for all H2 and H3 headings."
+msgstr ""
+
+#: inc/pages/editor.php:112
+msgid "Choose headings from the page"
+msgstr ""
+
+#: inc/pages/editor.php:112
+msgid "No headings found on the saved page."
+msgstr ""
+
+#: inc/pages/editor.php:210
+msgid "Button URL"
+msgstr ""
+
+#: inc/pages/editor.php:211
+msgid "Button text"
+msgstr ""
+
+#: inc/pages/editor.php:212
+msgid "Fields the client can edit"
+msgstr ""
+
+#: inc/pages/editor.php:213
+msgid "Cards per mobile screen"
+msgstr ""
+
+#: inc/pages/editor.php:214
+msgid "Mobile spacing in pixels"
+msgstr ""
+
+#: inc/pages/editor.php:215
+msgid "Mobile image ratio"
+msgstr ""
+
+#: inc/pages/editor.php:216
+#: inc/suite.php:105
+msgid "Theme default"
+msgstr ""
+
+#: inc/pages/editor.php:217
+msgid "Preview with store products"
+msgstr ""
+
+#: inc/pages/editor.php:218
+msgid "Use this layout"
+msgstr ""
+
+#: inc/pages/editor.php:219
+msgid "No matching products or sections."
+msgstr ""
+
+#: inc/pages/editor.php:220
+msgid "Could not load this preview. Try again."
+msgstr ""
+
+#: inc/pages/editor.php:221
+msgid "Local title override (optional)"
+msgstr ""
+
+#: inc/pages/editor.php:222
+msgid "Layout managed by the designer"
+msgstr ""
+
+#: inc/pages/editor.php:223
+msgid "Copy from a page"
+msgstr ""
+
+#: inc/pages/editor.php:224
+msgid "Find sections"
+msgstr ""
+
+#: inc/pages/editor.php:225
+msgid "Insert linked section"
+msgstr ""
+
+#: inc/pages/editor.php:226
+msgid "Insert independent copy"
+msgstr ""
+
+#: inc/pages/history.php:47
+msgid "Give the snapshot a name."
+msgstr ""
+
+#: inc/pages/history.php:50
+msgid "Snapshot unavailable."
+msgstr ""
+
+#: inc/pages/history.php:54
+msgid "Choose what to restore."
+msgstr ""
+
+#: inc/pages/history.php:104
+msgid "Layout test sample"
+msgstr ""
+
+#: inc/pages/history.php:106
+msgid "Hand-finished modular lounge chair with interchangeable cushions and an extended warranty"
+msgstr ""
+
+#: inc/pages/history.php:107
+#: inc/sticky-buy.php:34
+msgid "Choose options"
+msgstr ""
+
+#: inc/pages/history.php:115
+msgid "Design history and previews"
+msgstr ""
+
+#: inc/pages/history.php:117
+msgid "Design history updated."
+msgstr ""
+
+#: inc/pages/history.php:120
+msgid "Snapshot name"
+msgstr ""
+
+#: inc/pages/history.php:120
+msgid "Save current design"
+msgstr ""
+
+#: inc/pages/history.php:122
+#: inc/pages/history.php:136
+msgid "Saved design"
+msgstr ""
+
+#: inc/pages/history.php:123
+msgid "Restore only"
+msgstr ""
+
+#: inc/pages/history.php:123
+#: inc/placements.php:7
+#: inc/suite.php:238
+#: inc/suite.php:346
+msgid "Header"
+msgstr ""
+
+#: inc/pages/history.php:123
+msgid "Brand and typography"
+msgstr ""
+
+#: inc/pages/history.php:123
+msgid "Page layout"
+msgstr ""
+
+#: inc/pages/history.php:124
+msgid "Restore selection"
+msgstr ""
+
+#: inc/pages/history.php:130
+msgid "Preview page or product"
+msgstr ""
+
+#: inc/pages/history.php:133
+msgid "Test long text and sale prices"
+msgstr ""
+
+#: inc/pages/history.php:134
+msgid "Compare Arabic and English"
+msgstr ""
+
+#: inc/pages/history.php:134
+msgid "Install the Arabic WordPress language pack to enable both previews."
+msgstr ""
+
+#: inc/pages/history.php:135
+msgid "Compare saved and current design"
+msgstr ""
+
+#: inc/pages/history.php:136
+msgid "Current design"
+msgstr ""
+
+#: inc/pages/links.php:65
+msgid "Marsa project links"
+msgstr ""
+
+#: inc/pages/links.php:75
+msgid "Service pages"
+msgstr ""
+
+#: inc/pages/links.php:85
+msgid "On the Project case study template, show up to six service pages and six WooCommerce products in the order you choose."
+msgstr ""
+
+#: inc/pages/links.php:86
+msgid "Only published, unprotected pages and public catalog products appear on the site."
+msgstr ""
+
+#: inc/pages/links.php:89
+msgid "No matches found."
+msgstr ""
+
+#: inc/pages/links.php:89
+msgid "Search unavailable. Enter IDs below."
+msgstr ""
+
+#: inc/pages/links.php:90
+msgid "Item linked."
+msgstr ""
+
+#: inc/pages/links.php:90
+msgid "Six items are already linked. Remove an ID first."
+msgstr ""
+
+#: inc/pages/links.php:91
+msgid "This item is already linked."
+msgstr ""
+
+#: inc/pages/links.php:91
+msgid "Searching…"
+msgstr ""
+
+#. translators: %s: type of related item, e.g. service pages.
+#: inc/pages/links.php:98
+#, php-format
+msgid "Search: %s"
+msgstr ""
+
+#: inc/pages/links.php:104
+msgid "Matching items"
+msgstr ""
+
+#. translators: %s: type of related item, e.g. service pages.
+#: inc/pages/links.php:110
+#, php-format
+msgid "IDs: %s"
+msgstr ""
+
+#: inc/pages/links.php:116
+msgid "Separate IDs with commas. To unlink an item, delete its ID and save the page."
+msgstr ""
+
+#: inc/pages/links.php:184
+msgid "Behind the project"
+msgstr ""
+
+#: inc/pages/links.php:185
+msgid "Services used in this project"
+msgstr ""
+
+#: inc/pages/links.php:188
+msgid "Untitled page"
+msgstr ""
+
+#: inc/pages/links.php:195
+msgid "From the store"
+msgstr ""
+
+#: inc/pages/links.php:196
+msgid "Products featured in this project"
+msgstr ""
+
+#: inc/pages/links.php:214
+#: inc/shopping.php:65
+msgid "View product"
+msgstr ""
+
+#: inc/pages/load.php:138
+msgid "Remove image"
+msgstr ""
+
+#: inc/pages/load.php:146
+msgid "Page layout editor"
+msgstr ""
+
+#: inc/pages/load.php:150
+msgid "Open layout editor"
+msgstr ""
+
+#: inc/pages/load.php:155
+msgid "Save page layout"
+msgstr ""
+
+#: inc/pages/load.php:186
+msgid "Project enquiry"
+msgstr ""
+
+#: inc/pages/sections.php:8
+msgid "Category tiles"
+msgstr ""
+
+#: inc/pages/sections.php:8
+msgid "Product carousel"
+msgstr ""
+
+#: inc/pages/sections.php:8
+msgid "Gallery carousel"
+msgstr ""
+
+#: inc/pages/sections.php:8
+msgid "Compact carousel"
+msgstr ""
+
+#: inc/pages/sections.php:8
+msgid "Shop the picture"
+msgstr ""
+
+#: inc/pages/sections.php:8
+msgid "Contact panel"
+msgstr ""
+
+#: inc/pages/sections.php:8
+msgid "Linked section"
+msgstr ""
+
+#: inc/pages/sections.php:8
+msgid "Linked pages"
+msgstr ""
+
+#: inc/pages/sections.php:72
+msgid "Previous products"
+msgstr ""
+
+#: inc/pages/sections.php:72
+msgid "Next products"
+msgstr ""
+
+#: inc/pages/sections.php:85
+msgid "Compare the two images"
+msgstr ""
+
+#: inc/piece.php:30
+msgid "Dynamic sources"
+msgstr ""
+
+#: inc/piece.php:31
+msgid "Use manual content"
+msgstr ""
+
+#: inc/piece.php:33
+msgid "Image source"
+msgstr ""
+
+#: inc/piece.php:33
+msgid "Featured image"
+msgstr ""
+
+#: inc/piece.php:35
+msgid "Text source"
+msgstr ""
+
+#: inc/piece.php:35
+msgid "Site title"
+msgstr ""
+
+#: inc/piece.php:35
+msgid "Site description"
+msgstr ""
+
+#: inc/piece.php:35
+msgid "Current title"
+msgstr ""
+
+#: inc/piece.php:35
+msgid "Manual excerpt"
+msgstr ""
+
+#: inc/piece.php:35
+#: inc/suite.php:6
+msgid "Author"
+msgstr ""
+
+#: inc/piece.php:35
+msgid "Publication date"
+msgstr ""
+
+#: inc/piece.php:35
+msgid "First category"
+msgstr ""
+
+#: inc/piece.php:36
+msgid "Prefix"
+msgstr ""
+
+#: inc/piece.php:38
+msgid "Link source"
+msgstr ""
+
+#: inc/piece.php:38
+#: inc/suite.php:6
+msgid "Homepage"
+msgstr ""
+
+#: inc/piece.php:38
+msgid "Current post"
+msgstr ""
+
+#: inc/piece.php:38
+msgid "Shop"
+msgstr ""
+
+#: inc/piece.php:38
+msgid "Customer account"
+msgstr ""
+
+#: inc/piece.php:39
+msgid "Unavailable data falls back to your manual fields."
+msgstr ""
+
+#: inc/piece.php:78
+msgid "Details and states"
+msgstr ""
+
+#: inc/piece.php:79
+msgid "Maximum width"
+msgstr ""
+
+#: inc/piece.php:82
+msgid "Icon spacing"
+msgstr ""
+
+#: inc/piece.php:83
+msgid "Reverse icon position"
+msgstr ""
+
+#: inc/piece.php:84
+msgid "Stretch to fill"
+msgstr ""
+
+#: inc/piece.php:87
+msgid "Image treatment"
+msgstr ""
+
+#: inc/piece.php:87
+msgid "Monochrome"
+msgstr ""
+
+#: inc/piece.php:87
+msgid "Warm"
+msgstr ""
+
+#: inc/piece.php:87
+msgid "Contrast"
+msgstr ""
+
+#: inc/piece.php:97
+msgid "Border color"
+msgstr ""
+
+#: inc/piece.php:98
+msgid "Opacity %"
+msgstr ""
+
+#: inc/piece.php:110
+msgid "Alternative text"
+msgstr ""
+
+#: inc/piece.php:112
+msgid "Straight"
+msgstr ""
+
+#: inc/piece.php:112
+msgid "Arch"
+msgstr ""
+
+#: inc/piece.php:112
+msgid "Oval"
+msgstr ""
+
+#: inc/piece.php:112
+msgid "Corner"
+msgstr ""
+
+#: inc/piece.php:113
+msgid "Fit"
+msgstr ""
+
+#: inc/piece.php:113
+msgid "Crop"
+msgstr ""
+
+#: inc/piece.php:113
+msgid "Show full image"
+msgstr ""
+
+#: inc/piece.php:118
+msgid "HTML tag"
+msgstr ""
+
+#: inc/piece.php:121
+#: inc/piece.php:146
+#: inc/sections.php:9
+#: inc/service.php:13
+msgid "Answer"
+msgstr ""
+
+#: inc/piece.php:121
+msgid "Your answer"
+msgstr ""
+
+#: inc/piece.php:122
+msgid "Open initially"
+msgstr ""
+
+#: inc/piece.php:125
+msgid "Symbol"
+msgstr ""
+
+#: inc/piece.php:125
+msgid "Icon library"
+msgstr ""
+
+#: inc/piece.php:127
+msgid "Plain"
+msgstr ""
+
+#: inc/piece.php:133
+msgid "Load above the fold"
+msgstr ""
+
+#: inc/piece.php:147
+msgid "Answer color"
+msgstr ""
+
+#: inc/piece.php:150
+msgid "Text on hover"
+msgstr ""
+
+#: inc/piece.php:150
+msgid "Fill on hover"
+msgstr ""
+
+#: inc/piece.php:155
+msgid "Height"
+msgstr ""
+
+#: inc/piece.php:156
+msgid "Focus "
+msgstr ""
+
+#: inc/piece.php:160
+#: inc/suite.php:321
+msgid "Corners"
+msgstr ""
+
+#: inc/placements.php:7
+#: inc/suite.php:346
+msgid "Intro"
+msgstr ""
+
+#: inc/placements.php:7
+#: inc/suite.php:346
+msgid "After content"
+msgstr ""
+
+#: inc/placements.php:7
+#: inc/suite.php:239
+#: inc/suite.php:346
+msgid "Footer"
+msgstr ""
+
+#: inc/placements.php:8
+#: inc/suite.php:346
+msgid "Product summary"
+msgstr ""
+
+#: inc/placements.php:8
+msgid "After page heading"
+msgstr ""
+
+#: inc/placements.php:9
+msgid "Before product grid"
+msgstr ""
+
+#: inc/placements.php:9
+msgid "Before add to cart"
+msgstr ""
+
+#: inc/placements.php:10
+msgid "After product summary"
+msgstr ""
+
+#: inc/placements.php:10
+msgid "Above classic cart"
+msgstr ""
+
+#: inc/placements.php:11
+msgid "Before classic checkout"
+msgstr ""
+
+#: inc/placements.php:11
+msgid "Order received"
+msgstr ""
+
+#: inc/placements.php:12
+msgid "Account dashboard"
+msgstr ""
+
+#: inc/placements.php:16
+msgid "Unused"
+msgstr ""
+
+#: inc/placements.php:18
+msgid "Priority templates"
+msgstr ""
+
+#: inc/placements.php:18
+msgid "First match per location wins before the defaults below. Dates follow site time. Separate page caches by audience and device."
+msgstr ""
+
+#: inc/placements.php:24
+msgid "Page type"
+msgstr ""
+
+#: inc/placements.php:25
+msgid "Location"
+msgstr ""
+
+#: inc/placements.php:26
+#: inc/suite.php:358
+msgid "Guests"
+msgstr ""
+
+#: inc/placements.php:28
+msgid "Language"
+msgstr ""
+
+#: inc/placements.php:35
+msgid "Include IDs"
+msgstr ""
+
+#: inc/placements.php:35
+msgid "Exclude IDs"
+msgstr ""
+
+#: inc/placements.php:35
+#: inc/suite.php:361
+msgid "Category IDs"
+msgstr ""
+
+#: inc/placements.php:35
+msgid "Through"
+msgstr ""
+
+#: inc/placements.php:41
+msgid "Default layouts"
+msgstr ""
+
+#: inc/privacy.php:11
+msgid "When you send a form on this site, we store the answers and files you submit, the time, and the page you sent them from. We use them to answer your request."
+msgstr ""
+
+#. translators: %s: number of days.
+#: inc/privacy.php:13
+#, php-format
+msgid "We delete these entries automatically. Days we keep them: %s."
+msgstr ""
+
+#: inc/privacy.php:14
+msgid "We keep these entries until we delete them. [Add how long you keep them.]"
+msgstr ""
+
+#: inc/privacy.php:15
+msgid "To limit spam, we keep a scrambled code made from your IP address for up to one hour. We do not store the address itself."
+msgstr ""
+
+#: inc/privacy.php:16
+msgid "If you save a form draft, your answers stay in your browser tab for up to 24 hours. If you save it to your account, they stay on this site until the draft expires."
+msgstr ""
+
+#: inc/privacy.php:19
+msgid "Our forms use Cloudflare Turnstile to tell people from automated programs. Cloudflare receives your IP address and technical details about your browser. Its privacy policy explains how the data is used."
+msgstr ""
+
+#: inc/privacy.php:22
+msgid "[If you connected Google Sheets, Telegram, WhatsApp, Mailchimp, HubSpot or your own webhook to a form, say which answers you send there and why.]"
+msgstr ""
+
+#: inc/privacy.php:25
+msgid "Wishlist, comparison and recently viewed products are kept in your browser. If you ask for a stock alert, we keep your email address until the alert is sent or expires after 30 days."
+msgstr ""
+
+#: inc/privacy.php:45
+msgid "When Marsa Core is deleted"
+msgstr ""
+
+#: inc/privacy.php:46
+msgid "Your forms, entries and settings stay in the database, so nothing is lost if you install the plugin again."
+msgstr ""
+
+#: inc/privacy.php:50
+msgid "Delete all forms, entries, files, sections and Marsa Core settings together with the plugin. This cannot be undone."
+msgstr ""
+
+#: inc/privacy.php:51
+msgid "This applies when you choose Delete on the Plugins screen, not when you deactivate. Pages, products and orders are not touched."
+msgstr ""
+
+#: inc/product-studio.php:36
+msgid "Marsa · Product details"
+msgstr ""
+
+#: inc/product-studio.php:45
+msgid "Use this file"
+msgstr ""
+
+#. translators: 1: row number, 2: column number.
+#: inc/product-studio.php:47
+#, php-format
+msgid "Row %1$d, column %2$d"
+msgstr ""
+
+#: inc/product-studio.php:48
+msgid "Delete row"
+msgstr ""
+
+#: inc/product-studio.php:48
+msgid "Delete column"
+msgstr ""
+
+#: inc/product-studio.php:49
+msgid "Maximum 40 rows and 10 columns, including headings."
+msgstr ""
+
+#: inc/product-studio.php:60
+msgid "Choose video"
+msgstr ""
+
+#: inc/product-studio.php:74
+#: inc/product-studio.php:76
+#: inc/product-studio.php:237
+#: inc/product-studio.php:247
+#: inc/product-studio.php:249
+msgid "Size guide"
+msgstr ""
+
+#: inc/product-studio.php:75
+msgid "Paste cells from a spreadsheet or type below. Use the first row for headings and the first column for sizes. Leave the table empty to hide it."
+msgstr ""
+
+#: inc/product-studio.php:79
+msgid "Add column"
+msgstr ""
+
+#: inc/product-studio.php:80
+#: inc/product-studio.php:241
+msgid "Measurement unit"
+msgstr ""
+
+#: inc/product-studio.php:81
+msgid "No conversion"
+msgstr ""
+
+#: inc/product-studio.php:81
+msgid "Centimetres"
+msgstr ""
+
+#: inc/product-studio.php:81
+msgid "Inches"
+msgstr ""
+
+#: inc/product-studio.php:86
+msgid "How to measure"
+msgstr ""
+
+#: inc/product-studio.php:87
+#: inc/product-studio.php:264
+msgid "Product video"
+msgstr ""
+
+#: inc/product-studio.php:90
+#: inc/product-studio.php:268
+msgid "Video transcript"
+msgstr ""
+
+#: inc/product-studio.php:92
+msgid "Variation swatches"
+msgstr ""
+
+#: inc/product-studio.php:93
+msgid "Save the variations and reload first. The Marsa theme supports up to 36 choices per attribute. Unassigned options display their names."
+msgstr ""
+
+#: inc/product-studio.php:101
+msgid "Size buttons"
+msgstr ""
+
+#: inc/product-studio.php:101
+msgid "Color swatches"
+msgstr ""
+
+#: inc/product-studio.php:101
+msgid "Image swatches"
+msgstr ""
+
+#: inc/product-studio.php:151
+msgid "Incomplete submission. Previous Marsa details were retained."
+msgstr ""
+
+#: inc/product-studio.php:157
+msgid "Check the size guide headings and measurements. The previous table was retained."
+msgstr ""
+
+#: inc/product-studio.php:167
+msgid "Select a supported video from the media library."
+msgstr ""
+
+#: inc/product-studio.php:242
+#: inc/product-studio.php:249
+msgid "cm"
+msgstr ""
+
+#: inc/product-studio.php:242
+#: inc/product-studio.php:249
+msgid "in"
+msgstr ""
+
+#: inc/receipt.php:158
+msgid "Marsa · PDF and follow-up"
+msgstr ""
+
+#: inc/receipt.php:162
+msgid "Save fields first. Only selected answers are included. Recipients of matching rules will receive this private data."
+msgstr ""
+
+#: inc/receipt.php:165
+msgid "Attach a PDF to internal notifications via PHPMailer"
+msgstr ""
+
+#: inc/receipt.php:166
+msgid "Assign new leads to"
+msgstr ""
+
+#: inc/receipt.php:168
+msgid "Remind the owner if still new after (hours, zero disables)"
+msgstr ""
+
+#: inc/receipt.php:169
+msgid "Availability for the selected appointment field"
+msgstr ""
+
+#: inc/receipt.php:172
+msgid "Minimum notice in hours"
+msgstr ""
+
+#: inc/receipt.php:172
+msgid "Break hour (−1 disables)"
+msgstr ""
+
+#: inc/receipt.php:173
+msgid "Closed dates, one YYYY-MM-DD per line"
+msgstr ""
+
+#: inc/receipt.php:210
+msgid "Download selected answers · PDF"
+msgstr ""
+
+#: inc/receipt.php:215
+msgid "Select non-empty answers within the PDF limits."
+msgstr ""
+
+#: inc/receipt.php:230
+msgid "Lead awaiting follow-up"
+msgstr ""
+
+#: inc/reports.php:78
+msgid "Period in days"
+msgstr ""
+
+#: inc/reports.php:81
+msgid "View entries"
+msgstr ""
+
+#: inc/reports.php:87
+msgid "Total submissions"
+msgstr ""
+
+#: inc/reports.php:87
+msgid "Forms with entries"
+msgstr ""
+
+#: inc/reports.php:92
+msgid "Daily submissions"
+msgstr ""
+
+#: inc/reports.php:92
+msgid "vs. previous period"
+msgstr ""
+
+#: inc/reports.php:101
+msgid "Includes all statuses. Select a day to see its entries."
+msgstr ""
+
+#: inc/reports.php:103
+msgid "By form"
+msgstr ""
+
+#: inc/section-editor.php:5
+#: inc/section-widget.php:44
+msgid "Section content"
+msgstr ""
+
+#: inc/section-editor.php:25
+msgid "Select image"
+msgstr ""
+
+#: inc/section-editor.php:25
+msgid "Clear image"
+msgstr ""
+
+#: inc/section-editor.php:25
+#: inc/section-editor.php:36
+msgid "Add item"
+msgstr ""
+
+#: inc/section-editor.php:27
+msgid "Section type"
+msgstr ""
+
+#: inc/section-editor.php:32
+#: inc/section-widget.php:48
+msgid "Introduction"
+msgstr ""
+
+#: inc/section-editor.php:33
+#: inc/section-widget.php:54
+msgid "Show question search"
+msgstr ""
+
+#: inc/section-editor.php:33
+#: inc/section-widget.php:54
+msgid "Show topic filter"
+msgstr ""
+
+#: inc/section-editor.php:33
+#: inc/section-widget.php:51
+msgid "Play slides automatically"
+msgstr ""
+
+#: inc/section-widget.php:45
+msgid "Content source"
+msgstr ""
+
+#: inc/section-widget.php:45
+msgid "Edit here"
+msgstr ""
+
+#: inc/section-widget.php:45
+#: inc/suite.php:236
+msgid "Section library"
+msgstr ""
+
+#: inc/section-widget.php:72
+msgid "Surface color"
+msgstr ""
+
+#: inc/section-widget.php:75
+msgid "Heading typography"
+msgstr ""
+
+#: inc/section-widget.php:76
+msgid "Item spacing"
+msgstr ""
+
+#: inc/section-widget.php:84
+msgid "Add items or choose a saved section."
+msgstr ""
+
+#: inc/sections.php:9
+msgid "FAQ"
+msgstr ""
+
+#: inc/sections.php:9
+msgid "Questions"
+msgstr ""
+
+#: inc/sections.php:9
+msgid "Accordion"
+msgstr ""
+
+#: inc/sections.php:9
+msgid "Panels"
+msgstr ""
+
+#: inc/sections.php:9
+msgid "Two columns"
+msgstr ""
+
+#: inc/sections.php:9
+#: inc/sections.php:149
+msgid "Topic"
+msgstr ""
+
+#: inc/sections.php:10
+#: inc/sections.php:162
+msgid "Customer reviews"
+msgstr ""
+
+#: inc/sections.php:10
+msgid "Review cards"
+msgstr ""
+
+#: inc/sections.php:10
+msgid "Spotlight"
+msgstr ""
+
+#: inc/sections.php:10
+msgid "Customer name"
+msgstr ""
+
+#: inc/sections.php:10
+msgid "Review text"
+msgstr ""
+
+#: inc/sections.php:10
+#: inc/sections.php:13
+msgid "Role or company"
+msgstr ""
+
+#: inc/sections.php:10
+msgid "Rating from 1 to 5"
+msgstr ""
+
+#: inc/sections.php:10
+msgid "Customer photo"
+msgstr ""
+
+#: inc/sections.php:11
+msgid "Service cards"
+msgstr ""
+
+#: inc/sections.php:11
+msgid "Services"
+msgstr ""
+
+#: inc/sections.php:11
+#: inc/sections.php:12
+msgid "Tiles"
+msgstr ""
+
+#: inc/sections.php:11
+#: inc/sections.php:13
+#: inc/sections.php:14
+msgid "List"
+msgstr ""
+
+#: inc/sections.php:11
+msgid "Service name"
+msgstr ""
+
+#: inc/sections.php:11
+#: inc/sections.php:17
+msgid "Category label"
+msgstr ""
+
+#: inc/sections.php:12
+msgid "Process timeline"
+msgstr ""
+
+#: inc/sections.php:12
+msgid "Steps"
+msgstr ""
+
+#: inc/sections.php:12
+#: inc/studio.php:16
+msgid "Timeline"
+msgstr ""
+
+#: inc/sections.php:12
+msgid "Step title"
+msgstr ""
+
+#: inc/sections.php:12
+msgid "Duration"
+msgstr ""
+
+#: inc/sections.php:13
+msgid "Team members"
+msgstr ""
+
+#: inc/sections.php:13
+msgid "Portrait cards"
+msgstr ""
+
+#: inc/sections.php:13
+msgid "Member name"
+msgstr ""
+
+#: inc/sections.php:13
+msgid "Biography"
+msgstr ""
+
+#: inc/sections.php:13
+msgid "Portrait"
+msgstr ""
+
+#: inc/sections.php:13
+msgid "Profile link"
+msgstr ""
+
+#: inc/sections.php:14
+msgid "Pricing plans"
+msgstr ""
+
+#: inc/sections.php:14
+msgid "Plans"
+msgstr ""
+
+#: inc/sections.php:14
+msgid "Pricing cards"
+msgstr ""
+
+#: inc/sections.php:14
+msgid "Plan name"
+msgstr ""
+
+#: inc/sections.php:14
+msgid "Billing period"
+msgstr ""
+
+#: inc/sections.php:14
+msgid "Display price"
+msgstr ""
+
+#: inc/sections.php:14
+msgid "Plan label"
+msgstr ""
+
+#: inc/sections.php:14
+msgid "Features, one per line"
+msgstr ""
+
+#: inc/sections.php:15
+msgid "Client logos"
+msgstr ""
+
+#: inc/sections.php:15
+msgid "Clients"
+msgstr ""
+
+#: inc/sections.php:15
+msgid "Logo wall"
+msgstr ""
+
+#: inc/sections.php:15
+msgid "Logo strip"
+msgstr ""
+
+#: inc/sections.php:15
+msgid "Client name"
+msgstr ""
+
+#: inc/sections.php:15
+msgid "Client website"
+msgstr ""
+
+#: inc/sections.php:16
+msgid "Key figures"
+msgstr ""
+
+#: inc/sections.php:16
+msgid "Figures"
+msgstr ""
+
+#: inc/sections.php:16
+msgid "Metric cards"
+msgstr ""
+
+#: inc/sections.php:16
+msgid "Horizontal band"
+msgstr ""
+
+#: inc/sections.php:16
+msgid "Metric label"
+msgstr ""
+
+#: inc/sections.php:16
+msgid "Display value"
+msgstr ""
+
+#: inc/sections.php:16
+msgid "Supporting detail"
+msgstr ""
+
+#: inc/sections.php:17
+msgid "Call to action"
+msgstr ""
+
+#: inc/sections.php:17
+msgid "Calls to action"
+msgstr ""
+
+#: inc/sections.php:17
+msgid "Split banner"
+msgstr ""
+
+#: inc/sections.php:17
+msgid "Banner"
+msgstr ""
+
+#: inc/sections.php:17
+msgid "Headline"
+msgstr ""
+
+#: inc/sections.php:18
+msgid "Comparisons"
+msgstr ""
+
+#: inc/sections.php:18
+msgid "Image reveal"
+msgstr ""
+
+#: inc/sections.php:18
+msgid "Side by side"
+msgstr ""
+
+#: inc/sections.php:18
+#: inc/sections.php:19
+msgid "Project name"
+msgstr ""
+
+#: inc/sections.php:19
+msgid "Project showcase"
+msgstr ""
+
+#: inc/sections.php:19
+msgid "Projects"
+msgstr ""
+
+#: inc/sections.php:19
+msgid "Project cards"
+msgstr ""
+
+#: inc/sections.php:19
+msgid "Featured project"
+msgstr ""
+
+#: inc/sections.php:19
+msgid "Project summary"
+msgstr ""
+
+#: inc/sections.php:19
+msgid "Case study link"
+msgstr ""
+
+#: inc/sections.php:66
+msgid "Saved sections"
+msgstr ""
+
+#: inc/sections.php:66
+msgid "Section"
+msgstr ""
+
+#: inc/sections.php:66
+msgid "Create section"
+msgstr ""
+
+#: inc/sections.php:66
+msgid "Edit section"
+msgstr ""
+
+#: inc/sections.php:146
+msgid "Search questions"
+msgstr ""
+
+#: inc/sections.php:146
+msgid "Search by keyword"
+msgstr ""
+
+#: inc/sections.php:149
+msgid "All topics"
+msgstr ""
+
+#: inc/sections.php:160
+msgid "No matching questions."
+msgstr ""
+
+#: inc/sections.php:160
+msgid "Matching questions"
+msgstr ""
+
+#. translators: %d: rating value.
+#: inc/sections.php:167
+#, php-format
+msgid "%d out of 5 stars"
+msgstr ""
+
+#: inc/sections.php:176
+msgid "Previous review"
+msgstr ""
+
+#: inc/sections.php:176
+msgid "Next review"
+msgstr ""
+
+#: inc/sections.php:178
+msgid "Pause slideshow"
+msgstr ""
+
+#: inc/sections.php:178
+msgid "Play slideshow"
+msgstr ""
+
+#: inc/sections.php:197
+msgid "Reveal the after image"
+msgstr ""
+
+#: inc/service.php:9
+msgid "Marsa · Service"
+msgstr ""
+
+#: inc/service.php:13
+msgid "Delivery estimate (text)"
+msgstr ""
+
+#: inc/service.php:13
+msgid "Returns policy"
+msgstr ""
+
+#: inc/service.php:13
+msgid "Care & warranty"
+msgstr ""
+
+#: inc/service.php:13
+msgid "Common question"
+msgstr ""
+
+#: inc/service.php:24
+msgid "Enquiry form"
+msgstr ""
+
+#: inc/service.php:25
+msgid "360° viewer using gallery order"
+msgstr ""
+
+#: inc/service.php:25
+msgid "Suggest linked cross-sells"
+msgstr ""
+
+#: inc/service.php:25
+msgid "Allow a gift message on product page"
+msgstr ""
+
+#: inc/service.php:55
+msgid "Gift note (optional)"
+msgstr ""
+
+#: inc/service.php:65
+#: inc/service.php:69
+msgid "Gift note"
+msgstr ""
+
+#: inc/service.php:82
+msgid "Ask about this product"
+msgstr ""
+
+#: inc/service.php:90
+msgid "Rotate product"
+msgstr ""
+
+#: inc/service.php:90
+msgid "Viewing angle"
+msgstr ""
+
+#: inc/service.php:103
+msgid "Complete the set"
+msgstr ""
+
+#: inc/shop-offers.php:20
+msgid "days"
+msgstr ""
+
+#: inc/shop-offers.php:21
+msgid "Offer ends"
+msgstr ""
+
+#: inc/shop-offers.php:77
+msgid "Free shipping is available for this destination."
+msgstr ""
+
+#. translators: %s is the amount left to qualify.
+#: inc/shop-offers.php:80
+#, php-format
+msgid "Add %s to reach the free shipping minimum."
+msgstr ""
+
+#: inc/shop-offers.php:81
+#: inc/shopping.php:34
+#: inc/studio.php:65
+msgid "Free shipping progress"
+msgstr ""
+
+#: inc/shopping.php:15
+msgid "Quick view"
+msgstr ""
+
+#: inc/shopping.php:16
+msgid "Wishlist"
+msgstr ""
+
+#: inc/shopping.php:17
+msgid "Compare"
+msgstr ""
+
+#: inc/shopping.php:18
+msgid "Recently viewed"
+msgstr ""
+
+#: inc/shopping.php:29
+#: inc/studio.php:162
+msgid "Marsa shopping tools"
+msgstr ""
+
+#: inc/shopping.php:31
+#: inc/studio.php:62
+msgid "Update the Marsa catalog without reloading the page"
+msgstr ""
+
+#: inc/shopping.php:32
+#: inc/studio.php:63
+msgid "Sticky add to cart on Marsa product pages"
+msgstr ""
+
+#: inc/shopping.php:33
+#: inc/studio.php:64
+msgid "Scheduled sale countdown"
+msgstr ""
+
+#: inc/shopping.php:66
+msgid "Clear list"
+msgstr ""
+
+#: inc/shopping.php:67
+msgid "No products in this list yet."
+msgstr ""
+
+#: inc/shopping.php:68
+msgid "You can save up to 24 products. Remove one to add another."
+msgstr ""
+
+#: inc/shopping.php:69
+msgid "Compare up to four products. Remove one to add another."
+msgstr ""
+
+#: inc/shopping.php:70
+msgid "Loading products…"
+msgstr ""
+
+#: inc/shopping.php:72
+msgid "Could not load products."
+msgstr ""
+
+#: inc/shopping.php:73
+msgid "This product is no longer available."
+msgstr ""
+
+#: inc/shopping.php:74
+msgid "Availability"
+msgstr ""
+
+#: inc/shopping.php:76
+msgid "Product"
+msgstr ""
+
+#: inc/shopping.php:77
+msgid "Added to list"
+msgstr ""
+
+#: inc/shopping.php:78
+msgid "Removed from list"
+msgstr ""
+
+#: inc/shopping.php:79
+msgid "Lists are saved in this browser."
+msgstr ""
+
+#: inc/shopping.php:80
+msgid "Storage is unavailable. Lists last until you leave this page."
+msgstr ""
+
+#: inc/shopping.php:128
+msgid "Save product"
+msgstr ""
+
+#: inc/start.php:7
+msgid "Name, email and message."
+msgstr ""
+
+#: inc/start.php:7
+msgid "Contact us"
+msgstr ""
+
+#: inc/start.php:7
+msgid "Send us a message and we will get back to you."
+msgstr ""
+
+#: inc/start.php:8
+msgid "Adds phone, budget and a file for the project brief."
+msgstr ""
+
+#: inc/start.php:8
+msgid "Tell us about your project and the budget you have in mind."
+msgstr ""
+
+#: inc/start.php:9
+msgid "Adds phone, service and a preferred date and time."
+msgstr ""
+
+#: inc/start.php:9
+msgid "Book an appointment"
+msgstr ""
+
+#: inc/start.php:9
+msgid "Choose a service and a time that suits you. We will confirm by email."
+msgstr ""
+
+#: inc/start.php:56
+msgid "Your form is ready"
+msgstr ""
+
+#: inc/start.php:60
+msgid "Open the page and send a test request"
+msgstr ""
+
+#: inc/start.php:61
+msgid "Edit the page"
+msgstr ""
+
+#: inc/start.php:61
+msgid "Edit the page, then publish it"
+msgstr ""
+
+#: inc/start.php:63
+msgid "Paste this shortcode where the form should appear:"
+msgstr ""
+
+#: inc/start.php:65
+msgid "Read the test request in Submissions"
+msgstr ""
+
+#: inc/start.php:66
+msgid "Change the fields, button or thank-you message"
+msgstr ""
+
+#: inc/start.php:75
+msgid "Create a working form and a page for it. You can change everything afterwards."
+msgstr ""
+
+#: inc/start.php:79
+msgid "What is the form for?"
+msgstr ""
+
+#: inc/start.php:83
+msgid "Email new requests to"
+msgstr ""
+
+#: inc/start.php:85
+msgid "Requests are always saved in Submissions. Leave this empty to skip the email."
+msgstr ""
+
+#: inc/start.php:86
+msgid "Where should it appear?"
+msgstr ""
+
+#: inc/start.php:87
+msgid "On a new draft page that I will review first"
+msgstr ""
+
+#: inc/start.php:88
+msgid "On a new page, published now"
+msgstr ""
+
+#: inc/start.php:89
+msgid "I will place it myself"
+msgstr ""
+
+#: inc/start.php:91
+msgid "Create the form"
+msgstr ""
+
+#: inc/sticky-buy.php:23
+msgid "Product purchase"
+msgstr ""
+
+#: inc/store.php:117
+msgid "Check this field. Please enter a valid value."
+msgstr ""
+
+#: inc/store.php:121
+msgid "Check the file type, file count and upload size."
+msgstr ""
+
+#: inc/store.php:279
+msgid "Accepted"
+msgstr ""
+
+#: inc/store.php:349
+msgid "This field is required."
+msgstr ""
+
+#: inc/studio.php:7
+msgid "Highlight heading"
+msgstr ""
+
+#: inc/studio.php:7
+msgid "Magnetic button"
+msgstr ""
+
+#: inc/studio.php:7
+msgid "Countdown timer"
+msgstr ""
+
+#: inc/studio.php:8
+msgid "Video popup"
+msgstr ""
+
+#: inc/studio.php:8
+msgid "Filterable portfolio"
+msgstr ""
+
+#: inc/studio.php:8
+msgid "Interactive cards"
+msgstr ""
+
+#: inc/studio.php:9
+msgid "Pricing switcher"
+msgstr ""
+
+#: inc/studio.php:9
+msgid "Review spotlight"
+msgstr ""
+
+#: inc/studio.php:9
+msgid "Weekly hours"
+msgstr ""
+
+#: inc/studio.php:10
+msgid "Comparison table"
+msgstr ""
+
+#: inc/studio.php:10
+msgid "Progress bars"
+msgstr ""
+
+#: inc/studio.php:10
+msgid "Table of contents"
+msgstr ""
+
+#: inc/studio.php:16
+msgid "Content tabs"
+msgstr ""
+
+#: inc/studio.php:16
+msgid "Scrolling strip"
+msgstr ""
+
+#: inc/studio.php:17
+msgid "Image hotspots"
+msgstr ""
+
+#: inc/studio.php:17
+msgid "Popup window"
+msgstr ""
+
+#: inc/studio.php:17
+msgid "Side drawer"
+msgstr ""
+
+#: inc/studio.php:18
+msgid "Rotating headline"
+msgstr ""
+
+#: inc/studio.php:72
+#: inc/studio.php:112
+#: inc/suite.php:237
+msgid "Elements & modules"
+msgstr ""
+
+#: inc/studio.php:107
+msgid "Memory limit"
+msgstr ""
+
+#: inc/studio.php:108
+msgid "Upload limit"
+msgstr ""
+
+#: inc/studio.php:115
+msgid "Set up your site"
+msgstr ""
+
+#: inc/studio.php:117
+#: inc/studio.php:124
+msgid "Quick setup"
+msgstr ""
+
+#: inc/studio.php:118
+msgid "Site design"
+msgstr ""
+
+#: inc/studio.php:118
+#: marsa-core.php:98
+msgid "Create form"
+msgstr ""
+
+#: inc/studio.php:118
+msgid "Site Health"
+msgstr ""
+
+#: inc/studio.php:126
+msgid "Choose a starting point"
+msgstr ""
+
+#: inc/studio.php:127
+msgid "Service site"
+msgstr ""
+
+#: inc/studio.php:130
+msgid "Services and store"
+msgstr ""
+
+#: inc/studio.php:135
+msgid "Suggested switches. Review and save on the dashboard to apply."
+msgstr ""
+
+#: inc/studio.php:138
+msgid "Review switches"
+msgstr ""
+
+#: inc/studio.php:146
+msgid "Activate Elementor to use the widget panel."
+msgstr ""
+
+#: inc/studio.php:151
+#: inc/studio.php:162
+msgid "Modules"
+msgstr ""
+
+#: inc/studio.php:151
+msgid "Shop tools"
+msgstr ""
+
+#: inc/studio.php:151
+msgid "Studio"
+msgstr ""
+
+#: inc/studio.php:151
+msgid "Media"
+msgstr ""
+
+#: inc/studio.php:151
+msgid "Navigation"
+msgstr ""
+
+#: inc/studio.php:151
+msgid "Dynamic content"
+msgstr ""
+
+#: inc/studio.php:154
+msgid "Find a setting"
+msgstr ""
+
+#: inc/studio.php:155
+msgid "Export switches"
+msgstr ""
+
+#: inc/studio.php:156
+msgid "Import switches"
+msgstr ""
+
+#: inc/studio.php:159
+msgid "Review the imported switches before saving."
+msgstr ""
+
+#: inc/studio.php:162
+msgid "Elementor widget panel"
+msgstr ""
+
+#: inc/studio.php:163
+msgid "Hidden widgets still work on existing pages. Reopen Elementor after saving."
+msgstr ""
+
+#: inc/studio.php:164
+msgid "Activate WooCommerce for store settings."
+msgstr ""
+
+#: inc/studio.php:185
+msgid "Icon label"
+msgstr ""
+
+#: inc/studio.php:186
+msgid "Action link"
+msgstr ""
+
+#: inc/studio.php:187
+msgid "Framed image"
+msgstr ""
+
+#: inc/studio.php:189
+msgid "Question & answer"
+msgstr ""
+
+#: inc/submit.php:19
+#: inc/submit.php:34
+msgid "This form has changed or expired. Reload the page and try again."
+msgstr ""
+
+#: inc/submit.php:27
+#: inc/submit.php:132
+msgid "This form is unavailable."
+msgstr ""
+
+#: inc/submit.php:37
+msgid "The form was incomplete. Reduce the upload or row count and retry."
+msgstr ""
+
+#: inc/submit.php:42
+msgid "Unable to accept this submission."
+msgstr ""
+
+#: inc/submit.php:47
+msgid "Too many attempts. Try again in a minute."
+msgstr ""
+
+#: inc/submit.php:186
+msgid "Saving failed. Please retry your request."
+msgstr ""
+
+#: inc/submit.php:193
+msgid "New submission"
+msgstr ""
+
+#: inc/submit.php:214
+msgid "This time is taken. Choose another slot."
+msgstr ""
+
+#: inc/submit.php:215
+msgid "This submission was already received with different values. Refresh to start a new request."
+msgstr ""
+
+#: inc/submit.php:222
+msgid "Use the form to send a request."
+msgstr ""
+
+#: inc/suite.php:6
+msgid "Blog"
+msgstr ""
+
+#: inc/suite.php:6
+msgid "Post"
+msgstr ""
+
+#: inc/suite.php:6
+#: inc/suite.php:240
+msgid "Pages"
+msgstr ""
+
+#: inc/suite.php:6
+msgid "Single product"
+msgstr ""
+
+#: inc/suite.php:6
+msgid "Product category"
+msgstr ""
+
+#: inc/suite.php:6
+msgid "Store"
+msgstr ""
+
+#: inc/suite.php:6
+msgid "Checkout"
+msgstr ""
+
+#: inc/suite.php:6
+msgid "Error 404"
+msgstr ""
+
+#: inc/suite.php:6
+msgid "Other archives"
+msgstr ""
+
+#: inc/suite.php:105
+msgid "Editorial · system serif"
+msgstr ""
+
+#: inc/suite.php:105
+msgid "Thmanyah · installed locally only"
+msgstr ""
+
+#: inc/suite.php:210
+msgid "Revision expired. Refresh and retry."
+msgstr ""
+
+#: inc/suite.php:233
+msgid "Overview"
+msgstr ""
+
+#: inc/suite.php:233
+msgid "Brand kit"
+msgstr ""
+
+#: inc/suite.php:233
+msgid "Templates"
+msgstr ""
+
+#: inc/suite.php:233
+msgid "Inspect a page"
+msgstr ""
+
+#: inc/suite.php:233
+msgid "History"
+msgstr ""
+
+#: inc/suite.php:241
+msgid "Forms & integrations"
+msgstr ""
+
+#: inc/suite.php:242
+msgid "Inbox"
+msgstr ""
+
+#: inc/suite.php:244
+msgid "Client handoff"
+msgstr ""
+
+#: inc/suite.php:245
+msgid "Site health"
+msgstr ""
+
+#: inc/suite.php:246
+msgid "Data & privacy"
+msgstr ""
+
+#: inc/suite.php:252
+msgid "Simple view"
+msgstr ""
+
+#: inc/suite.php:254
+msgid "View site"
+msgstr ""
+
+#: inc/suite.php:256
+msgid "Settings saved"
+msgstr ""
+
+#: inc/suite.php:259
+msgid "Start with a layout or refine your site identity."
+msgstr ""
+
+#: inc/suite.php:260
+msgid "Edit brand"
+msgstr ""
+
+#: inc/suite.php:261
+msgid "Create your first form"
+msgstr ""
+
+#: inc/suite.php:267
+msgid "Choose a starting point, then adapt your brand and contact form."
+msgstr ""
+
+#: inc/suite.php:268
+msgid "Browse starter sites"
+msgstr ""
+
+#: inc/suite.php:268
+msgid "Create a page"
+msgstr ""
+
+#: inc/suite.php:269
+msgid "Set colors and type"
+msgstr ""
+
+#: inc/suite.php:270
+msgid "Build a contact form"
+msgstr ""
+
+#: inc/suite.php:271
+msgid "Review your homepage"
+msgstr ""
+
+#: inc/suite.php:273
+msgid "Prepare a product, review checkout and run a test order."
+msgstr ""
+
+#: inc/suite.php:273
+msgid "Activate WooCommerce to enable store setup."
+msgstr ""
+
+#: inc/suite.php:274
+msgid "Add a product"
+msgstr ""
+
+#: inc/suite.php:275
+msgid "Configure shipping"
+msgstr ""
+
+#: inc/suite.php:276
+msgid "Review payment methods"
+msgstr ""
+
+#: inc/suite.php:277
+msgid "Verify a test order"
+msgstr ""
+
+#: inc/suite.php:278
+msgid "Manage plugins"
+msgstr ""
+
+#: inc/suite.php:282
+msgid "Guided setup"
+msgstr ""
+
+#: inc/suite.php:284
+msgid "Choose your goal. Each step opens its own settings. Nothing is imported or published automatically."
+msgstr ""
+
+#: inc/suite.php:287
+msgid "Inactive"
+msgstr ""
+
+#: inc/suite.php:300
+msgid "Search tools"
+msgstr ""
+
+#: inc/suite.php:300
+msgid "Saved"
+msgstr ""
+
+#: inc/suite.php:307
+msgid "No matching tools"
+msgstr ""
+
+#: inc/suite.php:309
+msgid "One brand, across your site"
+msgstr ""
+
+#: inc/suite.php:310
+msgid "Optional override for theme colors, Marsa heroes, controls and forms. Turn off to recover individual styling. Local fonts are never downloaded."
+msgstr ""
+
+#: inc/suite.php:313
+msgid "Use these overrides"
+msgstr ""
+
+#: inc/suite.php:319
+msgid "Primary"
+msgstr ""
+
+#: inc/suite.php:320
+msgid "Fonts"
+msgstr ""
+
+#: inc/suite.php:321
+msgid "Card spacing"
+msgstr ""
+
+#: inc/suite.php:321
+msgid "Base size"
+msgstr ""
+
+#: inc/suite.php:322
+msgid "Limit Marsa animations"
+msgstr ""
+
+#: inc/suite.php:323
+msgid "A place for your next idea"
+msgstr ""
+
+#: inc/suite.php:323
+msgid "Shape your site, one detail at a time."
+msgstr ""
+
+#: inc/suite.php:323
+msgid "Discover more"
+msgstr ""
+
+#: inc/suite.php:324
+msgid "Type scale, language and components"
+msgstr ""
+
+#: inc/suite.php:325
+msgid "Arabic"
+msgstr ""
+
+#: inc/suite.php:325
+msgid "English"
+msgstr ""
+
+#: inc/suite.php:325
+msgid "Card shadow"
+msgstr ""
+
+#: inc/suite.php:327
+msgid "Deep"
+msgstr ""
+
+#: inc/suite.php:330
+msgid "Desktop heading"
+msgstr ""
+
+#: inc/suite.php:330
+msgid "Phone heading"
+msgstr ""
+
+#: inc/suite.php:330
+msgid "Button padding"
+msgstr ""
+
+#: inc/suite.php:332
+msgid "Fast start for guests on compatible demo pages. Move jQuery to the footer when possible, skip remote Elementor fonts, and trim shop CSS on content pages. Test your header, cart and custom scripts."
+msgstr ""
+
+#: inc/suite.php:332
+msgid "Page transitions in compatible browsers"
+msgstr ""
+
+#: inc/suite.php:332
+msgid "Skip the block library stylesheet on block-free starter pages (check header and footer)"
+msgstr ""
+
+#: inc/suite.php:332
+msgid "Light mode on slower devices"
+msgstr ""
+
+#: inc/suite.php:332
+msgid "Fluid headings"
+msgstr ""
+
+#: inc/suite.php:332
+msgid "Override Elementor primary and accent variables"
+msgstr ""
+
+#: inc/suite.php:334
+msgid "Agency label in Desk"
+msgstr ""
+
+#: inc/suite.php:336
+msgid "Save preset"
+msgstr ""
+
+#: inc/suite.php:337
+msgid "Open preset"
+msgstr ""
+
+#: inc/suite.php:339
+msgid "Save brand"
+msgstr ""
+
+#: inc/suite.php:340
+msgid "Display conditions"
+msgstr ""
+
+#: inc/suite.php:341
+msgid "Choose published Elementor templates. Insert the Native page area widget once in an intro template to wrap the page, or leave it out to prepend the template. Page overrides and Pro locations take priority."
+msgstr ""
+
+#: inc/suite.php:342
+msgid "Publish a saved Elementor template first."
+msgstr ""
+
+#: inc/suite.php:352
+msgid "Replace 404 body"
+msgstr ""
+
+#: inc/suite.php:353
+msgid "Server device · vary page cache"
+msgstr ""
+
+#: inc/suite.php:354
+msgid "All devices"
+msgstr ""
+
+#: inc/suite.php:354
+msgid "Mobile and tablet"
+msgstr ""
+
+#: inc/suite.php:361
+msgid "Include object IDs"
+msgstr ""
+
+#: inc/suite.php:361
+msgid "Exclude object IDs"
+msgstr ""
+
+#: inc/suite.php:365
+msgid "Save conditions"
+msgstr ""
+
+#: inc/suite.php:368
+msgid "Inspect published pages"
+msgstr ""
+
+#: inc/suite.php:369
+msgid "Public view, no form submission. Check H1, missing media, sample email, empty links and missing image descriptions."
+msgstr ""
+
+#: inc/suite.php:373
+msgid "Performance Center"
+msgstr ""
+
+#: inc/suite.php:374
+msgid "Open the page, choose Design Doctor and review measured transfers, layout shifts and font use. Lightweight mode is under Brand kit."
+msgstr ""
+
+#: inc/suite.php:375
+msgid "Open measured preview"
+msgstr ""
+
+#: inc/suite.php:375
+msgid "Inspect the rendered site as a signed-in user. Open a page and select Design Doctor in the admin bar."
+msgstr ""
+
+#: inc/suite.php:378
+msgid "Design history"
+msgstr ""
+
+#: inc/suite.php:379
+msgid "Restore the brand and template rules from before a change. The latest 12 changes are kept. Pages and orders stay intact."
+msgstr ""
+
+#: inc/suite.php:381
+msgid "Restore previous settings"
+msgstr ""
+
+#: inc/suite.php:384
+msgid "Brand"
+msgstr ""
+
+#: inc/suite.php:384
+msgid "Restore"
+msgstr ""
+
+#: inc/suite.php:387
+msgid "Former user"
+msgstr ""
+
+#: inc/suite.php:392
+msgid "Text size"
+msgstr ""
+
+#: inc/suite.php:392
+msgid "Rules"
+msgstr ""
+
+#: inc/suite.php:395
+msgid "Restore this version"
+msgstr ""
+
+#: inc/suite.php:398
+msgid "Saved changes will appear here."
+msgstr ""
+
+#: inc/suite.php:407
+msgid "Design Doctor"
+msgstr ""
+
+#: inc/support.php:34
+msgid "Marsa"
+msgstr ""
+
+#: inc/support.php:41
+msgid "Marsa Form"
+msgstr ""
+
+#: inc/widget.php:37
+msgid "Text and button color"
+msgstr ""
+
+#: inc/widget.php:38
+msgid "Field background"
+msgstr ""
+
+#: inc/widget.php:39
+msgid "Field spacing"
+msgstr ""
+
+#: inc/workbook.php:21
+#: inc/workbook.php:32
+msgid "Use a smaller date range or export CSV."
+msgstr ""
+
+#: inc/workbook.php:38
+msgid "A cell is too long for Excel. Use CSV or JSON."
+msgstr ""
+
+#: marsa-core.php:82
+msgid "Deactivate Riwaqo Elements to finish switching to Marsa Core. Existing forms and submissions stay in place."
+msgstr ""
+
+#: marsa-core.php:98
+msgid "Marsa Core"
+msgstr ""
+
+#: marsa-core.php:98
+msgid "Edit form"
+msgstr ""

@@ -1,0 +1,1 @@
+(()=>{if(navigator.connection?.saveData||navigator.deviceMemory<=2||navigator.hardwareConcurrency<=2)document.documentElement.classList.add('marsa-lite')})();

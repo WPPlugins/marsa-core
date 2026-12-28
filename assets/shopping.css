@@ -1,0 +1,67 @@
+.marsa-list-bar,.marsa-item-tools,.marsa-product-dialog {
+    --ms-ink:var(--rq-ink,#1f1f1f);
+    --ms-paper:var(--rq-paper,#fff);
+    --ms-line:color-mix(in srgb,var(--ms-ink) 20%,transparent);
+    color:var(--ms-ink);
+    font-family:inherit;
+}
+.marsa-item-tools:not([hidden]),.marsa-list-bar:not([hidden]),.marsa-panel-header,.marsa-quick-links,.marsa-list-footer {
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:.45rem;
+}
+.marsa-list-bar { clear:both; margin-block:.8rem 1.25rem; }
+.marsa-item-tools { margin-block:.55rem 0; justify-content:flex-start; }
+:is(.marsa-item-tools,.marsa-list-bar,.marsa-product-dialog) button,.marsa-quick-links a {
+    cursor:pointer; display:inline-flex; align-items:center; justify-content:center;
+    gap:.45rem; background:var(--ms-paper); color:var(--ms-ink); border:1px solid var(--ms-line);
+    border-radius:2rem; font:inherit; font-size:.84rem; line-height:1.5; padding:.42rem .8rem;
+    min-height:40px; box-shadow:none; margin:0; text-decoration:none;
+}
+.marsa-item-tools button { width:40px; padding:0; }
+.marsa-list-bar svg,.marsa-item-tools svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linejoin:round; stroke-linecap:round; }
+.marsa-list-bar button span {font-variant-numeric:tabular-nums; font-weight:650;}
+:is(.marsa-item-tools,.marsa-list-bar,.marsa-product-dialog) button:is(:hover,[aria-pressed=true]),.marsa-quick-links a:first-child {
+    background:var(--ms-ink);color:var(--ms-paper);border-color:transparent;
+}
+:is(.marsa-item-tools,.marsa-list-bar,.marsa-product-dialog) :is(button,a):focus-visible { outline:3px solid currentColor;outline-offset:3px; }
+.marsa-product-dialog {
+    padding:0; border:0; border-radius:18px; background:var(--ms-paper); margin:auto;
+    width:min(780px,94vw); max-width:94vw; max-height:88vh; max-height:88dvh; overscroll-behavior:contain;
+    box-shadow:0 14px 60px #0002;
+}
+.marsa-product-dialog::backdrop { background:rgba(20,20,20,.54); }
+body:has(.marsa-product-dialog[open]) {overflow:hidden}
+.marsa-panel-header,.marsa-list-footer { justify-content:space-between; }
+.marsa-panel-header {position:sticky;inset-block-start:0;padding:1rem 1.25rem;background:var(--ms-paper);border-bottom:1px solid var(--ms-line);z-index:1;}
+.marsa-panel-header h2 {font-size:1.22rem;margin:0;color:inherit;line-height:1.4;}
+.marsa-panel-header button {width:40px;font-size:1.55rem;line-height:1;padding:0;}
+.marsa-panel-body {padding:1.25rem;font-size:.94rem;}
+.marsa-list-product {display:grid;grid-template-columns:clamp(78px,19%,130px) minmax(0,1fr);gap:1rem;align-items:center;overflow-wrap:anywhere;}
+.marsa-list-product + .marsa-list-product,.marsa-list-footer {margin-block-start:1rem;padding-block-start:1rem;border-top:1px solid var(--ms-line);}
+.marsa-product-dialog img {width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block;}
+.marsa-list-product > div > a,.marsa-product-dialog th a {font-weight:600;text-decoration:none;color:inherit;line-height:1.55;display:block;}
+.marsa-list-price {font-size:.95rem;font-weight:500;margin-block:.4rem;}
+.marsa-list-product small {display:block;margin-block-end:.5rem;}
+.marsa-list-product dl {display:grid;grid-template-columns:auto 1fr;gap:.5rem;}
+.marsa-list-product dd {margin:0;}
+.marsa-list-product dt {font-weight:600;}
+.marsa-product-dialog[data-view=quick] article {grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+.marsa-product-dialog[data-view=quick] img {object-fit:contain;max-height:43vh;}
+.marsa-table-scroll {overflow-x:auto;}
+.marsa-product-dialog table {width:100%;border-collapse:collapse;margin:0;font-size:.88rem;color:inherit;}
+.marsa-product-dialog :is(th,td) {background:transparent;border:0;border-bottom:1px solid var(--ms-line);text-align:start;vertical-align:top;padding:.7rem;overflow-wrap:anywhere;}
+.marsa-product-dialog th:not(:first-child) {min-width:145px;max-width:215px;}
+.marsa-product-dialog th:first-child {min-width:6.5rem;overflow-wrap:normal;}
+.marsa-product-dialog th img {max-width:105px;}
+.marsa-product-dialog th a {margin-block:.65rem;}
+.marsa-shop-status:not(:empty) {position:fixed;z-index:100000;inset-block-end:5.5rem;inset-inline:0;margin:auto;width:fit-content;max-width:90vw;background:#1f1f1f;color:#fff;padding:.75rem 1.25rem;border-radius:1.5rem;font-size:.88rem;}
+@media(max-width:590px){
+    .marsa-product-dialog[data-view=quick] article {grid-template-columns:1fr;}
+    .marsa-product-dialog[data-view=quick] img {max-height:28vh;}
+    .marsa-list-bar button {font-size:.8rem;}
+    .marsa-panel-body {padding:.9rem;}
+    .marsa-item-tools {gap:.25rem;}
+    .marsa-item-tools button {width:34px;min-height:36px;}
+}

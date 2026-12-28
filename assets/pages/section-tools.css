@@ -1,0 +1,12 @@
+.rq-editor-tools{padding:12px;border:1px solid #d7cfc3;border-radius:8px;margin-block:12px;background:#fff}
+.rq-editor-tools summary,#marsa-composer summary{cursor:pointer;font-weight:600;line-height:1.7}
+.rq-editor-tools input,.rq-editor-tools select,.rq-editor-tools textarea{max-width:100%}
+.rq-layout-previews:not(:empty){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.rq-layout-previews section{min-width:0;padding:10px;background:white;border:1px solid #e8e3db;border-radius:8px}
+.rq-layout-previews iframe{width:100%;height:210px;border:0}
+#marsa-composer fieldset:focus{outline:3px solid #76501e;outline-offset:2px}
+
+.rq-layout-previews section{display:flex;flex-direction:column;align-items:stretch;gap:.55rem;background:#fff}
+.rq-layout-previews .rq-preview-stage{position:relative;width:100%;height:155px;overflow:hidden;border-radius:6px;background:#f8f5ef}
+.rq-layout-previews .rq-preview-stage iframe{position:absolute;left:0;top:0;max-width:none;transform-origin:top left}
+.rq-layout-previews section>select{margin-block-start:auto;align-self:start}

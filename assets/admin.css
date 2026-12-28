@@ -1,0 +1,207 @@
+.rqel-workbench {
+	display: grid;
+	grid-template-columns: minmax(180px, 30%) 1fr;
+	gap: 16px;
+	background: #f8f5ef;
+	padding: 12px;
+	border-radius: 8px;
+}
+.rqel-workbench aside,
+.rqel-workbench section {
+	min-width: 0;
+}
+.rqel-workbench aside input {
+	width: 100%;
+	margin-top: 8px;
+}
+.rqel-workbench h3 {
+	font-size: 12px;
+	margin: 14px 0 5px;
+	color: #4a4236;
+}
+.rqel-workbench aside button,
+.rqel-workbench header button {
+	background: white;
+	border: 1px solid #bdcbc3;
+	border-radius: 5px;
+	padding: 5px 8px;
+	cursor: pointer;
+}
+.rqel-workbench aside button {
+	margin: 2px;
+}
+.rqel-template {
+	padding: 8px 0 15px;
+}
+.rqel-workbench article {
+	border: 1px solid #c6d3cc;
+	border-radius: 8px;
+	background: white;
+	margin-bottom: 8px;
+	overflow: hidden;
+}
+.rqel-workbench header {
+	display: flex;
+	align-items: center;
+	gap: 3px;
+	padding: 7px;
+}
+.rqel-workbench header button:first-child {
+	display: grid;
+	flex: 1;
+	text-align: start;
+	border: 0;
+	min-width: 0;
+}
+.rqel-workbench small {
+	color: #655a4a;
+}
+.rqel-controls {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 10px;
+	padding: 12px;
+	border-top: 1px solid #d4dfd9;
+}
+.rqel-controls label {
+	display: grid;
+	gap: 4px;
+}
+.rqel-controls input,
+.rqel-controls textarea,
+.rqel-controls select {
+	width: 100%;
+	max-width: none;
+}
+.rqel-controls .rqel-check {
+	display: flex;
+	align-items: center;
+}
+.rqel-controls input[type='checkbox'] {
+	width: 16px;
+}
+.rqel-entries td {
+	vertical-align: middle;
+}
+.rqel-entry {
+	max-width: 900px;
+}
+.rqel-entry dd {
+	margin: 0 0 1em;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+.rqel-entry dt {
+	font-weight: 700;
+}
+.rqel-filters {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	flex-wrap: wrap;
+	margin: 15px 0;
+}
+.rqel-private-sign {
+	height: 110px;
+	width: 260px;
+	background: #fff;
+	border: 1px solid #ddd;
+}
+@media (max-width: 780px) {
+	.rqel-workbench {
+		grid-template-columns: 1fr;
+	}
+	.rqel-controls {
+		grid-template-columns: 1fr;
+	}
+	.rqel-workbench aside {
+		max-height: 220px;
+		overflow: auto;
+	}
+}
+.rqel-section-controls {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 10px;
+	padding: 12px;
+}
+.rqel-section-controls > label {
+	display: grid;
+	gap: 5px;
+}
+.rqel-section-controls > [hidden] {
+	display: none !important;
+}
+.rqel-section-controls [data-setting] {
+	display: block;
+}
+.rqel-section-controls input:not([type='checkbox']),
+.rqel-section-controls select,
+.rqel-section-controls textarea {
+	width: 100%;
+	max-width: none;
+}
+.rqel-section-controls strong {
+	display: block;
+}
+.rqel-section-items details {
+	margin: 10px 0;
+	border: 1px solid #bdcbc3;
+	border-radius: 6px;
+}
+.rqel-section-items summary {
+	cursor: pointer;
+	padding: 10px;
+	color: #523c20;
+	font-weight: 650;
+}
+.rqel-row-actions {
+	display: flex;
+	gap: 6px;
+	padding: 8px 12px;
+}
+@media (max-width: 650px) {
+	.rqel-section-controls {
+		grid-template-columns: 1fr;
+	}
+}
+.ms-routing details{border:1px solid #dbe4df;margin-block:6px;border-radius:9px;padding:9px}
+.ms-routing details[open]{background:#f7faf4}
+.ms-routing summary{cursor:pointer;font-weight:600;color:#103d35}
+.ms-routing summary span{font-weight:400;overflow-wrap:anywhere}
+.ms-routing small{display:block;color:#465b54;margin-block:5px}
+/* Grouped conditions in the main editor and the delivery sidebar. */
+.ms-logic{grid-column:1/-1;display:grid;gap:10px;min-width:0;padding:14px;background:#eef5f1;border:1px solid #d5e6df;border-radius:12px;color:#193f36;container-type:inline-size}
+.ms-logic-heading,.ms-logic-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ms-logic-heading strong{font-size:14px}
+.ms-logic-heading span,.ms-rule-count{color:#145840;background:#d6eee1;padding:3px 9px;border-radius:18px;font-size:12px;justify-self:start}
+.ms-rule-count{margin-top:3px}
+.ms-logic>small{line-height:1.6;color:#34564a}
+.ms-logic>b{justify-self:center;font-size:12px}
+.ms-logic-group{background:white;border-radius:9px;padding:12px;display:grid;gap:10px;min-width:0;border:1px solid #d2e1d8}
+.ms-logic .ms-logic-bar label{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px}
+.ms-logic .ms-logic-bar select{width:auto}
+.ms-logic-row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr) 32px;align-items:end;gap:8px;padding-block-start:9px;border-block-start:1px solid #e5ebe6}
+.ms-logic .ms-logic-row label{display:grid;gap:4px;min-width:0;font-size:12px;font-weight:600;color:#38564d}
+.ms-logic .ms-logic-row :is(input,select),.ms-logic-bar select{min-width:0;width:100%;max-width:100%;font-size:13px;border-radius:6px;border:1px solid #9cafa5;min-height:36px;margin:0;box-sizing:border-box}
+.ms-logic button{cursor:pointer;font:inherit;background:#fff;justify-self:start;min-height:34px;color:#15503f;padding:5px 12px;border:1px solid #abc5b7;border-radius:7px}
+.ms-logic button:hover{background:#e8f6ef;border-color:#17523d}
+.ms-logic button:disabled{opacity:.5;cursor:default}
+.ms-logic button.ms-logic-add{background:#155840;color:#fff;border-color:transparent}
+.ms-logic button.ms-logic-add:hover{background:#0b4030}
+.ms-logic button.ms-logic-delete{font-size:18px;line-height:1;min-width:32px;padding:4px;margin-inline-start:auto;color:#933e35}
+.ms-logic button.ms-logic-delete:hover{background:#faeee9}
+.ms-logic .ms-invalid{border-inline-start:3px solid #bc493d;padding-inline-start:6px}
+.ms-logic :focus-visible{outline:2px solid #146044;outline-offset:2px}
+.ms-routing{min-width:0}
+.ms-routing .ms-logic{padding:7px;background:transparent;border:none}
+.ms-routing .ms-logic-group{padding:8px}
+.ms-routing details>summary{margin-bottom:8px}
+@container (max-width:465px){
+ .ms-logic-row{grid-template-columns:1fr 36px}
+ .ms-logic-row label{grid-column:1/-1}
+ .ms-logic-row label:nth-child(3){grid-column:1}
+ .ms-logic-bar label{order:3;width:100%}
+ .ms-logic-bar label select{flex:auto}
+ .ms-logic-bar strong{font-size:12px}
+}

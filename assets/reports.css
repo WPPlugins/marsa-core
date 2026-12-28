@@ -1,0 +1,29 @@
+.msr{--ink:#103d35;--lime:#d6f677;max-width:1220px;color:var(--ink)}
+.msr h1,.msr h2{color:inherit;line-height:1.6}
+.msr h2{margin:0;font-size:17px}
+.msr .msr-tools,.msr-title{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.msr .msr-tools{align-items:end;margin-block:18px}
+.msr-tools label{display:grid;gap:7px;max-width:100%;font-weight:600}
+.msr-tools .msr-inbox{margin-inline-start:auto}
+.msr-tools .button{color:var(--ink);border-color:#93a99f;background:#fff;border-radius:8px}
+.msr-tools button.button{color:white;background:var(--ink);padding-inline:22px}
+.msr-numbers,.msr-details{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.msr-numbers div,.msr section{padding:22px;background:#fff;border:1px solid #e1e7e3;border-radius:17px;min-width:0}
+.msr-numbers div:first-child{background:var(--ink);color:var(--lime)}
+.msr-numbers b{display:block;font-size:32px;font-weight:650;line-height:1.3;margin-top:9px}
+.msr section{margin-top:16px}
+.msr-title{justify-content:space-between}
+.msr-title span{background:#ebf5db;border-radius:20px;padding:5px 13px}
+.msr-scroll{overflow:auto;margin:16px 0}
+.msr-bars{display:flex;min-width:var(--msr-min);background:repeating-linear-gradient(to top,transparent 0 39px,#e6ebe9 39px 40px);background-position:0 -24px}
+.msr-bars a{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:flex-end;height:214px;gap:6px;color:inherit;text-decoration:none}
+.msr-bars i{width:min(52%,42px);background:#277b68;min-height:3px;border-radius:8px 8px 0 0}
+.msr-bars a:last-child i,.msr-bars a:hover i,.msr-bars a:focus i{background:var(--lime);box-shadow:inset 0 0 0 1px #486924}
+.msr small{font-size:12px;color:#48665b}
+.msr-details{grid-template-columns:1.5fr 1fr}
+.msr-details a{display:flex;gap:5px;flex-wrap:wrap;color:inherit;padding:12px 0;border-bottom:1px solid #edf1ef;text-decoration:none}
+.msr-details a:hover{text-decoration:underline}
+.msr-details a span{flex:1;overflow-wrap:anywhere}
+.msr-details i{display:block;flex-basis:auto;position:absolute;inset-inline-start:0;bottom:0;height:3px;background:#329277}
+.msr-details a{position:relative}
+@media(max-width:720px){.msr-numbers{grid-template-columns:repeat(2,minmax(0,1fr))}.msr-details{grid-template-columns:1fr;gap:0}.msr section,.msr-numbers div{padding:14px}.msr-tools .msr-inbox{margin:0}.msr-tools label:first-of-type{width:100%}}

@@ -1,0 +1,22 @@
+.marsa-buy[hidden]{display:none!important}
+.marsa-buy{position:fixed;inset-inline:0;bottom:0;z-index:22;background:var(--rq-paper,#fff);color:var(--rq-ink,#182923);border-top:1px solid var(--rq-line,#d7dedb);box-shadow:0 -6px 30px #0918180d;padding:.7rem max(1rem,env(safe-area-inset-left)) max(.7rem,env(safe-area-inset-bottom))}
+.marsa-buy-wrap{display:flex;align-items:center;gap:1rem;max-width:1180px;margin-inline:auto}
+.marsa-buy-wrap>img{width:58px;height:58px;object-fit:cover;border-radius:12px}
+.marsa-buy-text{flex:1;min-width:0;font-size:.92rem;line-height:1.6}
+.marsa-buy-text strong,.marsa-buy-variant{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.marsa-buy-variant{font-size:.8rem}
+.marsa-buy-meta{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:.86rem}
+.marsa-buy-price ins{font-weight:650;text-decoration:none}
+.marsa-buy-qty{direction:ltr}
+.marsa-buy .marsa-buy-go{display:inline-flex;align-items:center;justify-content:center;font-size:.9rem;min-height:46px;line-height:1.45;color:var(--rq-on,#fff);background:var(--rq-ink,#182923);cursor:pointer;border-radius:2rem;border:none;padding:.65rem 1.35rem;max-width:45%}
+.marsa-buy-go:focus-visible{outline:3px solid var(--marsa-focus,currentColor);outline-offset:3px}
+.marsa-buy-go:disabled{opacity:.6;cursor:wait}
+body:has(.marsa-buy:not([hidden])) .rq-mobile-buy{display:none}
+@media(max-width:560px){
+ .marsa-buy-wrap{gap:.6rem}
+ .marsa-buy-wrap>img{display:none}
+ .marsa-buy-text,.marsa-buy-meta,.marsa-buy .marsa-buy-go{font-size:.8rem}
+ .marsa-buy .marsa-buy-go{padding:.55rem .9rem}
+ .marsa-buy-meta{gap:.3rem}
+}
+@media print{.marsa-buy{display:none!important}}

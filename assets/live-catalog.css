@@ -1,0 +1,8 @@
+.marsa-shop[aria-busy=true] > ul.products{opacity:.58;cursor:progress}
+.marsa-shop[aria-busy=true] .rq-shop-tools:before{content:"";position:fixed;inset:0 0 auto;z-index:100000;height:4px;background:var(--rq-accent,#b88a42);transform-origin:left}
+.marsa-catalog-notice:not(:empty){display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;position:fixed;bottom:clamp(5rem,12vh,8rem);left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;z-index:9999;font-size:.9rem;border:1px solid var(--rq-line,#ccc);box-shadow:0 8px 24px #0002;border-radius:1rem;background:var(--rq-paper,#fff);color:var(--rq-ink,#1f1f1f);padding:1rem}
+.marsa-catalog-notice a{color:inherit;text-decoration:underline}
+@media(prefers-reduced-motion:no-preference){
+ .marsa-shop[aria-busy=true] .rq-shop-tools:before{animation:marsa-archive-progress 1.7s ease-out alternate infinite}
+ @keyframes marsa-archive-progress{from{transform:scaleX(.05)}to{transform:scaleX(.98)}}
+}

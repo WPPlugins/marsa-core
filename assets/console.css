@@ -1,0 +1,35 @@
+.ms-console{max-width:1180px;--sea:#103e36;--lime:#daf77a;color:var(--sea)}
+.ms-console header{background:radial-gradient(ellipse at 80% 150%,#27735b,transparent 65%),var(--sea);padding:26px 30px;border-radius:18px;margin-top:16px}
+.ms-console header h2{color:white;font-size:26px;margin:6px 0 24px;line-height:1.4}
+.ms-console nav,.ms-console .ms-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.ms-console nav a{padding:10px 18px;color:#fff;border:1px solid #ffffff65;border-radius:3em;text-decoration:none}
+.ms-console nav a:is(:first-child,:hover){background:var(--lime);color:var(--sea)}
+.ms-console dl,.ms-console .ms-list{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr))}
+.ms-console dl div,.ms-console section,.ms-console .ms-tools,.ms-console footer{background:white;padding:18px;border-radius:14px;margin-block:12px}
+.ms-console dd{font-size:18px;font-weight:600;margin:10px 0 0}
+.ms-console .ms-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.ms-console .ms-list label:not([hidden]){display:flex;gap:10px;align-items:center;border:1px solid #e2e9e5;padding:14px;border-radius:12px;line-height:1.55}
+.ms-console .ms-list label:has(:checked){background:#f1f7f3}
+.ms-console .ms-list input{flex:none;margin:0;accent-color:var(--sea)}
+.ms-console .ms-list input:checked{background:var(--sea);border-color:var(--sea)}
+.ms-console .ms-list input:checked:before{filter:brightness(0) invert(1)}
+.ms-console .ms-tools label{margin-inline-end:auto}
+.ms-console footer{position:sticky;bottom:0;box-shadow:0 -8px 24px #103e360d;z-index:1;text-align:end}
+.ms-console footer .button-primary{background:var(--sea);border:none}
+.ms-console #ms-start{border:0;background:var(--lime);color:var(--sea);padding:10px 21px;cursor:pointer;border-radius:30px;font:inherit;font-weight:700}
+.ms-console #ms-wizard{width:min(440px,82vw);max-height:83vh;box-sizing:border-box;color:var(--sea);border:0;border-radius:18px;padding:24px}
+.ms-console #ms-wizard::backdrop{background:#01271fc9}
+.ms-console #ms-wizard h2{margin-top:0}
+.ms-console #ms-wizard label{display:block;padding:13px;border:1px solid #d8e1dc;border-radius:10px;margin-block:10px}
+.ms-console #ms-wizard label:has(:checked){background:#eef9d3}
+.ms-console #ms-wizard ul{max-height:40vh;overflow:auto;list-style:disc;padding-inline-start:22px}
+.ms-console #ms-cancel{margin-top:15px}
+.ms-console [hidden]{display:none!important}
+.ms-console .ms-hub{display:grid;gap:8px}
+.ms-console .ms-hub details{border-radius:12px;background:white;padding:14px 18px}
+.ms-console .ms-hub summary{cursor:pointer;font-weight:650}
+.ms-console .ms-jumps{display:flex;flex-wrap:wrap;gap:9px}
+.ms-console .ms-jumps a{padding:6px 13px;background:#f3eee4;border-radius:20px;color:#242319;text-decoration:none}
+.ms-console .ms-jumps a:is(:hover,:focus){background:#203831;color:white}
+.ms-console .ms-tools select{max-width:100%}
+.ms-console .ms-hub ul{display:grid;gap:5px;grid-template-columns:repeat(auto-fit,minmax(165px,1fr))}

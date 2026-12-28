@@ -1,0 +1,14 @@
+.mf-orders{max-width:1120px;color:#173c36}
+.mf-orders h1{font-size:26px;color:inherit;font-weight:650;padding:24px 0 10px}
+.mf-orders p{max-width:75ch;line-height:1.8}
+.mf-order-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,314px),1fr));gap:10px;align-items:start}
+.mf-orders details{border:1px solid #cfdad8;background:white;border-radius:10px}
+.mf-orders summary{padding:16px;cursor:pointer;font-weight:600}
+.mf-orders details[open]{border-color:#206353}
+.mf-orders details[open] summary{background:#e3f6ed;border-radius:10px 10px 0 0}
+.mf-orders details div{padding:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.mf-orders label:has(textarea){grid-column:1/-1}
+.mf-orders :is(textarea,select,input:not([type=checkbox],[type=submit])){display:block;margin-top:6px;width:100%;border-color:#9aaea8}
+.mf-orders p.submit{position:sticky;bottom:0;background:#f0f0f1;padding:12px 0;max-width:100%}
+.mf-orders p.submit input{padding:6px 28px;border-radius:8px;background:#164b40}
+.mof-status{background:white;border:1px solid #c6ded6;border-inline-start:5px solid #166656;padding:18px 22px;border-radius:12px;margin:16px 0}.mof-status strong{margin-inline-end:10px}.mof-status p{margin:5px 0 9px}
